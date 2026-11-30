@@ -1,9 +1,9 @@
 ---
 id: tgi-fifty5blue
 title: TGI (Fifty5Blue)
-seoTitle: "TGI by Fifty5Blue: Pricing, Features & Best Alternatives 2026"
-h1: "TGI by Fifty5Blue: Pricing, Features & Best Alternatives 2026"
-description: Fifty5Blue (formerly Kantar Media) global consumer profiling survey covering 700K+ consumers and 1,200+ media vehicles for audience segmentation and planning.
+seoTitle: "TGI by Fifty5Blue: Consumer Profiling Data, Features & Alternatives"
+h1: "TGI by Fifty5Blue: Consumer Profiling Data, Features & Alternatives"
+description: "TGI, from Fifty5Blue (formerly Kantar Media), is a consumer and media survey with national datasets in 46 markets, used for audience profiling and media selection. Pricing is not public."
 tags:
   - audience-analytics
   - media-planning
@@ -24,143 +24,135 @@ functionality:
   - Audience Profiling
   - Consumer Targeting
   - Media Planning & Selection
-  - Cross-Media Planning
   - Audience Segmentation
+  - Data Fusion with Media Currencies
   - Digital Activation
 pricing: Enterprise
 category: Consumer Intelligence Platform
+atAGlance:
+  price: "Not published; the TGI pages route to a contact form (fifty5blue.com, checked Nov 2026)"
+  bestFor: "Planners and media owners who need to profile a target audience by attitudes, product use and media habits, and then find the media vehicles that reach it."
+  strengths:
+    - "National TGI datasets in 46 markets, plus a harmonised Global Quick View across 36 countries"
+    - "Around 700,000 consumers surveyed a year and about 1,200 media vehicles in a typical survey (company figures)"
+    - "Access through TGI Choices, TGI Snapshot or APIs"
+    - "Online activation of TGI audiences, including through Ogury"
+  drawbacks:
+    - "No public pricing or self-serve plan"
+    - "Survey-based, so it describes audiences rather than measuring delivered reach"
+    - "Data and fusions differ by country; UK currency fusions do not apply elsewhere"
+  alternatives:
+    - "gwi"
+    - "mri-simmons"
+    - "scarborough"
+    - "kantar-media"
+lastChecked: 2026-11-30
 ---
 
-**Global consumer profiling and targeting survey powering media planning from insight to activation**
+**TGI (Target Group Index) is Fifty5Blue's long-running consumer survey, linking demographics, attitudes, product and brand use, and media consumption so planners can describe an audience and find the media that reaches it.**
 
-TGI (Target Group Index) is Fifty5Blue's consumer survey dataset — one of the largest single-source audience profiling studies in the world. Drawing from 700,000 consumers annually across global markets, with 25 billion available data points spanning thousands of brands and 1,200+ media vehicles, TGI is the go-to resource for agencies and advertisers who need to understand who their audiences are, what drives their behavior, and which media channels will reach them. Hundreds of media and marketing brands rely on TGI daily. Following Fifty5Blue's spin-off from Kantar Group (H.I.G. Capital acquisition, August 2025), TGI continues to evolve within the Fifty5Blue portfolio.
+Fifty5Blue is the name Kantar Media has used since February 25, 2026, after Kantar Group sold the business to H.I.G. Capital in August 2025. Fifty5Blue says TGI remains central to the business. For the company background, see our [Kantar Media (Fifty5Blue)](/kantar-media) profile.
 
-## Key Features
+## What TGI is
 
-### 👥 **Consumer Profiling & Segmentation**
-- Survey data from 700,000 consumers globally every year
-- 25 billion available data points across brands, media vehicles, and attitude statements
-- ~1,200 media vehicles measured in depth (offline and online) per typical TGI survey
-- Build custom audience segments based on demographics, attitudes, behaviors, and media consumption
+Fifty5Blue says TGI insights are built on data from 700,000 consumers worldwide each year, with 25 billion available data points across thousands of brands, media vehicles and attitude statements. It says a typical TGI survey measures around 1,200 offline and online media vehicles, and that hundreds of media and marketing brands use TGI every day. These are the company's own figures.
 
-### 📊 **Media Planning & Selection**
-- Identify the right media properties and media mix for campaigns
-- Optimized cross-media planning and activation
-- Understand which channels and platforms deliver the best reach against target audiences
-- Drive impact across the full media value chain: insight → planning → activation
+TGI is sold mainly as country datasets:
 
-### 🎯 **Digital Activation**
-- Combine TGI data with other datasets to build connected audiences
-- Activate TGI segments digitally via partners like Ogury (using automated LLM-based audience matching)
-- Seamless route from insight to activation — preserving TGI methodology depth while delivering targeting at scale
-- Supports programmatic activation across channels
+- **TGI National Datasets** are available in 46 markets across Europe, the Americas, and Asia and Africa, including Great Britain, Germany, France, Spain, Brazil, Mexico, Argentina, Colombia, the USA, China, India and Japan.
+- **TGI Global Quick View** is a harmonised survey of online consumers in 36 countries, based on more than 80,000 respondents. It covers 500+ advertiser brands and 200+ media brands, including streaming and video-on-demand use.
+- Fifty5Blue also lists TGI regional datasets and other consumer data products such as a Brand Audience Profiler.
 
-### 🔗 **Flexible Data Access**
-- Access insights via API, server integration, or Fifty5Blue's analytics software
-- Combine TGI data with third-party datasets and first-party data
-- Works alongside TechEdge analytics platform for planning and optimization
-- Integrates with Campaign Audience Validation (CAV) for cross-media campaign measurement
+## How planners use it
 
-## Business Impact
+- **Audience profiling:** describe a target beyond age and sex, using attitudes, behaviours, product use and media habits.
+- **Media selection:** find which titles, channels and sites over-index for the target, in a media-neutral way.
+- **Media owner sales:** build audience profiles and reach and affinity arguments against competitors.
 
-- **700,000 consumers** surveyed annually — one of the largest single-source consumer surveys globally
-- **25 billion data points** covering thousands of brands and 1,200+ media vehicles
-- **BBC** uses TGI/TechEdge to analyze the entire UK marketplace, measuring value weekly and predicting forward for content investments
-- **Globosat** doubled its audience during the World Cup using real-time TGI insights for programming decisions
-- **Bancolombia** achieved in-flight campaign adjustments using TGI data via the Campaign Audience Validation tool
+## Access and tools
 
-## Enterprise Features
+Fifty5Blue says TGI can be accessed through its own analysis software, an API or server integration. Its analysis tools page names:
 
-### 🏢 **Global Coverage**
-- Multi-market consumer profiling with consistent methodology
-- Country-level and global audience insights in one dataset
-- Serves agencies, advertisers, broadcasters, and media owners worldwide
+- **TGI Choices:** a browser-based tool for building reports, visuals and targets.
+- **TGI Snapshot:** a simpler interface for new users, with built-in charts and a target builder.
+- **TGI APIs:** for plugging TGI data into a client's own applications or dashboards.
 
-### 🔗 **Integrations & Technical**
-- API access and server integration for automated data feeds
-- Combine with TechEdge for audience analytics and planning
-- Ogury partnership for digital activation of TGI segments
-- Compatible with Campaign Audience Validation (CAV) for cross-media measurement
+## Data connections and activation
 
-### 📈 **Single-Source Methodology**
-- Directly observed consumer behavior (not modeled or inferred)
-- Consistent methodology across markets for comparability
-- AI investment reinforcing the importance of single-source, directly-observed datasets
+Fifty5Blue's TGI Data Connections page lists:
 
-## Getting Started
+- **Online audience activation** against audiences built in TGI, and ready-made TGI audiences on major platforms.
+- **TGI data integration** with a client's existing data sources.
+- **TGI Geo Affinities**, for targeting at postcode level.
+- **TGI Plus** options to add bespoke data points or link an existing segmentation.
+- **TGI Currency Connections**, which fuse TGI with UK media currencies: Barb, Route and JICMAIL.
 
-### 📋 **Implementation**
-- Enterprise licensing based on markets, data scope, and access method
-- Integration with existing planning tools via API or server connections
-- Training and onboarding for analytics software
+**Ogury partnership.** Fifty5Blue says advertisers can run online campaigns through Ogury against any custom TGI audience, matched by finding common points between the two companies' survey taxonomies, and that TGI audiences can be activated in Ogury within 24 hours. In a March 2026 LinkedIn post, Ogury described the matching as "automated LLM matching."
 
-### 💰 **Investment Details**
-- **Pricing**: Enterprise — custom pricing based on markets, data modules, and delivery method
-- No public pricing available; contact Fifty5Blue for a tailored quote
-- Pricing depends on number of markets, data access method (API, software, server), and volume of usage
+## Pricing
 
-## Perfect For
+Fifty5Blue does not publish TGI prices. The TGI pages end with a contact form (checked November 2026). We found no reliable public figures on what a TGI licence costs.
 
-- **Media planners** who need to understand audiences deeply — demographics, attitudes, media habits — to select the right media mix
-- **Agencies** managing multi-channel campaigns who need a single consumer dataset to plan across TV, digital, social, print, and OOH
-- **Marketing directors** seeking data-driven audience segmentation to justify media investment decisions
-- **Broadcasters and media owners** who need to demonstrate their audience value to advertisers using trusted, third-party consumer data
+## Who it suits
 
-## Why Choose TGI?
-
-✅ **Unmatched data depth**: 25 billion data points across 1,200+ media vehicles — one of the most comprehensive single-source consumer surveys available
-✅ **Insight-to-activation pipeline**: Go from audience profiling to digital targeting via Ogury and other activation partners
-✅ **Trusted by hundreds daily**: Major brands, agencies, and broadcasters rely on TGI for daily planning decisions
-✅ **Global consistency**: Same methodology across markets, enabling cross-border planning and audience comparison
-
-## Frequently Asked Questions
-
-**What is TGI?**
-TGI (Target Group Index) is a large-scale consumer survey conducted by Fifty5Blue (formerly Kantar Media) that profiles consumer demographics, attitudes, brand usage, and media consumption across 1,200+ media vehicles globally.
-
-**How much does TGI cost?**
-TGI pricing is enterprise-only and not publicly available. Costs depend on markets licensed, data access method (API, analytics software, server), and usage scope.
-
-**How is TGI different from GWI?**
-Both are survey-based consumer profiling tools. TGI surveys 700,000 consumers annually with deep media vehicle measurement (1,200+ vehicles) and has been the planning standard in many markets for decades. GWI covers more countries with a broader digital-first approach. Many agencies use both depending on market and client needs.
-
-**Can TGI data be activated programmatically?**
-Yes. Through partnerships like Ogury, TGI audience segments can be matched and activated digitally using LLM-based audience matching, creating a seamless insight-to-activation workflow.
-
-**Who owns TGI now?**
-TGI is part of Fifty5Blue, which was spun off from Kantar Group and acquired by H.I.G. Capital for $1 billion in August 2025. It rebranded from Kantar Media to Fifty5Blue in February 2026.
-
-## User Reviews & Social Proof
-
-> "The new Barb data set enables the BBC to analyse the entire UK marketplace, including the full breadth of iPlayer usage. We measure the value on a weekly basis and predict forward as we plan for content investments." — Rachel Shaw, BBC
-
-> "Campaign Audience Validation tool allowed us to analyse our cross-media campaigns effectively, enabling us to learn and make adjustments while in flight to reach our desired results." — Marcela Aguirre, Media Team Manager, Bancolombia
-
-> "We always need to innovate, and our partnership with Kantar Media provides us with reliable and deeper insights to improve the ROI of our regional content." — Ignacio Gómez, Head of Research, RTVE Spain
+- **Media planners** choosing a media mix for a defined target.
+- **Agencies** that want one consumer dataset for planning across TV, print, digital and out-of-home in a given country.
+- **Media owners** that need third-party audience profiles for sales.
+- **Marketers** segmenting customers by attitudes and media use.
 
 ## TGI vs Alternatives
 
 ### TGI vs GWI
-[GWI](/gwi) is a digital-first global survey platform covering 50+ countries. TGI is deeper on media vehicle measurement (1,200+ vehicles) with a longer track record as the planning standard in many markets. GWI tends to be faster for digital audience insights; TGI is more comprehensive for cross-media planning.
+[GWI](/gwi) is a survey-based platform covering about 50 markets with one methodology and a free entry plan. TGI is sold mainly as national datasets with deep local media lists, plus a harmonised Global Quick View in 36 countries.
 
 ### TGI vs MRI-Simmons
-[MRI-Simmons](/mri-simmons) is the dominant US consumer intelligence platform. TGI has broader international coverage. US agencies often use MRI-Simmons domestically and TGI for international planning. Both provide deep consumer profiling for media selection.
+[MRI-Simmons](/mri-simmons) is a U.S. consumer and media survey. TGI has a U.S. national dataset but is used more widely outside the U.S.
 
 ### TGI vs Scarborough
-[Scarborough](/scarborough) (Nielsen) specializes in US local market consumer profiling. TGI is global and covers more media vehicles. Scarborough is the go-to for local market insights; TGI for national and international planning.
+[Scarborough](/scarborough) specialises in U.S. local-market consumer profiling. TGI works at national level in many countries.
 
 ### TGI vs Comscore
-[Comscore](/comscore) is a measurement company (audience delivery, digital analytics, Proximic activation). TGI is a consumer survey (attitudes, behaviors, media consumption). Comscore tells you what happened; TGI tells you who the audience is and how to reach them.
+[Comscore](/comscore) is a measurement company. It reports audience delivery, while TGI describes who an audience is and which media reach it.
 
 ## Recent Updates (2025–2026)
 
-- **Mar 2026**: Ogury announced partnership with TGI (Fifty5Blue) enabling automated digital activation of any custom TGI audience segment using LLM-based matching. (Source: https://www.linkedin.com/posts/ogury-ltd_tgi-from-fifty5blue-has-long-given-media-activity-7440026820273442816-JHgL)
-- **Feb 2026**: Fifty5Blue officially rebranded from Kantar Media, with TGI remaining a central product in the portfolio. (Source: https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue)
-- **Aug 2025**: H.I.G. Capital completed acquisition of Kantar Media (including TGI) for $1 billion. (Source: https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/)
+- **August 4, 2025:** H.I.G. Capital completes its acquisition of Kantar Media, including TGI. ([source](https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/))
+- **February 25, 2026:** Kantar Media rebrands as Fifty5Blue and says TGI remains central to the business. ([source](https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue))
+- **March 18, 2026:** Ogury promotes its partnership with TGI from Fifty5Blue, letting advertisers activate custom TGI audiences online. ([source](https://www.linkedin.com/posts/ogury-ltd_tgi-from-fifty5blue-has-long-given-media-activity-7440026820273442816-JHgL))
+
+## Frequently Asked Questions
+
+**What is TGI?**
+TGI (Target Group Index) is a consumer survey run by Fifty5Blue, formerly Kantar Media. It links demographics, attitudes, product and brand use, and media consumption.
+
+**How many markets does TGI cover?**
+Fifty5Blue lists TGI national datasets in 46 markets. Its harmonised TGI Global Quick View covers 36 countries.
+
+**How much does TGI cost?**
+Pricing is not published. Access is arranged through Fifty5Blue's sales team.
+
+**How is TGI different from GWI?**
+Both are surveys. GWI uses one methodology across about 50 markets and sells self-serve plans. TGI is sold mainly as national datasets that measure local media in depth, and in the UK it can be fused with the Barb, Route and JICMAIL currencies.
+
+**Can TGI audiences be activated online?**
+Yes. Fifty5Blue offers online activation of TGI audiences, including through its partnership with Ogury.
+
+## Sources
+
+- Fifty5Blue, TGI Audience Profiling & Targeting, https://www.fifty5blue.com/services/tgi (accessed Nov 2026)
+- Fifty5Blue, TGI National Datasets, https://www.fifty5blue.com/services/tgi/consumer-data/tgi-national-datasets (accessed Nov 2026)
+- Fifty5Blue, TGI Global Quick View, https://www.fifty5blue.com/services/tgi/consumer-data/tgi-global-quick-view (accessed Nov 2026)
+- Fifty5Blue, TGI Analysis Tools, https://www.fifty5blue.com/services/tgi/analysis-tools (accessed Nov 2026)
+- Fifty5Blue, TGI Data Connections, https://www.fifty5blue.com/services/tgi/tgi-data-connections (accessed Nov 2026)
+- Fifty5Blue, TGI and Ogury partnership, https://www.fifty5blue.com/services/tgi/tgi-data-connections/tgi-ogury-partnership (accessed Nov 2026)
+- Ogury, LinkedIn post on TGI from Fifty5Blue, March 18, 2026, https://www.linkedin.com/posts/ogury-ltd_tgi-from-fifty5blue-has-long-given-media-activity-7440026820273442816-JHgL (accessed Nov 2026)
+- Fifty5Blue, "Kantar Media rebrands as Fifty5Blue," February 25, 2026, https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue (accessed Nov 2026)
+- H.I.G. Capital, "H.I.G. Capital Completes Acquisition of Kantar Media," August 4, 2025, https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
 - **[Halliard](/halliard)** — Modern media planning platform with built-in cross-channel reach & frequency analysis
+- **[Kantar Media (Fifty5Blue)](/kantar-media)** — Overview of the company and its products
 - **[TechEdge by Fifty5Blue](/techedge)** — Audience analytics and planning toolkit from the same Fifty5Blue portfolio
 - **[GWI](/gwi)** — Global audience insights and consumer profiling platform
 - **[MRI-Simmons](/mri-simmons)** — Consumer intelligence and audience research for US planning

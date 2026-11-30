@@ -1,9 +1,9 @@
 ---
 id: mint
-title: Mint
-seoTitle: "MINT.ai Pricing 2026: Enterprise Media Planning Cost"
-h1: "MINT.ai Pricing 2026: Enterprise Media Planning Cost"
-description: "MINT.ai uses custom enterprise pricing based on media spend, seats, and campaigns — no free trial. Compare vs. Camphouse and Mediaocean for large teams."
+title: MINT
+seoTitle: "MINT (mint.ai): Advertising Resource Management Platform, Pricing and Alternatives"
+h1: "MINT (mint.ai): Advertising Resource Management Platform"
+description: "MINT is an enterprise Advertising Resource Management platform using AI agents for media planning, delivery, accountability and finance. Pricing by quote."
 tags:
   - media-planning
   - media-buying
@@ -24,154 +24,130 @@ targetUsers:
 functionality:
   - AI-Powered Media Planning
   - Cross-Channel Campaign Management
-  - Automated Workflow Actualization
-  - Predictive Planning
-  - Budget Optimization
-  - Performance Analytics
+  - Media Accountability (Argus)
+  - Campaign Activation and Ad Ops
+  - Investment Optimization
+  - Media Financial Management
 pricing: Enterprise
-category: AI-Powered Media Planning Platform
+category: Advertising Resource Management Platform
+atAGlance:
+  price: "Not published; enterprise pricing by quote (mint.ai, Nov 2026)"
+  bestFor: "Global advertisers and their procurement, finance and media teams that need governance and accountability across large multi-market media budgets."
+  strengths:
+    - "Covers planning, activation, ad ops, accountability and media finance in one system"
+    - "Argus by MINT adds media accountability, benchmarking and agency scorecards"
+    - "Says it processes $15.5B+ in annual media spend with 900+ integrations"
+    - "Expanded through the info³ (Feb 2025) and Redmill Solutions (Aug 2025) acquisitions"
+  drawbacks:
+    - "No public pricing or self-serve trial"
+    - "Built for large enterprises; heavy for small agencies or single-market teams"
+    - "Very few public user reviews; most results cited are vendor case studies"
+  alternatives:
+    - "mediaocean"
+    - "camphouse"
+    - "basis"
+lastChecked: 2026-11-30
 ---
 
-**AI-powered media planning and buying platform for enterprise teams managing complex, multi-channel campaigns**
+**MINT is an enterprise Advertising Resource Management (ARM) platform that uses automation and AI agents to plan, execute, govern and account for large advertisers' media investment.**
 
-MINT.ai (formerly Myntelligence Mint) is an enterprise media planning platform that uses a Multi-Agent AI system to automate and optimize media workflows. Designed for large advertising teams and agencies, it consolidates cross-channel planning, campaign actualization, and predictive insights into a single platform — reducing manual effort and improving campaign performance.
+MINT S.p.a. is headquartered in New York with offices in Europe and Brazil, led by Global CEO Lorenzo Larini ([Daily Research News, Aug 2025](https://www.mrweb.com/drno/news38660.htm)). Its homepage describes "an agentic system to control and govern your spend" and says the platform processes more than $15.5 billion in annual media spend, connects to 900+ integrations and tracked media, and has 13,000+ users across brands and agencies ([mint.ai](https://www.mint.ai/)). Customer logos shown on the site include Mastercard, PepsiCo, AB InBev, Reckitt, L'Oréal and LVMH. MINT is not related to the Mint personal finance app.
 
 ## Key Features
 
-### 🤖 **Multi-Agent AI System**
-- Launched March 2025: multiple AI agents collaborate across media planning tasks
-- Automated actualization of media buys against planned targets
-- Predictive planning with AI-generated insights and recommendations
-- Smart budget reallocation based on performance signals
-- AI-driven anomaly detection across active campaigns
+### Planning and Intelligence
+- Standardised briefs, budgeting, scenario modeling, channel mix and forecasting
+- A multi-agent AI system working on top of unified media data
 
-### 📋 **Cross-Channel Planning Hub**
-- Unified planning environment across digital, broadcast, print, and OOH
-- Centralized view of all campaigns and media investments
-- Consistent workflow from plan creation through post-campaign analysis
-- Scenario modeling for budget and channel mix optimization
+### Delivery and Performance
+- **Media execution:** turns approved plans into live activity and manages changes to scope, timing and budget
+- **Campaign activation:** validates budget, approvals and dependencies before go-live and syncs with platforms
+- **Ad ops and trafficking:** ad-server configuration, tracking governance, automated tracking URLs and configuration monitoring with alerts and an audit trail
+- **Investment optimization:** performance monitoring, opportunity detection, recommendations, predictive forecasting and reallocation management
+- **Advanced reporting:** in-flight and post-campaign reports, custom dashboards and data exports
 
-### ⚡ **Automated Workflows & Actualization**
-- Automates the labor-intensive process of reconciling plan vs. actual delivery
-- Streamlined approval and sign-off workflows
-- Reduces manual data entry and discrepancy resolution time
-- Campaign status tracking with real-time alerts
+### Argus by MINT (Media Accountability)
+- Monitoring of commercial spend to check investments run as agreed
+- Cost and quality audit against negotiated commitments and market benchmarks
+- Pitch pricing management and agency deal tracking, including an agency scorecard combining delivery, productivity and survey input
 
-### 🔗 **Integrations & Ecosystem**
-- Partnerships with Celonis, AWS, and EY for enterprise workflow connectivity
-- Alliances with major data and measurement providers
-- Acquired Redmill Solutions and info³ to extend data and analytics capabilities
-- API-based connectivity for custom enterprise integrations
+### Financial Management
+- Purchase order and invoice reconciliation against contracts and platform-reported spend
+- Flags mismatches and duplicates
+- ERP integration (for example SAP) strengthened by the info³ acquisition
+
+### Ecosystem
+- Partner logos on mint.ai include IBM, Celonis, EY and Accenture Song
+- Connects to activation platforms, ad servers, analytics and business systems through APIs and pre-built integrations
 
 ## Business Impact
 
-- **Reduced Manual Work**: Automated actualization eliminates time-consuming reconciliation tasks
-- **Faster Campaign Cycles**: AI agents accelerate plan-to-execution timelines
-- **Better Budget Control**: Predictive insights help teams reallocate spend before campaigns underperform
-- **Enterprise Scalability**: Built for high-volume, complex advertising operations across global teams
+MINT publishes vendor case studies rather than independent benchmarks. Examples on its site include $300M in media value improvements identified for a global food advertiser across 90+ markets, and a telco group reporting a 36% cut in operational costs and a 15% cut in CPA. Treat these as vendor-reported results.
 
-## Enterprise Features
+## Pricing
 
-### 🏢 **Enterprise-Grade Architecture**
-- Multi-client and multi-market campaign management
-- Role-based permissions and governance controls
-- Compliance and audit trail capabilities for regulated industries
-- Data residency and security options for global organizations
-
-### 📊 **Advanced Analytics**
-- Cross-channel performance reporting and attribution
-- Predictive scenario planning for budget optimization
-- Historical performance benchmarking
-- Custom dashboards for media and executive stakeholders
-
-### 🛡️ **Security & Compliance**
-- Enterprise-grade security aligned with global data standards
-- Audit trails for campaign approvals and changes
-- Data protection compliance for GDPR and other frameworks
-- Secure multi-tenant architecture
-
-## Getting Started
-
-### 📋 **Implementation**
-- MINT.ai is an enterprise platform — implementation is managed with dedicated onboarding support
-- Scoped to annual media spend, number of seats, and campaign volume
-- Integration setup with existing agency systems and data sources
-- Training provided for all user roles
-
-### 💰 **Pricing**
-- **Enterprise / Custom Only**: MINT.ai pricing is not publicly available and is tailored to each client
-- Pricing is based on three factors: annual media spend, number of seats, and number of campaigns
-- Contact MINT.ai directly or request a demo for a pricing consultation
+MINT does not publish prices. Its homepage says it is designed for enterprise teams with "transparent pricing", and commercial terms are agreed through its sales team. No self-serve plan or free trial is advertised.
 
 ## Perfect For
 
-- **Enterprise Marketing Teams**: Managing large, multi-channel advertising budgets with complex actualization requirements
-- **Media Agencies**: Running high-volume client campaigns that require automated reconciliation and AI-driven optimization
-- **Media Planners**: Teams that want AI-assisted planning recommendations backed by cross-channel performance data
-- **Budget Managers**: Finance-side users who need accurate, automated reconciliation of planned vs. actual spend
-- **Global Advertisers**: Organizations running multi-market campaigns who need scalable workflow automation
-
-## Why Choose MINT.ai?
-
-✅ **Multi-Agent AI**: One of the first media planning platforms to deploy collaborative AI agents across planning tasks  
-✅ **Automated Actualization**: Reduces one of the most time-intensive tasks in media operations  
-✅ **Enterprise Ecosystem**: Deep partnerships with Celonis, AWS, and EY for enterprise-grade deployments  
-✅ **Award-Winning Platform**: Named Best Marketing Campaign Management Platform at the 2025 MarTech Breakthrough Awards  
-✅ **Acquisitive Growth**: Strengthened data capabilities through acquisitions of Redmill Solutions and info³  
+- **Enterprise Marketing Teams**: Governing large, multi-market media budgets
+- **Procurement and Finance Teams**: Reconciling invoices, auditing agency delivery and tracking deal terms
+- **Media Agencies**: Agencies working inside a client's MINT environment
+- **Global Advertisers**: Organisations that need one view of media investment across many markets
 
 ## Frequently Asked Questions
 
-**How much does MINT.ai cost?**
-MINT.ai uses custom enterprise pricing based on annual media spend, number of seats, and number of campaigns managed. There is no publicly listed price — contact MINT.ai for a demo and pricing proposal.
+**How much does MINT cost?**
+MINT does not publish pricing. It sells enterprise contracts through its sales team.
 
-**Is MINT.ai the same as Mint the personal finance app?**
-No. MINT.ai (formerly Myntelligence Mint) is an enterprise media planning and buying platform, entirely separate from the consumer budgeting app Mint that was discontinued by Intuit. MINT.ai is specifically built for advertising and media teams.
+**Is MINT the same as Mint the personal finance app?**
+No. MINT (mint.ai) is enterprise advertising software and has no connection to the consumer budgeting app called Mint.
 
-**What is the Multi-Agent AI system in MINT.ai?**
-Launched in March 2025, MINT.ai's Multi-Agent System deploys multiple AI agents that work collaboratively on media planning tasks — from automating actualization to generating predictive planning insights. Each agent handles a specialized function, reducing the need for manual intervention across the campaign lifecycle.
+**What is Argus by MINT?**
+Argus is MINT's media accountability solution. It monitors commercial spend, benchmarks costs and quality against commitments and the market, and helps teams recover value from under-delivering investments.
 
-**How does MINT.ai compare to Mediaocean?**
-Both MINT.ai and [Mediaocean](/mediaocean) serve enterprise media operations. Mediaocean has deeper roots in financial management and broadcast buying, while MINT.ai differentiates with its AI-first approach to planning automation and its Multi-Agent AI system for real-time campaign management.
+**How does MINT compare to Mediaocean?**
+Both MINT and [Mediaocean](/mediaocean) serve enterprise media operations. Mediaocean has deep roots in agency buying, billing and finance, while MINT positions itself around advertiser-side governance, accountability and AI agents across the media lifecycle.
 
-**How does MINT.ai compare to Basis?**
-[Basis](/basis) is a strong digital-first media management platform with integrated DSP capabilities. MINT.ai covers a broader channel mix including traditional media, and its AI automation layer is more developed for complex actualization workflows at enterprise scale.
+**How does MINT compare to Basis?**
+[Basis](/basis) is a digital-first media management platform with integrated DSP capabilities, often used by agencies. MINT is aimed at large advertisers and focuses on governance, accountability and financial control across channels rather than buying.
 
-**Does MINT.ai offer a free trial?**
-No free trial is publicly offered. MINT.ai is an enterprise product with a consultative sales process. Demos are available upon request.
+**Does MINT offer a free trial?**
+No free trial or self-serve plan is advertised; MINT offers demos through its sales team.
 
 ## User Reviews & Social Proof
 
-MINT.ai has limited publicly available reviews — G2 shows low review volume with fewer than 10 reviews at this time.
+We found very few public user reviews of MINT. Independent recognition includes the **Best Marketing Campaign Management Platform** award in the 2025 MarTech Breakthrough Awards ([MINT blog](https://mint.ai/blog/mint-wins-best-marketing-campaign-management-platform-at-2025-martech-breakthrough-awards)).
 
-Available user feedback highlights ease of use and intuitive interface design:
+## MINT vs Alternatives
 
-> "Ease of use; intuitive, everything was laid out well." — MINT.ai user (limited attribution available due to low review volume)
+### MINT vs Mediaocean
+[Mediaocean](/mediaocean) is the established enterprise media management standard, known for financial reconciliation and agency buying. MINT competes with an advertiser-side governance and accountability layer and AI agents across planning, activation and finance.
 
-> "Pricing is based on three factors: Annual Media Spend, Seats, and Number of Campaigns." — MINT.ai user describing the pricing structure
-
-The platform was named **Best Marketing Campaign Management Platform** at the **2025 MarTech Breakthrough Awards**, providing independent recognition of its capabilities.
-
-## MINT.ai vs Alternatives
-
-### MINT.ai vs Mediaocean
-[Mediaocean](/mediaocean) is the established enterprise media management standard, known for financial reconciliation and broadcast buying. MINT.ai competes by offering a more modern AI-driven planning layer and automated actualization — appealing to teams looking to reduce manual reconciliation work.
-
-### MINT.ai vs Basis
-[Basis](/basis) integrates planning, buying, and DSP capabilities for digital-first teams. MINT.ai covers a wider channel scope and focuses more on enterprise workflow automation across both digital and traditional channels.
+### MINT vs Basis
+[Basis](/basis) integrates planning, buying, and DSP capabilities for digital-first teams. MINT covers a wider channel scope and focuses more on enterprise workflow automation and financial control across both digital and traditional channels.
 
 ### MINT.ai vs Halliard
 [Halliard](/halliard) is a more accessible media planning OS with a free individual plan. MINT.ai targets enterprise-scale operations with its AI agents and deep actualization capabilities. Teams at the enterprise level with high actualization complexity may evaluate MINT.ai; smaller and mid-market teams often find Halliard a better fit.
 
-### MINT.ai vs Camphouse
-[Camphouse](/camphouse) offers a collaborative planning interface for global teams. MINT.ai differentiates with its AI automation layer, particularly for actualization and predictive planning at larger campaign volumes.
+### MINT vs Camphouse
+[Camphouse](/camphouse) offers a collaborative planning interface for global teams. MINT differentiates with its accountability, ad ops and financial management modules for very large advertisers.
 
 ## Recent Updates (2025–2026)
 
-- **March 2025**: Launched Multi-Agent AI System for media teams — collaborative AI agents handling planning, actualization, and optimization tasks
-- **2025**: Acquired Redmill Solutions and info³ to strengthen data consolidation and analytics capabilities
-- **2025**: Formed strategic partnerships with Celonis, AWS, and EY for enterprise workflow integration
-- **2025**: Named Best Marketing Campaign Management Platform at the MarTech Breakthrough Awards
-- **2025**: Launched AI Optimization Agent for in-flight campaign performance improvement
+- **2025-08-11:** Acquired Redmill Solutions, a media planning intelligence company whose TUK-TUK platform covers media planning, post-campaign data, agency performance, procurement and competitive reporting. ([source](https://www.mrweb.com/drno/news38660.htm))
+- **2025:** Named Best Marketing Campaign Management Platform in the 2025 MarTech Breakthrough Awards. ([source](https://mint.ai/blog/mint-wins-best-marketing-campaign-management-platform-at-2025-martech-breakthrough-awards))
+- **2025-02-06:** Acquired info³, which builds media planning and intelligence software integrated with ERP platforms such as SAP. ([source](https://www.advanced-television.com/2025/02/06/mint-acquires-info%C2%B3/))
+- **2024-10-01:** Announced a strategic partnership with Redmill Solutions, ahead of the 2025 acquisition. ([source](https://www.silicon.co.uk/press-release/mint-and-redmill-solutions-transform-advertising-workflows-announcing-a-global-partnership-for-end-to-end-media-planning-and-campaign-execution))
+
+## Sources
+
+- MINT homepage: https://www.mint.ai/ (accessed Nov 2026)
+- MINT Delivery & Performance and Argus page: https://www.mint.ai/products-delivery-performance (accessed Nov 2026)
+- MINT blog, 2025 MarTech Breakthrough Award: https://mint.ai/blog/mint-wins-best-marketing-campaign-management-platform-at-2025-martech-breakthrough-awards (accessed Nov 2026)
+- Daily Research News, MINT acquires Redmill Solutions: https://www.mrweb.com/drno/news38660.htm (accessed Nov 2026)
+- Advanced Television, MINT acquires info³: https://www.advanced-television.com/2025/02/06/mint-acquires-info%C2%B3/ (accessed Nov 2026)
+- Silicon UK, MINT and Redmill partnership release: https://www.silicon.co.uk/press-release/mint-and-redmill-solutions-transform-advertising-workflows-announcing-a-global-partnership-for-end-to-end-media-planning-and-campaign-execution (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
@@ -193,4 +169,4 @@ The platform was named **Best Marketing Campaign Management Platform** at the **
 - **[Best Media Planning Tools for 2026](/blog/best-media-planning-tools-2026)** — From our blog
 
 
-[Visit MINT.ai →](https://www.mint.ai/)
+[Visit MINT →](https://www.mint.ai/)

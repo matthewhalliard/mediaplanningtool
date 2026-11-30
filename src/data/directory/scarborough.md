@@ -1,9 +1,9 @@
 ---
 id: scarborough
 title: Scarborough
-seoTitle: "Scarborough Nielsen Pricing 2026: Local Market Data"
-h1: "Scarborough Nielsen Pricing 2026: Local Market Data"
-description: "Nielsen Scarborough: enterprise local consumer data from $50K+/year. Compare vs. GWI and MRI-Simmons for audience planning."
+seoTitle: "Nielsen Scarborough: Local Market Consumer Data, Pricing & Alternatives"
+h1: "Nielsen Scarborough: Local Market Consumer Data, Pricing & Alternatives"
+description: "Nielsen Scarborough local market consumer data: 330,000+ US surveys a year, $395 Industry Reports, quoted full access and Scarborough segments in Nielsen ONE. Compare vs MRI-Simmons and GWI."
 tags:
   - audience-analytics
   - media-planning
@@ -29,115 +29,114 @@ functionality:
   - Nielsen ONE Integration
 pricing: Enterprise
 category: Consumer Insights Platform
+atAGlance:
+  price: "Industry Reports listed at $395 each (Nielsen marketplace, Nov 2026); Comprehensive Scarborough Access by quote"
+  bestFor: "US planners and local media sellers who need consumer, shopping and media habits by DMA."
+  strengths:
+    - "330,000+ US surveys a year across 2,000+ categories"
+    - "Local data by DMA for market-by-market planning"
+    - "Low-cost Industry Reports for one category"
+    - "200+ Scarborough segments in Nielsen ONE since February 2026"
+  drawbacks:
+    - "US only; no international coverage"
+    - "Industry Reports are licensed for reporting only, not targeting, buying or sales"
+    - "Full access pricing is not published"
+  alternatives:
+    - "mri-simmons"
+    - "gwi"
+    - "resonate"
+    - "comscore"
+lastChecked: 2026-11-30
 ---
 
-**Local market consumer intelligence across 83+ DMAs, now powering advanced audience segments in Nielsen ONE**
+**Nielsen Scarborough is a survey-based source of local US consumer and media data, sold as single-category Industry Reports or as full access across all DMAs.**
 
-Scarborough is a Nielsen consumer intelligence platform delivering in-depth local market data for media planners, local advertisers, and market researchers. Covering 83+ Designated Market Areas (DMAs) through 330,000+ annual surveys across 2,000+ product and service categories, Scarborough provides the local consumer data used to build audience strategies and justify media investments. In February 2026, Nielsen introduced 200+ new advanced audience segments via Scarborough data within the Nielsen ONE cross-platform planning suite.
+Scarborough is a Nielsen product. Nielsen says it runs 330,000+ surveys a year across the US and covers 2,000+ categories, including leisure activities, shopping, purchasing and media consumption. Media planners, local broadcasters and agencies use it to profile audiences market by market and to support local TV, radio, digital and print plans. In February 2026 Nielsen added more than 200 advanced audience segments built on Scarborough data to Nielsen ONE, its cross-media planning and measurement product.
 
 ## Key Features
 
-### Local Market Consumer Intelligence
-- 330,000+ annual surveys across 83+ DMAs and local US markets
-- Consumer behavior, lifestyle, and media habit data at the local level
-- Regional purchasing patterns and product category preferences
-- Market-by-market comparison and indexing tools
-- Data across 2,000+ consumer categories including automotive, banking, and retail
+### Local Market Consumer Data
+- 330,000+ surveys a year throughout the US (Nielsen)
+- 2,000+ categories covering leisure, shopping, purchasing and media habits
+- Verticals listed by Nielsen include automotive, banking, grocery, healthcare, lifestyle, media, retail, sports, telecom, travel and voting
+- Cross-platform consumer profiles across digital and traditional media
 
-### Advanced Audience Segments
-- 200+ new advanced audience segments introduced in February 2026 via Nielsen ONE
-- Segments covering automotive, retail, lifestyle, political, and media habits
-- Audience data enriched with purchase behavior and brand preference signals
-- Privacy-compliant survey-based data collection
+### Audience Segments
+- Nielsen names segments such as Hispanic audiences, LGBTQ+ consumers, streamers, sports bettors and podcast audiences, plus custom audiences
+- 200+ advanced audience segments in Nielsen ONE covering automotive, retail, lifestyle, political and media habits such as local news use and heavy radio or social media use
 
-### Industry-Specific Reports
-- Individual industry reports available for purchase at $395 each (reporting only)
-- Categories include automotive, banking, insurance, healthcare, and retail
-- Reports provide actionable audience insights for sector-specific campaigns
-- No ad targeting access at the report tier; comprehensive access requires enterprise licensing
+### Scarborough Industry Reports
+- Single-industry reports with category data for 83 DMAs
+- Reports Nielsen lists include automotive, banking and finance, environmental, home improvement, leisure activities, restaurants and travel
+- Delivered as .xlsx; the environmental report page lists a July 2023 to October 2024 time period
+- Licensed for reporting use only: Nielsen says the license cannot be used for ad targeting, media buying or sales
 
-### Nielsen ONE Integration
-- Scarborough audience data feeds directly into Nielsen ONE for cross-media planning
-- Advanced audience segments usable in multi-platform campaign planning
-- Enables local audience insights to inform national cross-platform strategies
-- Hundreds of additional segments planned for release in 2026
+### Comprehensive Scarborough Access
+- Full access across all DMAs and industry categories
+- Lets users pull and build expanded reports and data tables
+- Sold through Nielsen sales rather than the online marketplace
 
-### Media Planning Support
-- Local audience profiling for TV, radio, digital, and print planning
-- DMA-level reach and targeting guidance
-- Competitive insights by local market
-- Cross-media behavior analysis at the local and regional level
-
-## Business Impact
-
-- Provides the foundational local audience data for markets across the US
-- February 2026 integration with Nielsen ONE dramatically expands segment utility for planners
-- Enables hyper-local media strategies backed by large-scale survey research
-- Widely used by local broadcasters, regional advertisers, and national agencies buying local market media
+### Nielsen ONE
+- Scarborough-based segments are available in Nielsen ONE for planning and measurement
+- In February 2026 AdExchanger reported the segments were not yet available for activation, and that Nielsen planned roughly 1,000 Scarborough-based segments for activation in Q2
 
 ## Pricing
 
-Scarborough pricing is **enterprise-level** with no publicly listed amounts for full access. Individual industry reports are available at **$395 each** (reporting only; does not include ad targeting capabilities). Comprehensive access — including advanced audience segments, full DMA coverage, and Nielsen ONE integration — requires custom enterprise licensing. Contact Nielsen sales for a quote.
+Nielsen's marketplace lists Scarborough Industry Reports at **$395 each** (seen November 2026). These are reporting-only licenses for one category. Comprehensive Scarborough Access has no published price; Nielsen offers demos and quotes through sales.
 
 ## Frequently Asked Questions
 
 **How much does Scarborough cost?**
-Individual Scarborough industry reports cost $395 each and provide data for research purposes only without ad targeting access. Full Scarborough platform access requires an enterprise license with custom pricing from Nielsen. Contact Nielsen sales for details.
+Nielsen's marketplace lists single Scarborough Industry Reports at $395. Full access across all DMAs and categories is quoted by Nielsen.
 
 **Is there a free version of Scarborough?**
-No. Scarborough does not offer a free tier. Individual reports start at $395; full platform access requires a custom enterprise contract.
+Nielsen does not list a free tier. Individual report pages offer a downloadable sample.
+
+**What can I do with a Scarborough Industry Report?**
+Nielsen states the report license is for reporting use only and cannot be used for ad targeting, media buying or sales. Those uses need a broader license.
 
 **How does Scarborough compare to MRI-Simmons?**
-Both Scarborough and [MRI-Simmons](/mri-simmons) provide consumer research data for media planning, but they differ in focus. Scarborough emphasizes local market intelligence across 83+ DMAs with a strength in local broadcast and DMA-specific planning. MRI-Simmons focuses on national consumer psychographics and brand behavior with the Catalyst platform for audience activation. Many agencies use both for complementary research.
+Both are US survey-based consumer data sources used in media planning. Scarborough is built around local markets and DMAs; [MRI-Simmons](/mri-simmons) is known for national consumer and media research. Many agencies use both.
 
-**How does Scarborough integrate with Nielsen ONE?**
-In February 2026, Nielsen introduced 200+ new advanced audience segments built from Scarborough data into the Nielsen ONE cross-platform planning suite. These segments can be used for planning and campaign targeting across multiple media platforms within the Nielsen ONE environment.
-
-**What markets does Scarborough cover?**
-Scarborough covers 83+ Designated Market Areas (DMAs) across the United States, with 330,000+ annual surveys. It provides granular local market data for media buyers planning local TV, radio, digital, and print campaigns.
-
-**Is Scarborough useful for national advertisers?**
-Yes. National advertisers use Scarborough to understand local market nuances when tailoring campaigns for specific DMAs. Its Nielsen ONE integration also makes Scarborough data accessible within national cross-platform planning workflows.
-
-**What product categories does Scarborough cover?**
-Scarborough covers 2,000+ consumer categories including automotive, banking, retail, healthcare, insurance, media habits, lifestyle, and political behavior.
-
-## User Reviews & Social Proof
-
-No specific G2 or Capterra reviews are available for Scarborough as a standalone product. Nielsen overall holds a 3.8/5 rating on G2 from 92 reviews. General Nielsen audience data feedback highlights the depth of data and segmentation capabilities.
-
-> "Deep audience data and segmentation capabilities allow us to build fine-grade segments." — G2 reviewer, Nielsen Marketing Cloud
-
-Scarborough is widely referenced in industry literature as the standard source for local market consumer data used by agencies planning local TV and radio buys.
+**How does Scarborough connect to Nielsen ONE?**
+Since February 2026, more than 200 advanced audience segments built on Scarborough data are available in Nielsen ONE for planning and measurement, with more segments planned.
 
 ## Scarborough vs Alternatives
 
 ### Scarborough vs MRI-Simmons
-[MRI-Simmons](/mri-simmons) provides national consumer research with 60,000+ data elements covering psychographics, brand preferences, and media consumption through its Catalyst platform. Scarborough is stronger for DMA-level local planning and has deep coverage of local market consumer behavior across 83+ US markets. They are frequently used together.
-
-### Scarborough vs Telmar Helixa
-[Telmar Helixa](/telmar-helixa) is an AI-powered audience intelligence platform offering psychographic and behavioral profiling. Scarborough offers survey-based local market data with DMA-level granularity. Telmar Helixa's AI analysis can complement Scarborough's foundational data.
-
-### Scarborough vs Comscore
-[Comscore](/comscore) focuses on cross-platform campaign measurement and digital audience analytics. Scarborough focuses on consumer behavior, lifestyle, and local market data from surveys. Comscore is better for measuring campaign delivery; Scarborough is better for planning-stage consumer profiling.
+[MRI-Simmons](/mri-simmons) is a US consumer research source focused on national audiences. Scarborough is stronger when the plan is built market by market across DMAs. They are often used together.
 
 ### Scarborough vs GWI
-GWI provides global survey-based consumer research with behavioral and psychographic data. Scarborough focuses on local US market intelligence with DMA-level coverage. For US-only local market planning, Scarborough's depth is unmatched; for global or international research, GWI is broader.
+[GWI](/gwi) runs survey-based consumer research across many countries. Scarborough is US only but goes down to local markets. For international plans GWI is broader; for local US plans Scarborough is more specific.
 
-## Recent Updates (2025–2026)
+### Scarborough vs Comscore
+[Comscore](/comscore) measures audiences and campaign delivery across platforms. Scarborough describes who consumers are and what they buy and watch, from surveys. Comscore fits measurement; Scarborough fits planning-stage profiling.
 
-- **February 2026**: Nielsen introduced 200+ new advanced audience segments in Nielsen ONE built from Scarborough data, covering automotive, retail, lifestyle, political behavior, and media habits
-- **February 2026**: Nielsen announced plans to release hundreds of additional Scarborough-powered segments within Nielsen ONE in the coming months
-- **Ongoing**: Continued expansion of Scarborough's coverage within the Nielsen ONE cross-platform planning environment
+### Scarborough vs Telmar Helixa
+[Telmar Helixa](/telmar-helixa) sells analysis and planning software that works on consumer and media survey data. Scarborough is a data source rather than planning software.
+
+## Recent Updates (2026)
+
+- **2026-02-25:** Nielsen introduced 200+ advanced audience segments built on Scarborough data in Nielsen ONE, with hundreds more planned. ([source](https://www.nielsen.com/news-center/2026/nielsen-utilizes-scarborough-to-introduce-200-new-advanced-audience-segments-via-nielsen-one/))
+- **2026-02-25:** AdExchanger reported the segments were available for planning and measurement but not yet activation, with about 1,000 planned for activation in Q2. ([source](https://www.adexchanger.com/tv-2/tv-media-buyers-want-outcomes-so-nielsen-is-introducing-more-advanced-audiences/))
+
+## Sources
+
+- Nielsen, Scarborough product page: https://www.nielsen.com/solutions/audience-measurement/scarborough/ (accessed Nov 2026)
+- Nielsen marketplace, Scarborough Industry Reports: https://www.nielsen.com/marketplace/category/consumer-insights/scarborough/ (accessed Nov 2026)
+- Nielsen marketplace (Thailand), Scarborough Industry Report price listing: https://www.nielsen.com/th/marketplace/ (accessed Nov 2026)
+- Nielsen, Environmental Scarborough Industry Report: https://www.nielsen.com/report/environmental-scarborough-industry-report/ (accessed Nov 2026)
+- Nielsen, Nielsen utilizes Scarborough to introduce 200+ new advanced audience segments via Nielsen ONE (February 2026): https://www.nielsen.com/news-center/2026/nielsen-utilizes-scarborough-to-introduce-200-new-advanced-audience-segments-via-nielsen-one/ (accessed Nov 2026)
+- AdExchanger, TV media buyers want outcomes, so Nielsen is introducing more advanced audiences (February 25, 2026): https://www.adexchanger.com/tv-2/tv-media-buyers-want-outcomes-so-nielsen-is-introducing-more-advanced-audiences/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
 - **[Halliard](/halliard)** — Media planning platform with built-in audience reach and frequency tools across 18+ channels
-- **[MRI-Simmons](/mri-simmons)** — National consumer intelligence with 60,000+ data elements and the Catalyst activation platform
-- **[Comscore](/comscore)** — Cross-platform campaign measurement and Proximic contextual targeting
-- **[Nielsen Media Impact](/nielsen-media-impact)** — Cross-media simulation and planning tool using Nielsen audience data
-- **[Telmar Helixa](/telmar-helixa)** — AI-powered audience intelligence and psychographic profiling
-- **[GWI](/gwi)** — Global consumer research platform with behavioral and lifestyle data
+- **[MRI-Simmons](/mri-simmons)** — US consumer and media research
+- **[Comscore](/comscore)** — Cross-platform audience measurement
+- **[Nielsen Media Impact](/nielsen-media-impact)** — Nielsen's cross-media planning tool
+- **[Telmar Helixa](/telmar-helixa)** — Audience insight and media planning software
+- **[GWI](/gwi)** — Global survey-based consumer research
 
 
 ### 📚 Planning Resources

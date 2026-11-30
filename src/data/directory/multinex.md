@@ -1,9 +1,9 @@
 ---
 id: multinex
 title: Mutinex
-seoTitle: "Mutinex Pricing 2026: AI MMM Platform, Custom Plans"
-h1: "Mutinex Pricing 2026: AI MMM Platform, Custom Plans"
-description: "Mutinex is an AI marketing mix modeling platform with custom enterprise pricing. Compare vs. Recast, Measured, and Northbeam for MMM."
+seoTitle: "Mutinex Review: GrowthOS, MAITE AI and MMM Pricing"
+h1: "Mutinex Review: GrowthOS, MAITE AI and MMM Pricing"
+description: "Mutinex is a commercial mix modeling (MMM) company with GrowthOS, the MAITE AI consultant and geo experiments. Pricing is by demo. Compare with Recast and Measured."
 tags:
   - media-planning
   - audience-analytics
@@ -17,108 +17,125 @@ targetUsers:
   - Media strategists
   - Cross-channel planners
 functionality:
-  - Predictive analytics
-  - Audience insights
-  - Cross-channel planning
-  - Investment optimization
+  - Marketing mix modeling
+  - Scenario and budget planning
+  - Geo experiments
+  - AI consultant (MAITE)
+  - Automated data preparation (DataOS)
 pricing: Enterprise
 category: Marketing Mix Modeling & Media Optimization
+atAGlance:
+  price: "Not published; pricing by demo request (mutinex.co, Nov 2026)"
+  bestFor: "Marketing and finance leaders at larger brands who want an always-on mix model to plan and defend budgets."
+  strengths:
+    - "GrowthOS combines MMM, planning, DataOS and the MAITE AI consultant"
+    - "Experiments pairs geo incrementality tests with the mix model"
+    - "WARC benchmarks and case studies available inside MAITE"
+    - "Publishes an open-source MMM validation framework"
+  drawbacks:
+    - "No public pricing"
+    - "Experiments is limited to Advanced and Enterprise customers in the US and Australia"
+    - "Few independent public user reviews"
+  alternatives:
+    - "recast"
+    - "measured"
+    - "optimine"
+    - "circana-marketing-mix"
+lastChecked: 2026-11-30
 ---
 
-**AI-powered marketing mix modeling and media investment optimization for growth-focused marketers**
+**Mutinex is a commercial mix modeling (MMM) company whose GrowthOS platform helps marketing and revenue leaders measure what marketing contributes and plan budgets.**
 
-Mutinex is a marketing mix modeling platform built for brands and agencies that want continuous, AI-driven insight into how media spend is driving growth. Rather than running MMM as an annual or quarterly exercise, the platform is designed for ongoing optimization—giving teams a working model they can use for budget decisions in real time. Its GrowthOS product suite combines MMM with scenario planning, data integration, and an AI consultant called MAITE.
+Mutinex (often misspelled "Multinex") positions its platform as a faster, lower-cost alternative to legacy MMM. Instead of a once-a-year modeling project, GrowthOS is meant to give teams a working model they can use for ongoing budget decisions. The company lists offices in Sydney, Melbourne and New York, and its site says it is trusted by leaders at 100+ global brands, naming brands such as Optus, Samsung, Hershey's, ING, Asahi, Kia, Turo and Domino's.
 
 ## Key Features
 
-### AI-Powered MMM (MAITE)
-- MAITE is the platform's conversational AI consultant, built on top of the MMM model
-- Interprets model outputs and provides strategic media recommendations
-- WARC partnership integration into MAITE and GrowthOS (launched November 2025)
-- Designed to make MMM results accessible to non-technical stakeholders
+### GrowthOS
+- Mutinex's core platform for measuring marketing contribution, planning budgets and tracking progress against growth targets
+- Includes GrowthOS On-Demand, a self-serve option launched in May 2026 in which agents handle data upload, validation and model runs
+- Mutinex says On-Demand can turn media, sales and pricing data into decisions in under 24 hours; it currently supports single-node deployments only
 
-### Predictive Analytics and Scenario Planning
-- Forward-looking budget scenario modeling
-- Channel-level contribution analysis and forecasting
-- Cross-channel media optimization based on historical performance
-- Campaign-varying MMM that updates as new data arrives
+### MAITE
+- MAITE is Mutinex's AI growth and data science consultant, built on top of the mix model
+- Interprets model outputs and answers questions in plain language for non-technical stakeholders
+- Since November 2025, MAITE and GrowthOS include access to WARC's library of campaigns, benchmarks and strategic insights
 
-### Data Integration (DataOS)
-- Connects to multiple data sources including media platforms, CRM, and sales data
-- Standardizes inputs for cleaner, more reliable model outputs
-- Supports both first-party and third-party data integration
+### DataOS
+- Automated data preparation that gets media, sales and other inputs ready for modeling
 
-### Market Mixer
-- Accounts for external market factors (seasonality, economic signals, competitive spend)
-- Improves model accuracy by separating media effects from market conditions
-- Useful for brands operating in competitive or seasonally-driven categories
+### Experiments
+- Launched in October 2026, Experiments pairs geo incrementality tests with the MMM
+- Helps teams pick budget moves worth testing, design a geo test for each, and feed results back into the model
+- Available to Advanced and Enterprise customers in the US and Australia with regional modeling
 
-## Business Impact
+### AI Signals
+- An AI Visibility dashboard in GrowthOS that tracks a brand's weekly presence in answers from ChatGPT, Claude, Gemini and Perplexity
+- Models that visibility against marketing mix data to show which activities move with it
+- In early access since August 2026
 
-- **Continuous optimization**: MMM runs on an ongoing basis rather than as a periodic project
-- **Accessible insights**: MAITE translates model outputs into plain-language recommendations
-- **Cross-channel visibility**: Unified view of media contribution across all channels
-- **Faster decisions**: Scenario planning tools support quicker budget reallocation
+### Open MMM Validation Framework
+- A free, open-source toolkit for testing any MMM, open or proprietary
+- Covers predictive accuracy, cross-validation, ROI stability and robustness
 
 ## Pricing
 
-Mutinex does not publish pricing publicly. The platform is enterprise-only, and pricing is available through a sales consultation. Given the scope of the platform (continuous MMM, AI consultant, data integration), enterprise subscription pricing is expected. Contact Mutinex directly for a quote.
+Mutinex does not publish pricing. Its site offers a demo request, and GrowthOS On-Demand is presented as a self-serve route, but no price is listed for either. Contact Mutinex for a quote.
 
 ## Perfect For
 
-- **Marketers**: Optimizing cross-channel media investments with data-backed models
-- **Media Strategists**: Using predictive insights to inform channel mix decisions
-- **Cross-Channel Planners**: Coordinating budget allocation across many media types
+- **Marketers**: Planning and defending cross-channel budgets with a mix model
+- **Media Strategists**: Using scenario planning to inform channel mix decisions
+- **Cross-Channel Planners**: Testing budget moves with geo experiments before scaling them
 
 ## Frequently Asked Questions
 
 **Is Mutinex free?**
-No. Mutinex is an enterprise platform with no free tier. Contact the sales team for pricing information.
+No free plan is listed. The Open MMM Validation Framework is free and open source, but GrowthOS is sold through a demo and sales process.
 
 **How much does Mutinex cost?**
-Pricing is not publicly available. As an enterprise MMM platform, costs are likely significant and customized based on company size, data volume, and feature requirements.
+Mutinex does not publish prices. Request a demo for a quote.
 
-**Is it Mutinex or Mutinex?**
+**Is it Mutinex or Multinex?**
 The company's name is Mutinex (mutinex.co). "Multinex" is a common misspelling.
 
 **What is GrowthOS?**
-GrowthOS is Mutinex's product suite that brings together its MMM capabilities, the MAITE AI consultant, scenario planning tools, and data integration. It is positioned as an operating system for marketing investment decisions rather than a one-time analysis tool.
-
-**How does Mutinex compare to Northbeam?**
-[Northbeam](/northbeam) focuses on multi-touch attribution and media mix modeling for direct-to-consumer and e-commerce brands, with pricing starting at $1,500/month. Mutinex targets larger enterprise brands with more complex channel mixes and offers a conversational AI layer (MAITE) on top of its MMM. The two tools serve different market segments and use different primary methodologies.
-
-**Does Mutinex replace traditional MMM consulting?**
-Mutinex is designed to complement or replace traditional MMM consulting by making models continuous and self-service. However, the platform still requires setup, data integration, and interpretation—it is not fully plug-and-play. The MAITE AI consultant is designed to reduce reliance on analysts for routine interpretation.
+GrowthOS is Mutinex's platform for measuring marketing contribution and planning budgets. It brings together the mix model, the MAITE AI consultant, DataOS data preparation, Experiments and AI Signals.
 
 **Is there a WARC integration?**
-Yes. In November 2025, Mutinex announced a partnership with WARC that integrates WARC's marketing effectiveness data directly into MAITE and GrowthOS, giving the AI model richer industry context for its recommendations.
+Yes. On November 24, 2025, WARC and Mutinex announced a partnership that gives MAITE and GrowthOS users access to WARC's campaign library, benchmarks and strategic insights within their workflows.
 
-## User Reviews & Social Proof
-
-Mutinex has very limited public review data. G2 shows a rating of 2.5/5 based on a single review, which is not statistically meaningful. No representative user quotes were available from public review platforms at the time of writing.
-
-The platform is relatively early-stage in terms of public profile, but has attracted notable senior hires from Nielsen and Kantar (including Jon and Jess Betts and Andie Potter in 2025), signaling growth in its industry credibility.
+**How does Mutinex compare to Northbeam?**
+[Northbeam](/northbeam) focuses on attribution for direct-to-consumer and e-commerce brands. Mutinex is built around commercial mix modeling and geo experiments for brands with broad channel mixes, with an AI consultant (MAITE) on top.
 
 ## Mutinex vs Alternatives
 
-### Mutinex vs Northbeam
-[Northbeam](/northbeam) is a multi-touch attribution and MMM platform for DTC and e-commerce brands. It starts at $1,500/month with transparent self-serve pricing. Mutinex targets larger enterprise advertisers with more complex cross-channel needs and offers a conversational AI consultant. Northbeam is more accessible for mid-market brands; Mutinex is positioned for enterprise scale.
-
 ### Mutinex vs Measured
-[Measured](/measured) is an incrementality-focused measurement platform that uses holdout testing to quantify media contribution. Mutinex uses econometric MMM as its core methodology. Both answer "which media is working?" but through different approaches. Brands often compare both during vendor evaluations.
+[Measured](/measured) is an incrementality-focused measurement platform built around holdout testing. Mutinex's core is the mix model, with geo experiments added through Experiments. Both answer "which media is working?" through different starting points.
 
 ### Mutinex vs Recast
-[Recast](/recast) is a Bayesian MMM platform with transparent methodology and self-serve options. It skews toward technically sophisticated teams. Mutinex adds an AI consultant layer (MAITE) and enterprise data integration, making it more accessible for non-technical stakeholders but at likely higher cost.
+[Recast](/recast) is a Bayesian MMM platform that skews toward technically sophisticated teams. Mutinex adds an AI consultant layer (MAITE) and automated data preparation aimed at non-technical stakeholders.
 
 ### Mutinex vs Optimine
-[Optimine](/optimine) is a marketing mix modeling platform with a focus on speed and scenario planning. Both tools serve brands looking for continuous MMM rather than periodic projects. The platforms differ in methodology specifics and the depth of their AI layers.
+[Optimine](/optimine) is another marketing mix modeling platform focused on scenario planning. Both serve brands that want continuous MMM rather than periodic projects.
 
 ## Recent Updates (2025–2026)
 
-- **November 2025**: WARC partnership announced, integrating WARC marketing effectiveness data into MAITE and GrowthOS—adding industry benchmarking context to AI recommendations.
-- **2025**: Senior leadership hires from Nielsen and Kantar (Jon and Jess Betts, Andie Potter), strengthening the platform's media measurement expertise.
-- **2025**: Launch of open-source MMM testing suite, signaling engagement with the broader measurement community.
-- **2025**: Campaign-varying MMM update released, enabling models to update dynamically as new campaign data arrives.
+- **October 2026**: Launched Experiments in GrowthOS, combining geo incrementality tests with the MMM.
+- **August 2026**: AI Signals went live in early access, tracking brand visibility in AI answers.
+- **May 2026**: Launched GrowthOS On-Demand, a self-serve option for building commercial mix models.
+- **November 2025**: WARC partnership announced, bringing WARC campaigns and benchmarks into MAITE and GrowthOS.
+- **July 2025**: Launched an open-source testing suite for marketing measurement.
+- **January 2025**: Announced senior hires from Nielsen, Kantar and PHD, and Turo named Mutinex its global marketing partner.
+
+## Sources
+
+- Mutinex home page: https://mutinex.co/ (accessed Nov 2026)
+- Mutinex news: https://mutinex.co/resources/news/ (accessed Nov 2026)
+- GrowthOS On-Demand is here: https://mutinex.co/insights/growthos-on-demand-is-here (accessed Nov 2026)
+- Introducing Experiments in GrowthOS: https://mutinex.co/insights/introducing-experiments-in-growthos (accessed Nov 2026)
+- Signals is live: https://mutinex.co/insights/ai-visibility-and-signals-are-live (accessed Nov 2026)
+- Open MMM Validation Framework: https://mutinex.co/open-mmm-validation-framework (accessed Nov 2026)
+- WARC and Mutinex partnership release (Business Wire via FinancialContent): https://markets.financialcontent.com/clarkebroadcasting.mycentraloregon/article/bizwire-2025-11-24-warc-and-mutinex-unite-to-give-marketers-their-own-answers-on-demand-and-growth-operating-system (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
@@ -140,4 +157,4 @@ The platform is relatively early-stage in terms of public profile, but has attra
 - **[Top 10 Post-Campaign Reporting Tools](/blog/2025-01-15-top-10-post-campaign-reporting-tools-2025)** — From our blog
 
 
-[Visit Mutinex →](https://www.multinex.com/)
+[Visit Mutinex →](https://mutinex.co/)

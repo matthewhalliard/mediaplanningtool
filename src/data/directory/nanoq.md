@@ -1,8 +1,8 @@
 ---
 id: nanoq
 title: NanoQ
-seoTitle: "NanoQ: Pricing, Reviews & Features 2026"
-h1: "NanoQ: Pricing, Reviews & Features 2026"
+seoTitle: "NanoQ by Nano Interactive: Agentic AI Media Planner, Features and Access"
+h1: "NanoQ by Nano Interactive: Agentic AI Media Planner"
 description: Agentic AI media planner from Nano Interactive for privacy-friendly, intent-driven programmatic audience planning and activation using natural-language briefs.
 tags:
   - media-planning
@@ -24,39 +24,57 @@ functionality:
   - AI Brief-to-Segment Generation
   - Intent Targeting
   - Multi-market Activation
-pricing: Waitlist / Not public
+pricing: Not public
 category: AI Media Planning Tool
+atAGlance:
+  price: "Not published; access via demo, launched with a waiting list (ExchangeWire, Mar 2026; Nano Interactive website, Nov 2026)"
+  bestFor: "Programmatic planners who want to turn a written brief into ID-free intent audiences that can be reused across many markets and languages."
+  strengths:
+    - "Generates custom intent segments from a natural-language brief"
+    - "Recommends prebuilt segments from Nano's Intent Library"
+    - "Designed to activate across 100 languages without rebuilding segments per market"
+    - "Nano says client data is never shared or used to train the models"
+  drawbacks:
+    - "New (launched March 2026) with no independent reviews or published results"
+    - "Tied to Nano Interactive's own intent data and activation"
+    - "No public pricing"
+  alternatives:
+    - "comscore"
+    - "quantcast"
+    - "the-trade-desk"
+lastChecked: 2026-11-30
 ---
 
 **Agentic AI media planning for intent-driven programmatic audiences — from brief to activation.**
 
-NanoQ is an agentic AI media planner from Nano Interactive designed to speed up programmatic audience planning, creation, and activation.
-From a natural-language brief, NanoQ can generate bespoke audience segments and recommend relevant off-the-shelf segments from Nano’s “Intent Library,” aiming to replace fragmented, manual planning workflows.
+NanoQ is an agentic AI media planner from Nano Interactive, a company that describes itself as a specialist in privacy-friendly intent data and ID-free targeting. Nano launched NanoQ on 9 March 2026 ([ExchangeWire](https://www.exchangewire.com/blog/2026/03/09/nano-interactive-launches-nanoq-agentic-media-planner-built-to-transform-programmatic-planning/)). From a natural-language brief, NanoQ generates bespoke audience segments and recommends relevant off-the-shelf segments from Nano's Intent Library, a continuously refreshed taxonomy.
 
 ## Key Features
 
-### Brief → Segment Generation
+### Brief to Segment Generation
 - Turn a natural-language brief into custom audience segments
-- Surface recommended “Intent Topics” (prebuilt segments) from a continuously refreshed taxonomy
-- Reduce planning cycles from hours to minutes (per Nano)
+- Multiple agents learn campaign objectives, brand values, landing page intent and sector trends; a coordinating agent proposes "Intent Topics" for the user to approve before segments are created or activated
+- Nano says that in tests a manual planning process was cut from hours to minutes
 
 ### Privacy-Friendly Intent Targeting
-- Built on Nano Interactive’s intent data intelligence (no reliance on third-party cookies)
-- Designed to maintain transparency and advertiser control versus black-box optimization
+- Built on Nano Interactive's intent data, which targets content and context rather than cookies or personal identifiers
+- Nano Interactive activates campaigns across display, video and CTV
 
-### Multi-Market Planning at Scale
-- Activate audiences across many regions/languages without recreating segments market-by-market
-- Intended to support global teams with consistent taxonomy + localized adjustments
+### Multi-Market Planning
+- Activate across 100 languages without manually repeating the process for each market
+- Nano positions NanoQ as finding new audiences as campaigns scale globally rather than copying one audience everywhere
 
-### Controls, Testing, and Governance
-- Topic prioritization and category refinements
-- Sentiment thresholds and market-level adjustments
-- Multivariate testing of segments to compare performance
+### Controls and Testing
+- Topic prioritisation and category refinements
+- Sentiment thresholds and market-specific adjustments
+- Affinity intent suggestions and multiple segment versions for multivariate testing
+
+### Deployment Options
+- Nano says NanoQ can be used as an embedded planning tool, an AI agent, or a modular plug-in within broader platforms
 
 ## Pricing
 
-NanoQ pricing is **not publicly listed**.
-At launch, NanoQ is presented as **demo + waiting list** access.
+NanoQ pricing is **not publicly listed**. At launch, Nano offered a demo and a waiting list; Nano Interactive's website now shows a "Get Started" link for NanoQ alongside demo booking.
 
 ## Frequently Asked Questions
 
@@ -67,38 +85,43 @@ NanoQ is an agentic AI media planner from Nano Interactive that uses natural-lan
 NanoQ is positioned for media planners and programmatic teams at agencies and brands who want faster audience planning and scalable activation across multiple markets.
 
 **Does NanoQ replace a DSP?**  
-No. NanoQ is a planning and audience creation layer; activation still depends on the buying/activation partners in your stack.
+No. NanoQ is a planning and audience creation layer; activation still runs through Nano and the buying partners in your stack.
 
 **Is NanoQ privacy-friendly?**  
-NanoQ is built on privacy-friendly intent data intelligence (rather than identity-based third-party cookie targeting) and is designed for privacy-constrained environments.
+Nano describes NanoQ as built on its privacy-friendly intent data, which does not rely on personal identifiers or third-party cookies.
 
 **Can NanoQ support global or multilingual campaigns?**  
-Yes — Nano says NanoQ can activate audiences across 100 languages/markets without repeating manual steps market-by-market.
+Nano says NanoQ can activate across 100 languages without repeating the process market by market.
 
 **Does NanoQ share or train on my data?**  
-Nano states that NanoQ uses industry-leading LLMs without sharing or training on client data.
+Nano says NanoQ uses industry-leading foundation models and that clients' data is never shared or used to train the models. It has not named the models.
 
 **How do I access NanoQ?**  
-Nano offers a demo and a waiting list via their AI site.
+Through Nano Interactive's website (ai.nanointeractive.com or the NanoQ section of nanointeractive.com), where you can book a demo or get started.
 
 ## User Reviews & Social Proof
 
-NanoQ is newly launched, so third-party review volume may be limited.
-If you’re evaluating it, request:
-- A live demo from brief → segments → activation handoff
-- A taxonomy walkthrough (Intent Library) and brand-safety/suitability controls
-- A measurement plan to validate incremental lift vs your current audience planning process
+NanoQ launched in March 2026 and we found no third-party reviews or published case studies. If you are evaluating it, ask for:
+- A live demo from brief to segments to activation handoff
+- A walkthrough of the Intent Library taxonomy and brand-suitability controls
+- A measurement plan to compare results against your current audience planning process
 
 ## NanoQ vs Alternatives
 
 - **NanoQ vs [Comscore](/comscore)**: Comscore/Proximic is primarily measurement + contextual/predictive audiences; NanoQ is positioned as an AI planning workflow to create/activate intent audiences from briefs.
-- **NanoQ vs [Quantcast](/quantcast)**: Quantcast is a programmatic platform/DSP with AI optimization; NanoQ focuses on audience planning and segment generation (and may plug into different activation paths).
+- **NanoQ vs [Quantcast](/quantcast)**: Quantcast is a programmatic platform/DSP with AI optimization; NanoQ focuses on audience planning and segment generation.
 - **NanoQ vs [The Trade Desk](/the-trade-desk)**: The Trade Desk is a DSP; NanoQ is an upstream planning layer.
 - **NanoQ vs [Keen](/keen)**: Keen focuses on scenario planning and budget optimization; NanoQ focuses on audience planning and creation for programmatic activation.
 
 ## Recent Updates
 
-- **2026-03-09** — Nano Interactive launched **NanoQ**, an “Agentic AI Media Planner” to transform programmatic audience planning, creation, and activation; demo + waiting list available. (Source: https://www.exchangewire.com/blog/2026/03/09/nano-interactive-launches-nanoq-agentic-media-planner-built-to-transform-programmatic-planning/)
+- **2026-03-09:** Nano Interactive launched NanoQ, an "Agentic AI Media Planner" for programmatic audience planning, creation and activation, with a demo and waiting list. ([source](https://www.exchangewire.com/blog/2026/03/09/nano-interactive-launches-nanoq-agentic-media-planner-built-to-transform-programmatic-planning/))
+
+## Sources
+
+- ExchangeWire, NanoQ launch release (9 Mar 2026): https://www.exchangewire.com/blog/2026/03/09/nano-interactive-launches-nanoq-agentic-media-planner-built-to-transform-programmatic-planning/ (accessed Nov 2026)
+- Nano Interactive homepage: https://www.nanointeractive.com/ (accessed Nov 2026)
+- NanoQ app site: https://ai.nanointeractive.com/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

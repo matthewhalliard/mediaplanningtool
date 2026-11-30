@@ -1,9 +1,9 @@
 ---
 id: fifty5blue-cav
 title: Campaign Audience Validation (Fifty5Blue)
-seoTitle: "Campaign Audience Validation (CAV) by Fifty5Blue: Features & Alternatives 2026"
-h1: "Campaign Audience Validation (CAV) by Fifty5Blue: Features & Alternatives 2026"
-description: Fifty5Blue (formerly Kantar Media) cross-media campaign measurement capturing deduplicated reach and frequency across TV, YouTube, Instagram, and Facebook.
+seoTitle: "Campaign Audience Validation (CAV) by Fifty5Blue: Features & Alternatives"
+h1: "Campaign Audience Validation (CAV) by Fifty5Blue: Features & Alternatives"
+description: "Fifty5Blue's (formerly Kantar Media) CAV tool gives a deduplicated view of a campaign's reach and frequency across TV and online video. Pricing is not public."
 tags:
   - audience-analytics
   - multi-channel
@@ -11,7 +11,7 @@ tags:
   - agencies
   - marketing-directors
   - data-analysts
-link: https://www.fifty5blue.com/services/audience-measurement
+link: https://www.fifty5blue.com/services/audience-measurement/cross-media-and-cross-platform-measurement
 featured: false
 targetUsers:
   - Media Agencies
@@ -20,136 +20,115 @@ targetUsers:
   - Media Planners
   - Data Analysts
 functionality:
-  - Cross-Media Measurement
+  - Cross-Media Campaign Measurement
   - Reach & Frequency Deduplication
-  - In-Flight Campaign Optimization
-  - Post-Campaign Analysis
-  - Budget Allocation Insights
+  - In-Flight Campaign Adjustment
+  - Reporting by Channel and Demographic
 pricing: Enterprise
 category: Cross-Media Measurement Tool
+atAGlance:
+  price: "Not published; Fifty5Blue's measurement pages route to a contact form (checked Nov 2026)"
+  bestFor: "Advertisers and agencies running TV plus online video campaigns in markets where Fifty5Blue offers CAV, such as Argentina, Brazil, Chile, Colombia, Spain and Vietnam."
+  strengths:
+    - "One deduplicated reach and frequency figure across TV and online video, by channel and demographic"
+    - "Can be used while a campaign is live, as Bancolombia did with YouTube and Meta"
+    - "Built on data from broadcasters and global online platforms, not channel totals added up"
+  drawbacks:
+    - "No public pricing, and no list of the markets where it is offered"
+    - "No dedicated product page on fifty5blue.com; details come from news posts and case studies"
+    - "Which online platforms are included depends on the market"
+  alternatives:
+    - "comscore"
+    - "videoamp"
+    - "nielsen-media-impact"
+    - "kantar-media"
+lastChecked: 2026-11-30
 ---
 
-**Deduplicated cross-media campaign measurement across TV and digital platforms**
+**Campaign Audience Validation (CAV) is a Fifty5Blue tool that reports a campaign's deduplicated reach and frequency across TV and online platforms, so planners see unique people reached rather than channel totals added together.**
 
-Campaign Audience Validation (CAV) is Fifty5Blue's cross-media campaign measurement methodology that captures deduplicated reach and frequency across linear television and digital content platforms. Built through partnerships with Google and Meta, CAV provides both post-campaign panoramic views and in-flight data — letting advertisers and agencies measure true cross-media reach, optimize during campaigns, and make better budget allocation decisions between TV and digital. Part of Fifty5Blue's portfolio following the $1 billion spin-off from Kantar Group (H.I.G. Capital acquisition, August 2025).
+CAV was launched under the Kantar Media name and carries on under Fifty5Blue, which is what Kantar Media has called itself since February 2026. For the company background, see our [Kantar Media (Fifty5Blue)](/kantar-media) profile. Fifty5Blue does not have a dedicated CAV product page; the tool sits within its cross-media measurement offer, and most details below come from its news posts and case studies.
 
-## Key Features
+## What it does
 
-### 📊 **Deduplicated Cross-Media Measurement**
-- True deduplicated coverage and frequency across TV and digital platforms
-- Combines linear television data with digital content platform data
-- Crosses data between TV panels and digital impression logs
-- Single consolidated view of cross-media campaign performance
+- **Deduplicated reach and frequency:** Fifty5Blue describes CAV as giving a single, deduplicated view of audience reach and frequency across media, reported by channel and demographic.
+- **Data from broadcasters and online platforms:** when CAV launched in Chile in 2023, Kantar Media said it ingests data from broadcasters and directly from global online data partners. That announcement did not name the partners.
+- **In-flight use:** in a Bancolombia case study, the bank used CAV during a campaign to adjust targeting and creative on YouTube and Meta to improve reach and frequency.
 
-### 📱 **Platform Partnerships**
-- Google partnership: YouTube measurement integrated into cross-media view
-- Meta partnership: Instagram and Facebook data included
-- New platforms being added over time
-- Privacy-enhanced data matching via AWS Clean Rooms (piloted with Meta)
+The cross-media measurement page on fifty5blue.com describes the wider offer CAV belongs to: tracking audiences across broadcast, streaming and digital, deduplicated metrics that show true ad exposure, and person-level panel data.
 
-### ⚡ **In-Flight Optimization**
-- Data available during campaign execution, not just post-campaign
-- Make adjustments while campaigns are running to reach desired results
-- Real-time inputs for budget reallocation between channels
-- Optimize frequency and reach distribution across platforms
+## Where it is available
 
-### 📈 **Post-Campaign Analysis**
-- Panoramic picture of campaigns driven across TV, YouTube, Instagram, and Facebook
-- Measure true incremental reach of digital vs. TV
-- Attribution of ROI across media platforms
-- Assess overlap and unique reach by platform
+Fifty5Blue does not publish a market list. What we could confirm:
 
-## Business Impact
+- **Chile** became the fourth Latin American market for CAV in September 2023, which made five markets in total at the time.
+- **Spain** followed in November 2023. That announcement said CAV was already available in Argentina, Brazil, Chile, Colombia and Vietnam, making six markets.
+- In February 2026, Brazilian trade title Meio & Mensagem reported that CAV was available in ten countries.
 
-- **Deduplicated measurement** — eliminates the double-counting problem that plagues multi-channel campaigns
-- **In-flight adjustments** — optimize during campaigns rather than only learning post-campaign
-- **Budget allocation clarity** — data-driven decisions on TV vs. digital spend ratios
-- **Bancolombia** used CAV to analyze cross-media campaigns effectively, achieving efficiency, high performance, and flexibility through in-flight adjustments
+## Example: Bancolombia
 
-## Enterprise Features
+Fifty5Blue's case study says Bancolombia, a Colombian bank, used CAV to measure and validate a cross-media campaign across YouTube, Meta and television. The company reports a reach of 15 million people from 317 million impressions, an average frequency of 20 and cross-media reach of 95%. These are the company's figures, and the case study gives no campaign dates.
 
-### 🏢 **Use Cases by Role**
-- **Media agencies**: Measure and optimize campaign performance during development, attribute ROI to clients
-- **Advertisers**: Make better budget allocation decisions between media platforms
-- **Media owners**: Assess their audience delivery when negotiating with advertisers
+Marcela Aguirre, Media Team Manager at Bancolombia, is quoted saying the tool allowed the team to analyse its cross-media campaigns "and make adjustments while in flight."
 
-### 🔗 **Integrations & Technical**
-- Integrates with TechEdge analytics platform for deeper audience analysis
-- Works alongside TGI consumer profiling data
-- AWS Clean Rooms for privacy-enhanced data exchange with publishers
-- Panel data combined with digital impression logs for unified measurement
+## Pricing
 
-## Getting Started
+Fifty5Blue does not publish CAV pricing. Its measurement pages end with a contact form (checked November 2026).
 
-### 📋 **Implementation**
-- Enterprise deployment integrated with existing measurement infrastructure
-- Requires partnerships with participating digital platforms (Google, Meta)
-- Custom configuration based on markets and campaign scope
+## Who it suits
 
-### 💰 **Investment Details**
-- **Pricing**: Enterprise — custom pricing based on campaign volume, markets, and platform integrations
-- No public pricing available; contact Fifty5Blue for quotes
-- Often bundled with broader Fifty5Blue measurement or analytics agreements
-
-## Perfect For
-
-- **Media agencies** who need to prove cross-media campaign performance to clients and optimize spend allocation in real time
-- **Advertisers** seeking a unified view of how TV and digital work together — especially for justifying digital budget shifts
-- **Marketing directors** making budget allocation decisions between TV and digital who need deduplicated reach data, not siloed platform reports
-- **Data analysts** requiring granular cross-media reach and frequency data for campaign modeling and reporting
-
-## Why Choose Campaign Audience Validation?
-
-✅ **True deduplication**: Solves the core problem of double-counting audiences across TV and digital
-✅ **In-flight capability**: Adjust campaigns while they're running, not just post-mortem
-✅ **Google + Meta data**: Direct partnerships mean actual impression data, not modeled estimates
-✅ **Privacy-first**: AWS Clean Rooms approach ensures data protection and auditability
-
-## Frequently Asked Questions
-
-**What is Campaign Audience Validation (CAV)?**
-CAV is Fifty5Blue's cross-media measurement methodology that captures deduplicated reach and frequency by crossing data between linear TV panels and digital platform impression logs (YouTube, Instagram, Facebook).
-
-**How does CAV differ from standard cross-media measurement?**
-CAV uses actual panel data crossed with actual digital impression logs from Google and Meta (not modeled), and provides both post-campaign analysis and in-flight data for real-time optimization.
-
-**Which platforms does CAV integrate with?**
-Currently Google (YouTube) and Meta (Instagram, Facebook), with new platforms being added. The methodology uses privacy-enhanced data matching techniques.
-
-**Can CAV provide data during campaigns?**
-Yes. CAV provides both post-campaign panoramic views and data in-flight, enabling adjustments during campaign execution.
-
-**Is CAV available globally?**
-CAV availability depends on market and platform partnerships. Contact Fifty5Blue for market-specific availability.
-
-## User Reviews & Social Proof
-
-> "Campaign Audience Validation tool allowed us to analyse our cross-media campaigns effectively, enabling us to learn and make adjustments while in flight to reach our desired results. Our partnership with Kantar Media has empowered us to achieve efficiency, high performance and flexibility." — Marcela Aguirre, Media Team Manager, Bancolombia
+- **Advertisers** that want one reach figure across TV and online video rather than separate platform reports.
+- **Media agencies** that need to show clients unduplicated campaign delivery and adjust plans mid-flight.
+- **Analysts** comparing how much reach online video adds on top of TV.
 
 ## CAV vs Alternatives
 
-### CAV vs Nielsen Total Ad Ratings
-Nielsen TAR measures cross-platform campaign delivery. CAV integrates directly with Google and Meta impression data for YouTube, Instagram, and Facebook. CAV's strength is the in-flight optimization capability and direct platform partnerships.
-
 ### CAV vs Comscore Campaign Measurement
-[Comscore](/comscore) provides cross-platform reach and frequency measurement. CAV differentiates with its TV panel + digital platform data crossing methodology and real-time in-flight data availability.
+[Comscore](/comscore) provides cross-platform reach and frequency measurement. CAV is offered in markets where Fifty5Blue runs measurement, which include several Latin American countries, Spain and Vietnam. In practice the choice follows the market.
+
+### CAV vs VideoAmp
+[VideoAmp](/videoamp) is a U.S.-focused cross-platform TV and video measurement company. CAV serves a similar purpose outside the U.S.
 
 ### CAV vs Halliard R&F Engine
 [Halliard](/halliard) provides cross-channel reach & frequency forecasting at the planning stage (pre-campaign). CAV measures actual campaign delivery (in-flight and post-campaign). They serve different parts of the workflow: Halliard for planning, CAV for measurement.
 
 ## Recent Updates (2025–2026)
 
-- **Mar 2026**: Fifty5Blue published AWS case study on using Clean Rooms for privacy-enhanced cross-media measurement, piloted with Meta — core infrastructure that powers CAV. (Source: https://aws.amazon.com/blogs/industries/privacy-enhanced-cross-media-measurement-how-fifty5blue-formerly-kantar-media-leveraged-aws-clean-rooms-to-establish-audit-transparency-during-panel-data-exchange/)
-- **Feb 2026**: Fifty5Blue officially rebranded from Kantar Media, with CAV remaining a core cross-media measurement capability. (Source: https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue)
-- **Aug 2025**: H.I.G. Capital completed acquisition of Kantar Media for $1 billion. (Source: https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/)
+- **August 4, 2025:** H.I.G. Capital completes its acquisition of Kantar Media, the business behind CAV. ([source](https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/))
+- **February 24–25, 2026:** Kantar Media rebrands as Fifty5Blue. Meio & Mensagem's coverage of the launch says CAV is in ten countries. ([source](https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue), [source](https://www.meioemensagem.com.br/midia/kantar-ibope-media-adota-marca-ibope-na-america-latina))
+
+## Frequently Asked Questions
+
+**What is Campaign Audience Validation (CAV)?**
+It is Fifty5Blue's tool for measuring a campaign's deduplicated reach and frequency across TV and online platforms, reported by channel and demographic.
+
+**Can CAV be used during a campaign?**
+Yes. In Fifty5Blue's Bancolombia case study, the bank used CAV mid-campaign to adjust targeting and creative on YouTube and Meta.
+
+**Which platforms does it include?**
+The Bancolombia case covered YouTube, Meta and television. Fifty5Blue says CAV takes data from broadcasters and global online data partners, but it does not publish a full list.
+
+**Is CAV available in my market?**
+Fifty5Blue does not publish a market list. It has announced CAV in Argentina, Brazil, Chile, Colombia, Spain and Vietnam, and Meio & Mensagem reported ten countries in February 2026. Availability has to be checked with Fifty5Blue.
+
+## Sources
+
+- Fifty5Blue, Cross-Media Measurement, https://www.fifty5blue.com/services/audience-measurement/cross-media-and-cross-platform-measurement (accessed Nov 2026)
+- Fifty5Blue, Bancolombia Campaign Audience Validation case study, https://www.fifty5blue.com/news-and-resources/campaign_audience_validation_bancolombia_case_study-2 (accessed Nov 2026)
+- Fifty5Blue, "Kantar Media launches Campaign Audience Validation in Chile," September 2023, https://www.fifty5blue.com/news-and-resources/kantar-media-launches-campaign-audience-validation-in-chile (accessed Nov 2026)
+- Fifty5Blue, "Kantar Media rebrands as Fifty5Blue," February 25, 2026, https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue (accessed Nov 2026)
+- Fifty5Blue, "Campaign Audience Validation tool arrives in Spain," November 28, 2023, https://www.fifty5blue.com/news-and-resources/campaign-audience-validation-tool-arrives-in-spain (accessed Nov 2026)
+- Meio & Mensagem, "Kantar Ibope Media adota marca Ibope na América Latina," February 24, 2026, https://www.meioemensagem.com.br/midia/kantar-ibope-media-adota-marca-ibope-na-america-latina (accessed Nov 2026)
+- H.I.G. Capital, "H.I.G. Capital Completes Acquisition of Kantar Media," August 4, 2025, https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
 - **[Halliard](/halliard)** — Modern media planning platform with built-in cross-channel reach & frequency forecasting
+- **[Kantar Media (Fifty5Blue)](/kantar-media)** — Overview of the company and its products
 - **[TechEdge by Fifty5Blue](/techedge)** — Audience analytics and planning toolkit from the same Fifty5Blue portfolio
 - **[TGI by Fifty5Blue](/tgi-fifty5blue)** — Consumer profiling and targeting survey
 - **[Comscore](/comscore)** — Cross-platform measurement and Proximic activation
 - **[Nielsen Media Impact](/nielsen-media-impact)** — Cross-media planning and audience simulation
 - **[Measured](/measured)** — Incrementality measurement and media optimization
 
-[Visit Fifty5Blue Audience Measurement →](https://www.fifty5blue.com/services/audience-measurement)
+[Visit Fifty5Blue Cross-Media Measurement →](https://www.fifty5blue.com/services/audience-measurement/cross-media-and-cross-platform-measurement)

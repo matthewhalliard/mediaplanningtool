@@ -1,9 +1,9 @@
 ---
 id: ibope-fifty5blue
 title: Ibope (Fifty5Blue)
-seoTitle: "Ibope by Fifty5Blue: Latin America TV Ratings, Features & Alternatives 2026"
-h1: "Ibope by Fifty5Blue: Latin America TV Ratings, Features & Alternatives 2026"
-description: "Fifty5Blue (formerly Kantar IBOPE): Latin America's primary TV audience measurement currency with ratings and cross-media planning data for Brazil and LatAm."
+seoTitle: "Ibope by Fifty5Blue: Brazil TV Audience Measurement, Features & Alternatives"
+h1: "Ibope by Fifty5Blue: Brazil TV Audience Measurement, Features & Alternatives"
+description: "Ibope, formerly Kantar Ibope Media and now part of Fifty5Blue, measures TV and cross-platform audiences in Brazil and Latin America. Pricing is not public."
 tags:
   - audience-analytics
   - media-planning
@@ -11,7 +11,7 @@ tags:
   - agencies
   - marketing-directors
   - data-analysts
-link: https://www.fifty5blue.com/
+link: https://www.fifty5blue.com/network/brazil
 featured: false
 targetUsers:
   - Media Agencies
@@ -21,147 +21,130 @@ targetUsers:
   - Marketing Directors
 functionality:
   - TV Audience Measurement
-  - Cross-Media Analytics
-  - Advertising Intelligence
-  - Media Planning Data
-  - Real-Time Ratings
+  - Cross-Platform Audience Measurement
+  - Advertising Investment Monitoring
+  - Consumer Targeting Data
 pricing: Enterprise
 category: TV Audience Measurement
+atAGlance:
+  price: "Not published; Fifty5Blue's Brazil and measurement pages route to a contact form (checked Nov 2026)"
+  bestFor: "Agencies, broadcasters and advertisers buying or selling TV in Brazil, where Ibope data is the market reference."
+  strengths:
+    - "Fifty5Blue calls Ibope the industry reference for media consumption, performance and value in Brazil"
+    - "Regular TV measurement in 15 Brazilian markets, with published rating-point values for 2026"
+    - "People Meter and Focal Meter technology for TV and in-home device viewing"
+    - "Cross-Platform View compares online video platforms with open and pay TV"
+  drawbacks:
+    - "No public pricing; access is negotiated market by market"
+    - "Which services Ibope runs outside Brazil is not set out clearly on Fifty5Blue's site"
+    - "The name has changed several times (IBOPE Media, Kantar Ibope Media, Ibope), so older documents use different names"
+  alternatives:
+    - "comscore"
+    - "nielsen-media-impact"
+    - "kantar-media"
+lastChecked: 2026-11-30
 ---
 
-**Latin America's primary TV audience measurement currency and cross-media analytics platform**
+**Ibope is the TV and cross-platform audience measurement business of Fifty5Blue in Latin America, best known as the source of Brazil's TV ratings.**
 
-Ibope (formerly Kantar IBOPE Media) is the dominant television audience measurement service in Latin America — the equivalent of Nielsen ratings in the US market. Providing the official TV ratings currency that broadcasters, agencies, and advertisers use to buy and sell television advertising across Brazil and wider Latin American markets, Ibope delivers TV audience measurement, cross-media analytics, advertising insights, and media planning data. Now part of Fifty5Blue following the $1 billion spin-off from Kantar Group (H.I.G. Capital acquisition, August 2025), Ibope continues to evolve its measurement capabilities for the streaming and cross-platform era.
+Ibope traded as Kantar Ibope Media after Kantar acquired IBOPE Media in 2014. Kantar Media, its parent, was sold by Kantar Group to H.I.G. Capital in a deal completed on August 4, 2025, and renamed itself Fifty5Blue on February 25, 2026. Fifty5Blue says Ibope "remains central" to the business, and Brazilian trade title Meio & Mensagem reported that the company will keep operating under the Ibope name in Latin America. For the wider company story, see our [Kantar Media (Fifty5Blue)](/kantar-media) profile.
 
-## Key Features
+The name comes from the Instituto Brasileiro de Opinião Pública e Estatística. Fifty5Blue's Brazil page says the company has provided media insights in Brazil for more than 70 years and describes Ibope as "the industry reference for media consumption, performance and value in Brazil."
 
-### 📺 **TV Audience Measurement**
-- Official TV ratings currency across Latin American markets
-- People Meter technology measuring who's watching, on which TV set, and with whom
-- Processing data from over 158,000 people meters daily across Fifty5Blue's global network
-- Real-time ratings data enabling same-day programming and scheduling decisions
+## What it does
 
-### 📊 **Cross-Media Analytics**
-- Cross-Media Planner that fuses panel data with YouTube data for next-generation planning
-- Unified view of broadcast and streaming audiences
-- Content and advertising measurement across linear TV and digital video
-- Bridges traditional TV measurement with digital viewing behavior
+Fifty5Blue's Brazil page lists cross-platform audience measurement, consumer targeting, analytics and applications, and audience measurement and advertising investment monitoring, positioned as the Brazilian market's media currency.
 
-### 🎯 **Media Planning Data**
-- Data and analysis from planning through campaign measurement
-- Audience profiling for media selection and channel optimization
-- Serves as the foundational data layer for media buying negotiations
-- Supports broadcasters, agencies, and advertisers with consistent metrics
+### TV audience measurement in Brazil
 
-### ⚡ **Real-Time & In-Flight Capabilities**
-- Real-time audience data for programming decisions
-- In-flight campaign monitoring and adjustment
-- Near-instant feedback on audience response to content and advertising
-- Globosat doubled audiences during the World Cup using real-time Ibope data for programming changes
+TV ratings in Brazil are reported market by market. For 2026, Kantar Ibope Media published the value of a rating point across the 15 markets it measures regularly: one point equals 277,670 TV households or 699,962 individuals aged 4 and over, effective January 1, 2026. In Greater São Paulo, one point equals 78,781 households. The 15 markets are Greater São Paulo, Campinas, Rio de Janeiro, Belo Horizonte, Vitória, Porto Alegre, Curitiba, Florianópolis, Goiânia, the Federal District, Salvador, Fortaleza, Recife, Belém and Manaus.
 
-### 📡 **Advanced Measurement Technology**
-- Proprietary content and advertising recognition technology
-- Focal Meter (router meter) for measuring all viewing on every device on the home network
-- Measures viewing activity across TVs, tablets, PCs, and smartphones
-- In-home and out-of-home measurement capabilities
+### Metering technology
 
-## Business Impact
+Fifty5Blue's measurement technology page describes the meters it uses across its markets. It does not say which are used in each country.
 
-- **Primary TV currency** in Latin America — the data that powers billions of dollars in TV advertising transactions
-- **158,000+ people meters** processed daily across the global Fifty5Blue network
-- **Globosat** doubled its audience during the 2018 World Cup by making real-time programming changes powered by Ibope data
-- **Cross-Media Planner** in Brazil fuses panel data with YouTube data, giving agencies a unified planning view
+- **People Meter:** captures who is watching, on which TV set and with whom. Fifty5Blue says it processes data from more than 158,000 people meters daily across its network.
+- **Focal Meter:** a router meter that measures viewing on every device on the home network. Fifty5Blue says it is live in 17 countries.
 
-## Enterprise Features
+### Cross-platform measurement
 
-### 🏢 **Market Coverage**
-- Brazil and broader Latin American markets
-- Consistent methodology across the region
-- Official currency status with industry joint industry committees
+- **Cross-Platform View (CPV):** launched in 2022, it compares audience share across online video platforms and open and pay TV. Meio & Mensagem reported in February 2026 that it is available across Latin America and in parts of Europe and Asia.
+- **Streaming platforms:** in December 2022 Netflix subscribed to Kantar's audience measurement data in Brazil, which the company called a first for Latin America.
+- **Cross-media planning:** in June 2022 Kantar launched an industry consultation in Brazil on a cross-media planning solution, with YouTube as the first platform to integrate.
 
-### 🔗 **Integrations & Technical**
-- Works alongside TechEdge analytics platform for advanced analysis
-- Cross-Media Planner integrates panel data with YouTube data
-- Compatible with Fifty5Blue's TGI consumer profiling data
-- APIs and data feeds for integration with planning and buying systems
+### Campaign measurement
 
-### 📈 **Currency-Grade Data**
-- Independently audited methodology
-- Accepted by buyers and sellers as the basis for commercial transactions
-- Joint industry committee governance in key markets
-- Transparent, consistent methodology for market trust
+Fifty5Blue's [Campaign Audience Validation](/fifty5blue-cav) tool, which reports deduplicated reach and frequency across TV and online video, is available in several Latin American markets including Brazil, Argentina, Chile and Colombia.
 
-## Getting Started
+## Footprint in Latin America
 
-### 📋 **Implementation**
-- Enterprise licensing based on market, data products, and delivery method
-- Standard integration for broadcasters, agencies, and advertisers operating in Latin America
-- Works with TechEdge analytics suite for advanced analysis and planning
+Meio & Mensagem reported in February 2026 that the company has 22 offices in Latin America, nine of them in Brazil and four in Argentina, and that about half of its more than 4,000 employees work in the region. Fifty5Blue's site has country pages for Mexico, Argentina, Chile, Colombia, Peru and other Latin American markets. The Mexico page lists audience measurement, consumer targeting and advertising competitive intelligence, but the site does not say which country runs which measurement service.
 
-### 💰 **Investment Details**
-- **Pricing**: Enterprise — custom pricing based on markets and data products
-- No public pricing available; contact Fifty5Blue for market-specific quotes
-- Pricing varies by country, data depth, delivery method, and user type (broadcaster, agency, advertiser)
+## Pricing
 
-## Perfect For
+Fifty5Blue does not publish Ibope pricing. Its pages end with a contact form (checked November 2026). We found no reliable public figures on contract sizes.
 
-- **Broadcasters in Latin America** who need the official TV ratings currency to sell advertising inventory and demonstrate audience value
-- **Media agencies** planning and buying TV in Brazil and Latin America — Ibope data is the standard for negotiations
-- **Advertisers** investing in Latin American TV who need verified audience data to evaluate and optimize their media spend
-- **Media planners** requiring cross-media data that bridges traditional TV ratings with digital/streaming viewing in LATAM markets
+## Who it suits
 
-## Why Choose Ibope?
-
-✅ **The currency**: Ibope is the accepted standard for TV audience measurement in Latin America — it's what agencies and broadcasters transact on
-✅ **Cross-media evolution**: The Cross-Media Planner fuses panel data with YouTube data for modern, unified planning
-✅ **Real-time speed**: Same-day ratings enable programming and campaign decisions in real time
-✅ **PE investment**: H.I.G. Capital backing means accelerated technology investment and modernization
-
-## Frequently Asked Questions
-
-**What is Ibope?**
-Ibope (now part of Fifty5Blue) is the primary TV audience measurement service in Latin America. It provides the official TV ratings that broadcasters, agencies, and advertisers use to buy and sell television advertising.
-
-**Is Ibope the same as Nielsen?**
-Ibope serves a similar function to Nielsen in the US — it's the TV ratings currency. In Latin American markets, Ibope is the dominant player, while Nielsen leads in the US.
-
-**How much does Ibope data cost?**
-Ibope pricing is enterprise-only and not publicly available. Costs depend on market, data products, delivery method, and user type.
-
-**Who owns Ibope now?**
-Ibope is part of Fifty5Blue, which was spun off from Kantar Group and acquired by H.I.G. Capital for $1 billion in August 2025. Previously known as Kantar IBOPE Media.
-
-**Does Ibope measure streaming?**
-Yes. Ibope's Cross-Media Planner in Brazil fuses panel data with YouTube data, and Fifty5Blue is investing in hybrid measurement that covers streaming, social, and broadcast.
-
-## User Reviews & Social Proof
-
-> Globosat was able to make changes to its programming in real-time during the World Cup, thanks to Kantar (Ibope) data. The impact was instant, with SPORTV reporting that its audience doubled in size for games involving the Brazilian National team compared to the 2014 World Cup.
+- **Broadcasters in Brazil** that sell advertising against Ibope ratings.
+- **Media agencies** planning and buying TV in Brazil, where rating points are the trading unit.
+- **Advertisers** checking what their Brazilian TV spend delivered.
+- **Planners** comparing TV with online video through CPV or CAV.
 
 ## Ibope vs Alternatives
 
 ### Ibope vs Nielsen
-Nielsen is the TV currency in the US and several other markets. Ibope is the currency in Latin America. They don't directly compete in most markets — agencies use whichever is the local standard. Both are investing in cross-platform measurement.
+Nielsen supplies the TV currency in the U.S. and some other markets. Agencies use whichever company runs the accepted measurement in the market they are buying. In Brazil that is Ibope. See [Nielsen Media Impact](/nielsen-media-impact) for Nielsen's planning tool.
 
 ### Ibope vs Comscore
-[Comscore](/comscore) provides cross-platform measurement with a stronger digital focus. Ibope is the official TV ratings currency in LATAM. In many Latin American markets, agencies use Ibope for TV and Comscore for digital measurement.
+[Comscore](/comscore) provides cross-platform and digital measurement. Where both are present, agencies may use Ibope for TV and other sources for digital.
 
 ### Ibope vs TechEdge
-[TechEdge](/techedge) is Fifty5Blue's analytics platform — it's the software layer that agencies use to analyze and plan with Ibope data. They work together: Ibope provides the data, TechEdge provides the analysis tools.
+[TechEdge](/techedge) is Fifty5Blue's analytics software arm. Ibope supplies audience data; TechEdge provides software for analysing and planning with audience data.
 
 ## Recent Updates (2025–2026)
 
-- **Feb 2026**: Fifty5Blue officially rebranded from Kantar Media, with Ibope remaining a central product in the portfolio. (Source: https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue)
-- **Aug 2025**: H.I.G. Capital completed acquisition of Kantar Media (including Ibope) for $1 billion. (Source: https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/)
-- **2025**: Fifty5Blue continued expanding hybrid measurement in Brazil, fusing Ibope panel data with YouTube data through the Cross-Media Planner tool.
+- **August 4, 2025:** H.I.G. Capital completes its acquisition of Kantar Media, including Ibope. ([source](https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/))
+- **December 18, 2025:** Kantar Ibope Media publishes 2026 rating-point values for its 15 Brazilian TV markets, effective January 1, 2026. ([source](https://propmark.com.br/mercado/kantar-ibope-media-atualiza-valor-do-ponto-de-audiencia-de-tv-para-2026/))
+- **February 24–25, 2026:** Kantar Media rebrands as Fifty5Blue; in Latin America the business continues under the Ibope name. ([source](https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue), [source](https://www.meioemensagem.com.br/midia/kantar-ibope-media-adota-marca-ibope-na-america-latina))
+
+## Frequently Asked Questions
+
+**What is Ibope?**
+Ibope is Fifty5Blue's audience measurement business in Latin America. In Brazil, its TV ratings are the reference that broadcasters, agencies and advertisers trade on.
+
+**Who owns Ibope now?**
+Ibope is part of Fifty5Blue, formerly Kantar Media. Kantar Group sold Kantar Media to H.I.G. Capital in a deal completed on August 4, 2025. Meio & Mensagem reported the price as about US$1 billion when the sale was announced in January 2025.
+
+**How much is a TV rating point in Brazil in 2026?**
+Across the 15 markets Ibope measures regularly, one point equals 277,670 households or 699,962 individuals aged 4 and over, according to Kantar Ibope Media's 2026 figures reported by Propmark.
+
+**Does Ibope measure streaming?**
+Fifty5Blue offers cross-platform measurement in Brazil, and its Cross-Platform View compares online video platforms with TV. Netflix subscribed to its Brazilian audience data in 2022.
+
+**How much does Ibope data cost?**
+Pricing is not published. Access is arranged through Fifty5Blue's sales team.
+
+## Sources
+
+- Fifty5Blue, Brazil network page, https://www.fifty5blue.com/network/brazil (accessed Nov 2026)
+- Fifty5Blue, Mexico network page, https://www.fifty5blue.com/network/mexico (accessed Nov 2026)
+- Fifty5Blue, Audience Measurement Technology, https://www.fifty5blue.com/services/audience-measurement/people-based-audience-data/audience-measurement-technology (accessed Nov 2026)
+- Fifty5Blue, "Kantar Media rebrands as Fifty5Blue," February 25, 2026, https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue (accessed Nov 2026)
+- Fifty5Blue, "Netflix signs up to Kantar IBOPE Media audience measurement in Brazil," December 13, 2022, https://www.fifty5blue.com/news-and-resources/netflix-signs-up-to-kantar-ibope-media-audience-measurement-in-brazil (accessed Nov 2026)
+- Fifty5Blue, "Kantar announces the launch of Brazil's industry-wide cross-media planning initiative," June 8, 2022, https://www.fifty5blue.com/news-and-resources/kantar-announces-the-launch-of-brazils-industry-wide-cross-media-planning-initiative (accessed Nov 2026)
+- Meio & Mensagem, "Kantar Ibope Media adota marca Ibope na América Latina," February 24, 2026, https://www.meioemensagem.com.br/midia/kantar-ibope-media-adota-marca-ibope-na-america-latina (accessed Nov 2026)
+- Propmark, "Kantar Ibope Media atualiza valor do ponto de audiência de TV para 2026," December 18, 2025, https://propmark.com.br/mercado/kantar-ibope-media-atualiza-valor-do-ponto-de-audiencia-de-tv-para-2026/ (accessed Nov 2026)
+- H.I.G. Capital, "H.I.G. Capital Completes Acquisition of Kantar Media," August 4, 2025, https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
 - **[Halliard](/halliard)** — Modern media planning platform with built-in cross-channel reach & frequency analysis
-- **[TechEdge by Fifty5Blue](/techedge)** — Audience analytics and planning toolkit for analyzing Ibope data
+- **[Kantar Media (Fifty5Blue)](/kantar-media)** — Overview of the company and its products
+- **[TechEdge by Fifty5Blue](/techedge)** — Audience analytics and planning toolkit from the same Fifty5Blue portfolio
 - **[TGI by Fifty5Blue](/tgi-fifty5blue)** — Consumer profiling and targeting survey
 - **[Comscore](/comscore)** — Cross-platform measurement and Proximic activation
 - **[Nielsen Media Impact](/nielsen-media-impact)** — Cross-media planning and audience simulation
 - **[Simulmedia](/simulmedia)** — Data-driven TV advertising platform
 
-[Visit Fifty5Blue →](https://www.fifty5blue.com/)
+[Visit Fifty5Blue Brazil →](https://www.fifty5blue.com/network/brazil)

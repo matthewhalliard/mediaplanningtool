@@ -1,9 +1,9 @@
 ---
 id: strata
 title: Strata
-seoTitle: "Strata by FreeWheel Pricing 2026: Media Buying Platform"
-h1: "Strata by FreeWheel Pricing 2026: Media Buying Platform"
-description: "Strata by FreeWheel is an enterprise cross-media buying platform with custom pricing. Compare vs. Mediaocean Prisma and Bionic for TV/digital buying."
+seoTitle: "Strata by FreeWheel Review: Media Management Platform and Pricing"
+h1: "Strata by FreeWheel Review: Media Management Platform and Pricing"
+description: "Strata is FreeWheel's media management platform for cross-media planning, buying and financial workflows. Custom pricing. Compare with Mediaocean and Bionic."
 tags:
   - media-buying
   - io-billing
@@ -30,105 +30,106 @@ functionality:
   - Performance Analytics
 pricing: Enterprise
 category: Media Buying Platform
+atAGlance:
+  price: "Not published; contact Strata for a quote (gotostrata.com, Nov 2026)"
+  bestFor: "Media agencies that buy TV and cross-media campaigns and need order, approval and billing workflows in one system."
+  strengths:
+    - "Covers planning, activation, optimization and financial management"
+    - "OneStrata Digital pushes campaigns into FreeWheel DSP automatically"
+    - "VideoAmp measurement and currency available for national TV buys"
+    - "Financial Bridge connects media and finance systems via API"
+  drawbacks:
+    - "No public pricing"
+    - "No free trial or self-serve sign-up listed on its site"
+    - "Built for agency-scale workflows; small teams may prefer lighter tools"
+  alternatives:
+    - "mediaocean"
+    - "bionic"
+    - "galeforce-media"
+    - "bluhorn"
+lastChecked: 2026-11-30
 ---
 
-**Cross-media campaign management platform covering planning, activation, optimization, and financial workflows**
+**Strata is FreeWheel's media management platform for cross-media planning, activation, optimization and financial management in one system.**
 
-Strata, operated by FreeWheel (a Comcast company), is an enterprise media planning and buying platform used by agencies managing complex cross-channel campaigns. It covers the full media management lifecycle: planning, activation, optimization, billing, and financial reconciliation. In January 2026, FreeWheel appointed Don Amboyer as General Manager of Strata to reinforce focus on media management software. Pricing is enterprise-only and requires a custom quote. Strata holds a 3.5/5 rating on G2 from a small number of FreeWheel product reviews.
+Strata is part of the FreeWheel product suite, and FreeWheel is a Comcast company. Strata describes itself as "modular, globally scalable, and locally tailored," and is designed to work alongside an agency's or marketer's existing in-house systems. In March 2025, FreeWheel said Strata processes nearly $24B in media spend annually and is used by nearly 7,300 individual users across more than 800 media agencies. In January 2026, FreeWheel appointed Don Amboyer as General Manager of Strata and began running it as a dedicated platform organization within the FreeWheel portfolio. Pricing is not published.
 
 ## Key Features
 
-### Cross-Media Campaign Planning & Activation
-- Integrated planning tools for TV, cable, digital, radio, and cross-platform campaigns
-- Campaign workflow management from planning through trafficking and activation
-- Order and approval management with automated processing
-- OneStrata Digital for unified digital campaign workflows
-- Direct integration with FreeWheel DSP for digital buying execution
+### Process Automation
+- Automates manual campaign work, including orders, approvals and trafficking
 
-### Financial Management & Reconciliation
-- Financial Bridge for accounting system integrations
-- Automated billing and invoicing processes
-- Campaign tracking and vendor invoice reconciliation
-- Financial reporting and analytics for agency billing workflows
+### OneStrata Digital
+- FreeWheel's next-generation digital campaign platform for planning and buying
+- Since July 2025, campaigns set up in OneStrata transfer automatically to FreeWheel DSP and delivery data flows back, reducing re-entry and speeding optimization
+- Gives agencies access to curated supply and identity and targeting tools in FreeWheel DSP
 
-### IO Management & Workflow
-- Complete insertion order lifecycle management
-- Customizable approval workflows with audit trails
-- Team collaboration and campaign status tracking
-- Notifications and milestone management
+### Financial Bridge
+- Integrates an agency's media and finance systems
+- An API connection supports accurate media billing and payment information
 
-### Reporting & Performance Analytics
-- Real-time campaign performance monitoring
-- Custom reporting and dashboard creation
-- Cross-campaign performance comparison
-- Data enablement for downstream analytics
+### Data Enablement
+- Lets users connect an attribution tool directly to the Strata database
 
-## Business Impact
+### Reporting
+- Built-in reporting and visualization tools intended to reduce spreadsheet work
 
-- Broadly adopted by US media agencies for TV buying and campaign management
-- Reduces manual effort in billing and reconciliation workflows
-- OneStrata Digital and FreeWheel DSP integration streamlines cross-platform buying
-- VideoAmp measurement integration for alternative currency reporting
+### Measurement Partners
+- Since March 2025, Strata clients can buy and analyze national TV ad delivery using VideoAmp's VALID engine; Horizon Media was the first agency to use the integration
 
 ## Pricing
 
-Strata pricing is **enterprise-only** and requires a custom quote. Pricing is not publicly available. It is widely noted as a premium-priced platform with significant licensing costs. Contact Strata/FreeWheel sales for pricing based on your agency's size and usage requirements.
+Strata does not publish pricing, and its site offers a contact form rather than a price list or trial. Contact Strata or FreeWheel for a quote based on your agency's size and requirements.
 
 ## Frequently Asked Questions
 
 **How much does Strata cost?**
-Strata pricing is not publicly listed. It is an enterprise product with custom pricing based on agency size, volume, and required modules. It is widely considered a premium-priced product. Contact FreeWheel sales for a quote.
+Strata pricing is not publicly listed. Contact Strata or FreeWheel for a quote.
 
-**Is there a free trial for Strata?**
-No free trial is publicly offered. Strata is an enterprise platform typically sold through a sales-led process with demos and custom contracts.
+**Who owns Strata?**
+Strata is part of FreeWheel, a Comcast company. Since January 2026 it has had its own General Manager, Don Amboyer, who reports to FreeWheel General Manager Mark McKee.
 
-**How does Strata compare to Bionic?**
-[Bionic](/bionic) is a subscription-based media planning and buying platform starting at $199/user/month, aimed at mid-sized agencies and in-house teams. Strata is an enterprise platform with custom pricing, traditionally stronger in broadcast TV buying workflows and financial reconciliation. Bionic has more transparent pricing and modern AI features through its Jaime assistant; Strata is more deeply entrenched in agencies with heavy TV and reconciliation needs.
-
-**How does Strata compare to Mediaocean?**
-[Mediaocean](/mediaocean) is another major enterprise media management platform with strong financial and billing integrations for holding-company agencies. Both Strata and Mediaocean target large agencies, but Mediaocean is often preferred for global multi-market operations while Strata has historically been dominant in US local and national TV buying.
+**How big is Strata?**
+In March 2025, FreeWheel said Strata processes nearly $24B in media spend annually, with nearly 7,300 users across more than 800 media agencies.
 
 **Does Strata support digital media buying?**
-Yes. OneStrata Digital provides workflows for digital campaign management and integrates directly with the FreeWheel DSP for programmatic buying. The platform supports cross-media campaigns spanning traditional TV and digital channels.
+Yes. OneStrata Digital handles digital campaign planning and buying and, since July 2025, connects to FreeWheel DSP so campaigns transfer automatically.
 
-**What is the FreeWheel DSP integration?**
-In July 2025, FreeWheel announced integration between OneStrata Digital and the FreeWheel DSP, allowing agencies to manage digital campaign execution directly within the Strata platform and access FreeWheel's programmatic inventory.
+**Does Strata integrate with alternative measurement currencies?**
+Yes. A March 2025 integration lets Strata clients transact and analyze national TV delivery with VideoAmp measurement data.
 
-**Who uses Strata?**
-Strata is used primarily by US media agencies — particularly those with significant broadcast TV buying workflows. It is described by reviewers as nearly universally used within its target market of TV-buying agencies.
+**How does Strata compare to Bionic?**
+[Bionic](/bionic) is a subscription media planning and buying platform aimed at mid-sized agencies and in-house teams. Strata is a sales-led platform used across hundreds of agencies, with deeper order, approval and financial workflows.
 
-## User Reviews & Social Proof
-
-Strata has limited public reviews. FreeWheel products hold a **3.5/5 rating on G2**.
-
-> "FreeWheel (Strata) is almost universally used, and the support is very helpful and responsive." — G2 reviewer
-
-> "This program has some very useful tools, if you have years to figure out how to use them." — G2 reviewer
-
-> "This is a product you need to be effective as a media buying service." — G2 reviewer
-
-Reviews note Strata's ubiquity in the TV buying space alongside its complexity and steep learning curve.
+**How does Strata compare to Mediaocean?**
+[Mediaocean](/mediaocean) is another major enterprise media management platform with strong financial and billing integrations. Both target agencies that need order, billing and reconciliation workflows; compare them on the channels, finance systems and measurement partners you use.
 
 ## Strata vs Alternatives
 
 ### Strata vs Bionic
-[Bionic](/bionic) offers a modern, subscription-priced platform with AI-powered planning and more accessible onboarding. Strata is the legacy enterprise choice for agencies with deep broadcast TV operations and complex financial reconciliation needs. Bionic's transparent per-user pricing contrasts with Strata's opaque enterprise contracts.
+[Bionic](/bionic) offers subscription pricing and more accessible onboarding. Strata is the enterprise choice for agencies with heavy TV buying and financial reconciliation needs.
 
 ### Strata vs Mediaocean
-[Mediaocean](/mediaocean) is the dominant enterprise platform for global media management, used widely by large holding-company agencies. Both Strata and Mediaocean handle complex billing and IO workflows; Mediaocean has stronger global and multi-market capabilities while Strata is more deeply rooted in the US broadcast TV market.
+[Mediaocean](/mediaocean) is a widely used enterprise platform for media management. Both handle complex billing and IO workflows.
 
 ### Strata vs GaleForce Media
-[GaleForce Media](/galeforce-media) is a subscription-based platform targeting smaller to mid-sized agencies with TV, radio, and digital buying. It is positioned as significantly more affordable than Strata and easier to learn, though with fewer enterprise capabilities.
+[GaleForce Media](/galeforce-media) is a subscription platform for smaller to mid-sized agencies buying TV, radio and digital, with fewer enterprise capabilities than Strata.
 
 ### Strata vs Advantage
-[Advantage](/advantage) is an agency management platform covering media buying alongside accounting, project management, and production. Strata specializes more narrowly in media buying and financial management without the full agency ERP scope of Advantage.
+[Advantage](/advantage) is an agency management platform covering media buying alongside accounting, project management and production. Strata focuses more narrowly on media management and financial workflows.
 
 ## Recent Updates (2025–2026)
 
-- **January 2026**: FreeWheel appointed Don Amboyer as General Manager of Strata, reinforcing focus on media management software development
-- **July 2025**: Announced integration between OneStrata Digital and the FreeWheel DSP for streamlined digital buying workflows
-- **March 2025**: Integrated VideoAmp measurement for alternative currency campaign reporting
-- **Ongoing**: Continued development of Financial Bridge integrations and cross-media planning capabilities
+- **January 14, 2026**: FreeWheel appointed Don Amboyer as General Manager of Strata, running it as a dedicated platform organization; Amboyer previously worked at Comcast Advertising and Operative.
+- **July 8, 2025**: FreeWheel detailed the OneStrata Digital and FreeWheel DSP integration, which moves campaigns from OneStrata into the DSP automatically.
+- **March 5, 2025**: Strata and VideoAmp announced a measurement and currency integration, with Horizon Media as the first agency user.
+
+## Sources
+
+- Strata home page: https://www.gotostrata.com/ (accessed Nov 2026)
+- FreeWheel: Don Amboyer appointed General Manager of Strata: https://www.freewheel.com/news/freewheel-appoints-don-amboyer-as-general-manager-of-strata-reinforcing-focus-on-media-management-software (accessed Nov 2026)
+- FreeWheel blog: OneStrata Digital and FreeWheel DSP integration: https://www.freewheel.com/insights/blog/onestrata-digital-and-freewheel-dsp-integration (accessed Nov 2026)
+- FreeWheel: Strata and VideoAmp measurement and currency integration: https://www.freewheel.com/news/freewheels-strata-platform-and-videoamp-announce-measurement-and-currency-integration (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

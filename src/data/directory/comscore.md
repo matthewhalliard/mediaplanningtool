@@ -1,8 +1,8 @@
 ---
 id: comscore
 title: Comscore
-seoTitle: "Comscore Pricing, Review and Alternatives (2026)"
-h1: "Comscore Pricing, Review and Alternatives (2026)"
+seoTitle: "Comscore Review: Pricing, Products and Alternatives"
+h1: "Comscore Review: Pricing, Products and Alternatives"
 description: "Comscore doesn't publish pricing: contracts are custom by product, market and media scope. What it does for media planners, and how it compares with Nielsen, MRI-Simmons, GWI and Resonate."
 tags:
   - audience-analytics
@@ -28,21 +28,38 @@ functionality:
   - Campaign Performance Analysis
   - Audience Segmentation
   - Media Planning & Optimization
-  - Real-Time Analytics
   - Programmatic Targeting
 pricing: Enterprise
 category: Media Measurement Platform
+atAGlance:
+  price: "Not published; custom enterprise contracts by product, market and media scope (Comscore website, Nov 2026)"
+  bestFor: "Agencies, publishers and networks that need a third-party cross-platform currency for TV, CTV and digital, plus ID-free programmatic targeting."
+  strengths:
+    - "JIC re-certified as a US national TV currency for 2026–2028"
+    - "Cross-platform content measurement across linear, streaming, digital and social"
+    - "Proximic contextual and ID-free segments in Amazon DSP, The Trade Desk and Magnite"
+    - "Audio targeting and measurement across streaming audio and podcasts"
+  drawbacks:
+    - "No public pricing; enterprise sales process"
+    - "Needs analysts to turn data into planning recommendations"
+    - "Nielsen remains the default TV currency for many buyers"
+  alternatives:
+    - "nielsen-media-impact"
+    - "videoamp"
+    - "kantar-media"
+    - "mri-simmons"
+lastChecked: 2026-11-30
 ---
 
-**Comscore is a cross-platform media measurement and audience intelligence company used by advertisers, agencies, publishers, and platforms to plan, transact, activate, and evaluate audiences across digital, TV, CTV, audio, and theatrical media.**
+**Comscore is a cross-platform media measurement and audience intelligence company used by advertisers, agencies, publishers, and platforms to plan, transact, activate, and evaluate audiences across TV, CTV, digital, social and audio.**
 
 Comscore sits in the media planning stack as a measurement and activation data provider rather than a conventional buying platform. Its core value is helping teams understand where audiences actually consume content, how campaigns deliver across screens, and how privacy-forward audience signals can be activated through partners such as demand-side platforms. For planners, the most relevant pieces are Comscore's cross-platform measurement products, digital audience data, local and national TV intelligence, and Proximic by Comscore, the company's contextual targeting and predictive audience activation division.
 
-Comscore holds a **4.2/5 rating on G2** from roughly 75 public reviews. Users generally praise the platform's ability to consolidate audience and media consumption signals in one place, while common criticisms center on enterprise pricing, learning curve, and the complexity of translating Comscore's data into simple recommendations for non-research stakeholders.
+Comscore describes itself as "a trusted currency for planning, transacting, and evaluating media across platforms." It is listed on Nasdaq (SCOR). In May 2026 it appointed Matt McLaughlin as CEO, succeeding Jon Carpenter, and sold its movies (box office) business to an affiliate of Advaya Capital for $70 million; that business is being renamed Rentrak.
 
 ## What is Comscore?
 
-Comscore is best understood as a media measurement company with a large cross-platform data footprint. It measures digital behavior, TV and streaming consumption, campaign reach and frequency, theatrical box office, and audience characteristics so media buyers and sellers can make more confident planning and trading decisions. In practical terms, Comscore helps answer questions such as: how many people did a campaign reach across desktop, mobile, CTV, and linear TV; which audience segments over-index for a content property; and which contextual or predictive audience segments can be activated without relying on third-party cookies.
+Comscore is best understood as a media measurement company with a large cross-platform data footprint. It measures digital behavior, TV and streaming consumption, campaign reach and frequency, and audience characteristics so media buyers and sellers can make more confident planning and trading decisions. In practical terms, Comscore helps answer questions such as: how many people did a campaign reach across desktop, mobile, CTV, and linear TV; which audience segments over-index for a content property; and which contextual or predictive audience segments can be activated without relying on third-party cookies.
 
 For advertisers, Comscore is often used alongside buying platforms rather than instead of them. A planner may use Comscore data to understand audience delivery, validate CTV or digital video reach, assess publisher inventory, or select Proximic contextual segments for programmatic activation. A publisher may use Comscore to demonstrate audience quality to buyers. A platform or media owner may use Comscore as a third-party measurement layer when selling cross-screen inventory.
 
@@ -97,13 +114,13 @@ Notable Proximic capabilities include:
 - **CTV, display, mobile, video, and audio applicability** through programmatic partners
 - **DSP integrations** that let buyers activate segments inside existing buying workflows
 
-In January 2026, Comscore announced content-level audio contextual targeting and cross-platform audio measurement capabilities with The Trade Desk, including streaming audio and podcast classification. That expansion is important because audio has historically been harder to plan and measure with the same rigor as display, video, and CTV.
+In January 2026, Comscore made audio contextual and ID-free targeting, plus cross-platform audio campaign measurement, available in The Trade Desk, covering streaming audio and 4.6 million podcasts. In July 2026 it added transcript-level targeting and measurement with Spotify, SiriusXM, Triton Digital, Acast and Libsyn. In June 2026 Proximic segments became available in Amazon DSP, and in October 2026 in Magnite's SpringServe video ad server.
 
 ### CTV, Audio, and Emerging Channel Measurement
 
 Comscore is increasingly relevant for CTV and audio because those channels sit between old and new measurement systems. Buyers want TV-like reach and frequency discipline, but inventory is delivered through streaming apps, FAST channels, podcasts, digital audio platforms, and programmatic pipes. Comscore's positioning is to bring cross-channel performance metrics and audience validation into those emerging environments.
 
-The 2026 Proximic State of Programmatic report emphasized that CTV and audio are expected growth areas for programmatic investment, with buyers demanding stronger cross-channel measurement, privacy-forward activation, and in-platform performance metrics. For planning teams, that means CTV and audio are no longer treated as experimental line items. They need measurement frameworks that can show incremental reach, in-target delivery, and contribution to broader campaign goals.
+Comscore's 2026 State of Programmatic report, based on more than 200 media buyers, named CTV and audio as expected growth areas; 58% of respondents expected their programmatic investment to increase in 2026. For planning teams, CTV and audio need measurement that can show incremental reach and in-target delivery.
 
 Comscore's CTV and audio use cases include:
 
@@ -132,40 +149,18 @@ Typical workflow features include:
 
 ## Pricing
 
-Comscore does not publish standard pricing for its main measurement, planning, and Proximic products. Most products are sold through custom enterprise contracts based on the products licensed, markets covered, data delivery needs, number of users, and whether the contract is for measurement, activation, publisher analytics, or custom research.
-
-Budget expectations vary widely. A publisher using a limited analytics product will not have the same contract as a national agency licensing cross-platform measurement across many markets. As a rule, Comscore should be evaluated as an enterprise data and measurement investment, not a low-cost SaaS subscription.
-
-Pricing factors typically include:
+Comscore does not publish pricing for its measurement, planning, or Proximic products. Expect custom enterprise contracts. Scope is set in the sales process, and the factors below are the ones that usually shape a measurement contract (our assessment, not Comscore list terms):
 
 - Product family: measurement, planning, Proximic activation, campaign reporting, or custom data
 - Geography: local market, national, or multi-country coverage
-- Media scope: digital only, TV, CTV, audio, theatrical, or cross-platform
+- Media scope: digital only, TV, CTV, audio, or cross-platform
 - Access method: UI seats, API, custom feed, or activation partner delivery
 - Organization type: advertiser, agency, publisher, platform, or network
 - Support needs: onboarding, custom research, managed analysis, or enterprise service
 
-Comscore Direct and some publisher-facing analytics products may be more accessible than the full enterprise measurement suite, but the products most relevant to media planning teams usually require a sales conversation.
-
 ## User Reviews
 
-Comscore holds a **4.2/5 rating on G2** from roughly 75 public reviews. Reviewers tend to describe Comscore as a useful source of audience and media behavior data, especially when a team needs a third-party measurement layer rather than relying entirely on publisher dashboards or ad platform reporting.
-
-Common praise includes:
-
-- **Audience visibility:** users like being able to see audience behavior, composition, and platform usage in one place.
-- **Planning credibility:** Comscore is valued as a recognized third-party source for validating audience claims.
-- **Cross-platform utility:** reviewers cite the ability to work across digital and traditional environments as a major advantage.
-- **Publisher sales support:** media owners use Comscore outputs to support audience stories in sales conversations.
-
-Common criticism includes:
-
-- **Complexity:** new users often need training before they can turn reports into practical planning recommendations.
-- **Pricing opacity:** enterprise contracts make it difficult to benchmark costs before engaging sales.
-- **Interface and workflow friction:** some users find the experience less modern than newer analytics platforms.
-- **Data interpretation burden:** Comscore provides data, but teams still need skilled analysts to decide what it means.
-
-The pattern is consistent with many enterprise research and measurement platforms: Comscore is powerful when an organization has a real measurement workflow, but it may be too much for teams that only need lightweight campaign dashboards.
+We could not verify a current public review rating for Comscore (G2 blocked automated access when we checked in November 2026), so we do not quote one here. As with most enterprise measurement data, the practical trade-offs are predictable: Comscore is valued as an independent third-party source for validating audience claims, but it takes trained analysts to turn its data into planning recommendations, and enterprise contracts make costs hard to benchmark before talking to sales.
 
 ## Comscore vs Alternatives
 
@@ -207,34 +202,37 @@ Choose Quantcast when the priority is self-serve programmatic activation with AI
 
 For brand strategy and persona development, Resonate may feel more marketer-friendly. For publisher validation, CTV measurement, local market delivery, or cross-screen reach/frequency analysis, Comscore is usually the more natural fit.
 
-## Recent Updates (2025–2026)
+## Recent Updates (2026)
 
 - **September 22, 2026:** The U.S. Joint Industry Committee re-certified Comscore, along with iSpot and [VideoAmp](/videoamp), as a national TV currency for the 2026–2028 term ([Advanced Television](https://www.advanced-television.com/2026/09/22/us-joint-industry-committee-recertifies-comscore-ispot-videoamp/)).
-- **January 2026:** Proximic by Comscore released the 2026 State of Programmatic report, based on more than 200 media buyer respondents, with 58% expecting programmatic investment to increase in 2026 and 82% saying AI-powered optimization is essential.
-- **January 2026:** Comscore announced audio targeting and measurement capabilities with The Trade Desk, including content-level contextual targeting across streaming audio and millions of podcasts.
-- **January 2026:** Comscore announced that ESPN would use Comscore Content Measurement to unify audience measurement across linear, streaming, digital, and social properties.
-- **January 2026:** The 2026 State of Programmatic report identified CTV and audio as key growth areas and emphasized cross-channel performance metrics for smarter allocation.
-- **January 2025:** Proximic released the 2025 State of Programmatic report, highlighting continued programmatic growth, CTV budget movement, and privacy-centric strategies.
-- **2025:** Comscore continued expanding Proximic's privacy-forward activation positioning around contextual targeting, predictive audiences, and ID-free segments.
-- **2025:** Advertisers and publishers continued shifting measurement priorities toward outcomes such as conversion rate, ROAS, reach, frequency, brand safety, and cross-channel accountability.
+- **October 28, 2026:** Proximic by Comscore expanded its integration with Magnite, bringing predictive audience, contextual and ID-free activation into Magnite's SpringServe video ad server ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/10/Proximic-by-Comscore-Expands-Integration)).
+- **October 21, 2026:** Comscore launched The Score Report, a monthly report on how TV ad exposure splits across broadcast, cable and streaming ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/10/Comscore-Launches-New-Monthly-Report)).
+- **September 23, 2026:** Comscore partnered with datafuelX to bring Comscore demographics and OpenAP advanced-audience segments into datafuelX's forecasting, pacing and posting tools ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/9/Comscore-Partners-with-datafuelX)).
+- **July 22, 2026:** Comscore launched transcript-level audio targeting and measurement with Spotify, SiriusXM, Triton Digital, Acast and Libsyn ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/7/Audio-at-Parity-Comscore-Launches-Transcript-Level-Targeting-and-Measurement-with-Spotify-SiriusXM-Triton-Digital-Acast-and-Libysn)).
+- **June 24, 2026:** Proximic contextual and ID-free Predictive Audience segments became available in Amazon DSP across CTV, web and mobile ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/6/Comscore-Announces-Partnership-with-Amazon-DSP)).
+- **May 28, 2026:** Matt McLaughlin was appointed CEO, succeeding Jon Carpenter ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/5/Comscore-Announces-Appointment-of-Matt-McLaughlin-as-Chief-Executive-Officer)).
+- **May 27, 2026:** Comscore sold its movies (box office) business to Advaya Capital for $70 million; it is being rebranded as Rentrak ([TheWrap](https://www.thewrap.com/industry-news/box-office/comscore-sells-movie-division-for-70-million-to-advaya-capital-rebranding-as-rentrak/)).
+- **January 20, 2026:** Proximic by Comscore released the 2026 State of Programmatic report, based on more than 200 media buyers: 58% expect programmatic investment to increase in 2026 and 82% say AI-powered optimization is essential ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/1/Comscore-2026-State-of-Programmatic-Report)).
+- **January 8, 2026:** Comscore audio contextual targeting and cross-platform audio measurement became available in The Trade Desk, covering streaming audio and 4.6 million podcasts ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/1/Comscore-Launches-Audio-Targeting-and-Measurement-Capabilities-with-The-Trade-Desk)).
+- **January 7, 2026:** ESPN adopted Comscore Content Measurement for a unified view of its audience across TV, streaming, web and social ([Comscore](https://www.comscore.com/Insights/Press-Releases/2026/1/Comscores-Cross-Platform-Content-Measurement-to-Service-ESPN)).
 
 ## Frequently Asked Questions
 
 **What is Comscore?**
 
-Comscore is a media measurement and audience intelligence company that helps advertisers, agencies, publishers, and platforms plan, transact, activate, and evaluate media across digital, TV, CTV, audio, and other channels. It is best known for cross-platform measurement, digital audience analytics, campaign evaluation, and Proximic by Comscore's contextual targeting and predictive audience products.
+Comscore is a media measurement and audience intelligence company that helps advertisers, agencies, publishers, and platforms plan, transact, activate, and evaluate media across TV, CTV, digital, social, and audio. It is best known for cross-platform measurement, digital audience analytics, campaign evaluation, and Proximic by Comscore's contextual targeting and predictive audience products.
 
 **Is Comscore free?**
 
-Comscore's enterprise measurement, planning, and Proximic activation products are not free. Some publisher-facing analytics products may be more accessible, but media planning and cross-platform measurement generally require a custom enterprise contract. Teams should expect to contact Comscore sales for scope and pricing.
+No. Comscore does not list free plans or public pricing for its measurement, planning, or Proximic products. Teams should expect to contact Comscore sales for scope and pricing.
 
 **How much does Comscore cost?**
 
-Comscore does not publish list pricing for its main products. Pricing depends on product scope, markets, media channels, user access, data delivery, and whether the customer is an advertiser, agency, publisher, or platform. Full cross-platform measurement and activation contracts should be treated as enterprise data investments.
+Comscore does not publish list pricing. Contracts are custom and scoped in the sales process, typically by product, markets, media channels and data delivery.
 
 **What is Proximic by Comscore?**
 
-Proximic by Comscore is Comscore's programmatic activation division. It provides contextual targeting, predictive audiences, ID-free demographic segments, brand suitability controls, and activation data designed for privacy-forward programmatic buying. Advertisers use Proximic segments through DSP and platform partners rather than as a standalone planning dashboard.
+Proximic by Comscore is Comscore's programmatic targeting division. It provides contextual targeting, ID-free Predictive Audiences and brand suitability segments. Advertisers use Proximic segments through partners such as Amazon DSP, The Trade Desk and Magnite rather than as a standalone planning dashboard.
 
 **Does Comscore support media planning or only measurement?**
 
@@ -242,7 +240,7 @@ Comscore supports both, but its role is different from a flowcharting or buying 
 
 **How is Comscore different from Nielsen?**
 
-Nielsen is most associated with TV measurement currency, while Comscore is often used for cross-platform measurement that includes digital, CTV, local market behavior, and programmatic activation data. Many large organizations use both because each source may be required for different buying, selling, or reporting contexts.
+Nielsen is most associated with TV measurement currency. Comscore is also a JIC-certified US national TV currency (re-certified for 2026–2028) and is often used for cross-platform measurement that includes digital, CTV, local market behavior, and programmatic activation data. Many large organizations use both because each source may be required for different buying, selling, or reporting contexts.
 
 **Is Comscore good for CTV measurement?**
 
@@ -255,6 +253,22 @@ Yes. Proximic by Comscore offers contextual and predictive audience segments tha
 **Who uses Comscore?**
 
 Comscore is used by media agencies, advertisers, publishers, broadcasters, streaming platforms, programmatic teams, and research analysts. It is most valuable for organizations with enough media complexity to justify third-party measurement, audience validation, and cross-platform analysis.
+
+## Sources
+
+- Comscore homepage: https://www.comscore.com/ (accessed Nov 2026)
+- Comscore press releases: https://www.comscore.com/Insights/Press-Releases (accessed Nov 2026)
+- Advanced Television, JIC re-certifies Comscore, iSpot, VideoAmp (Sept 22, 2026): https://www.advanced-television.com/2026/09/22/us-joint-industry-committee-recertifies-comscore-ispot-videoamp/ (accessed Nov 2026)
+- Comscore, Proximic expands Magnite integration (Oct 28, 2026): https://www.comscore.com/Insights/Press-Releases/2026/10/Proximic-by-Comscore-Expands-Integration (accessed Nov 2026)
+- Comscore, The Score Report launch (Oct 21, 2026): https://www.comscore.com/Insights/Press-Releases/2026/10/Comscore-Launches-New-Monthly-Report (accessed Nov 2026)
+- Comscore, datafuelX partnership (Sept 23, 2026): https://www.comscore.com/Insights/Press-Releases/2026/9/Comscore-Partners-with-datafuelX (accessed Nov 2026)
+- Comscore, transcript-level audio targeting (July 22, 2026): https://www.comscore.com/Insights/Press-Releases/2026/7/Audio-at-Parity-Comscore-Launches-Transcript-Level-Targeting-and-Measurement-with-Spotify-SiriusXM-Triton-Digital-Acast-and-Libysn (accessed Nov 2026)
+- Comscore, Amazon DSP partnership (June 24, 2026): https://www.comscore.com/Insights/Press-Releases/2026/6/Comscore-Announces-Partnership-with-Amazon-DSP (accessed Nov 2026)
+- Comscore, CEO appointment (May 28, 2026): https://www.comscore.com/Insights/Press-Releases/2026/5/Comscore-Announces-Appointment-of-Matt-McLaughlin-as-Chief-Executive-Officer (accessed Nov 2026)
+- TheWrap, Comscore sells movie division (May 27, 2026): https://www.thewrap.com/industry-news/box-office/comscore-sells-movie-division-for-70-million-to-advaya-capital-rebranding-as-rentrak/ (accessed Nov 2026)
+- Comscore, 2026 State of Programmatic report (Jan 20, 2026): https://www.comscore.com/Insights/Press-Releases/2026/1/Comscore-2026-State-of-Programmatic-Report (accessed Nov 2026)
+- Comscore, audio with The Trade Desk (Jan 8, 2026): https://www.comscore.com/Insights/Press-Releases/2026/1/Comscore-Launches-Audio-Targeting-and-Measurement-Capabilities-with-The-Trade-Desk (accessed Nov 2026)
+- Comscore, ESPN Content Measurement (Jan 7, 2026): https://www.comscore.com/Insights/Press-Releases/2026/1/Comscores-Cross-Platform-Content-Measurement-to-Service-ESPN (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

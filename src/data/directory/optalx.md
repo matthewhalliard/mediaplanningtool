@@ -1,9 +1,9 @@
 ---
 id: optalx
 title: optalX
-seoTitle: "optalX: Pricing, Reviews & Features 2026"
-h1: "optalX: Pricing, Reviews & Features 2026"
-description: Creative analytics platform using Intermix Modeling™ to measure direct response and brand equity across paid social, search, and CTV. Plans from $29/month.
+seoTitle: "optalX Review: Media Mix Planning and Forecasting Platform"
+h1: "optalX Review: Media Mix Planning and Forecasting Platform"
+description: "optalX turns marketing objectives into a media mix and budget, then forecasts direct-response and brand equity outcomes by channel. Pricing by demo. See features."
 tags:
   - media-planning
   - audience-analytics
@@ -13,135 +13,124 @@ heroImage: ./images/optalx.png
 featured: false
 targetUsers:
   - Media Planners
-  - Campaign Optimizers
-  - Data Analysts
+  - Marketing Teams
+  - Agencies
   - Performance Marketers
-  - Creative Strategists
+  - Brand Marketers
 functionality:
-  - Creative Analytics
-  - Campaign Optimization
-  - Data Analytics
-  - Incrementality Measurement
-  - Predictive AI Insights
-  - Automated Reporting
-pricing: Freemium
-category: Creative Analytics Platform
+  - Media Mix Planning
+  - Budget Allocation
+  - Scenario Planning
+  - Outcome Forecasting
+  - Brand Equity Forecasting
+  - Weekly Optimization
+pricing: Enterprise
+category: Media Mix Planning & Forecasting
+atAGlance:
+  price: "Not published; pricing by demo request (optalx.com, Nov 2026)"
+  bestFor: "Marketing teams and agencies that want fast media mix plans and forecasts without waiting for a full MMM."
+  strengths:
+    - "Forecasts direct-response and brand equity metrics side by side"
+    - "Works with little history by drawing on 6,000+ industry benchmarks"
+    - "Plans across digital, CTV, audio, radio and linear TV"
+    - "Forecasts time lags and long-term conversion lift"
+  drawbacks:
+    - "No public pricing"
+    - "Benchmark-driven forecasts depend on how closely peers match your brand"
+    - "Few independent reviews or third-party coverage"
+  alternatives:
+    - "recast"
+    - "measured"
+    - "keen"
+    - "optimine"
+lastChecked: 2026-11-30
 ---
 
-**Creative analytics platform measuring both performance and brand equity through proprietary Intermix Modeling™**
+**optalX is a media mix planning and forecasting platform that turns marketing objectives into a channel mix and budget allocation, then forecasts short- and long-term outcomes for each scenario.**
 
-optalX launched in mid-2025 as a creative analytics platform built around Intermix Modeling™ — a proprietary AI approach that measures the combined impact of direct response performance and brand equity from creative assets. The platform generates weekly automated presentation-ready reports and provides predictive recommendations across paid social, search, CTV, and other digital channels. Pricing starts at $29/month with a 14-day free trial on all paid tiers.
+optalX forecasts both direct-response metrics (such as traffic and conversions) and brand equity metrics (awareness, consideration, favorability and branded search lift). It calls its approach an intermix model (IMM), which blends a brand's first-party data with industry trend data from similar advertisers, so forecasts can be produced in minutes with minimal history. The company says it has operated since 2019, that its team includes former Meta, LinkedIn and IBM engineers, and that agencies license optalX, often white-labeled under their own names. Its site lists clients including Amazon Prime Video and Guaranteed Rate. Pricing is not published.
 
 ## Key Features
 
-### Intermix Modeling™
-- Proprietary AI model measuring both direct response and brand equity in a single framework
-- Moves beyond last-click and standard attribution to capture the full value of creative decisions
-- Designed to surface which creative elements drive both short-term conversions and long-term brand outcomes
-- Applicable across multi-channel campaign environments
+### Intermix Modeling
+- optalX describes its intermix model as "the world's first intermix model"
+- Combines first-party data with 6,000+ integrated benchmarks from advertisers in the same industry
+- Forecasts at channel and placement level, and down to ad, keyword and audience level
+- Positioned as a complement to MMM for day-to-day decisions rather than a replacement
 
-### Automated Reporting
-- Weekly automated presentation-ready reports delivered without manual analysis work
-- Custom creative scoring using 50+ performance metrics
-- Shareable reports suitable for client presentation or internal review
-- Reduces time spent building dashboards and pulling performance data
+### Objective Balancing and Scenario Planning
+- Allocate 100 points across reach, engagement, traffic, view conversions, click conversions and qualitative impact
+- Compare strategy versions and see what each gains or gives up
+- A Qualitative Impact objective covers hard-to-measure value such as brand sentiment, so channels like billboards are not undervalued
 
-### Predictive AI Insights
-- AI-generated recommendations for creative optimization
-- Predictive performance insights based on historical data patterns
-- Guidance on which creative formats and messaging angles are trending toward stronger results
-- Actionable recommendations rather than raw data outputs
+### Brand Equity and Long-Term Conversion Lift
+- Forecasts awareness, consideration, favorability and branded search lift, with cost per lift
+- Long-Term Conversion Lift estimates the conversions brand gains may drive later, such as 90 days out
 
-### Multi-Channel Creative Support
-- Covers paid social, paid search, CTV, and other digital advertising formats
-- Unified view of creative performance across channels
-- Channel-level and creative-level breakdowns for granular analysis
+### Time Lags and Scale Limits
+- Forecasts how long each channel and placement takes to move from impression to awareness and conversions
+- A projected audience reach ratio uses ad account audience sizes, search volume, auction competition and bids to keep recommendations realistic
 
-### Campaign Optimization
-- Real-time optimization signals based on Intermix Modeling™ outputs
-- Media buy recommendations informed by creative performance data
-- Performance enhancement tools for media planners and creative teams working in tandem
+### Weekly Optimization
+- Supports small weekly adjustments as live first-party or industry data arrives
 
-## Business Impact
+### Channel Coverage
+- Paid search, paid social, programmatic display, video, CTV, audio, broadcast radio and linear TV
+- Custom channels and data segments can be added to a Benchmark Library
 
-- **Creative Intelligence**: Identifies which creative assets drive both short-term response and long-term brand value
-- **Time Savings**: Weekly automated reports eliminate manual reporting workload
-- **Data Depth**: 50+ creative scoring metrics provide granular performance visibility
-- **Predictive Guidance**: AI recommendations shift the team from reactive to proactive optimization
+## Use Cases
+
+- **Monthly planning**: Build next month's media mix from historical data or industry trends
+- **Scenario planning**: Forecast the trade-offs of each strategy version
+- **Quick promotions**: Allocate budget fast for a sale, launch or event
+- **"How high is up" assessments**: See the realistic spend ceiling per channel
+- **Brand benchmarking**: Add custom segments to inform future planning
 
 ## Pricing
 
-optalX offers tiered subscription pricing with a 14-day free trial on all paid plans.
-
-| Plan | Monthly Price | Notes |
-|------|--------------|-------|
-| Growth | $29/month (or $39/month) | 14-day free trial; entry tier |
-| Standard | $99/month (or $199/month) | Best value per optalX; full feature access |
-| Agency | Custom pricing | Contact sales for multi-client or high-volume needs |
-
-- **API ingestion** is available as an add-on at additional cost
-- All plans include the 14-day free trial before any charge
-- Annual vs. monthly billing likely accounts for the two price points per tier (exact billing cadence not publicly disclosed)
+optalX does not publish pricing. Its former pricing URL now redirects to a demo booking page, and the site directs prospective customers to book a demo or contact the team.
 
 ## Perfect For
 
-- **Media Planners**: Connecting creative performance data to media investment decisions
-- **Campaign Optimizers**: Using creative scoring to identify what to scale and what to cut
-- **Data Analysts**: Leveraging 50+ metrics and Intermix Modeling™ outputs for deeper performance analysis
-- **Performance Marketers**: Moving beyond standard attribution to measure full creative impact
-- **Creative Strategists**: Quantifying the brand equity contribution of creative decisions
+- **Media Planners**: Building and comparing media mix scenarios quickly
+- **Marketing Teams**: Balancing short-term results with brand growth
+- **Agencies**: Licensing a planning and forecasting tool, including white-label use
+- **Brand Marketers**: Forecasting awareness and consideration alongside conversions
 
 ## Frequently Asked Questions
 
-**Is optalX free?**
-optalX is not free, but all paid plans include a 14-day free trial. The entry-level Growth plan starts at $29/month. There is no permanently free tier listed on the pricing page.
-
 **How much does optalX cost?**
-Pricing starts at $29/month (Growth plan) and $99/month (Standard plan, billed at what optalX describes as "best value"). Agency plans are custom-priced. API ingestion is an additional cost. A 14-day free trial is available for all tiers.
+optalX does not publish pricing. Book a demo or contact the company for a quote.
 
-**What is Intermix Modeling™?**
-Intermix Modeling™ is optalX's proprietary AI methodology for measuring creative effectiveness. Unlike standard attribution models that focus on direct response (clicks, conversions), Intermix Modeling™ simultaneously measures brand equity contribution — giving a more complete picture of how creative assets perform across both short and long-term outcomes.
+**What is intermix modeling?**
+It is optalX's approach to forecasting: it blends a brand's first-party data with industry trend data from similar advertisers, so it can forecast outcomes with little historical data.
+
+**How is optalX different from media mix modeling (MMM)?**
+optalX says MMM is built for big-picture decisions and usually needs a lot of history and months of work. optalX aims to forecast in minutes for day-to-day planning, at a more granular level, while treating MMM as still important.
+
+**How much historical data does optalX need?**
+optalX says very little, because it fills gaps with 6,000+ industry benchmarks. Adding your own data makes forecasts more tailored.
 
 **What channels does optalX support?**
-optalX supports paid social, paid search, CTV, and other digital advertising formats. The platform is designed for multi-channel creative analysis rather than single-channel reporting.
-
-**How does optalX differ from standard campaign analytics tools?**
-Most analytics platforms report on media-level or audience-level performance. optalX focuses specifically on creative performance — scoring individual ads, identifying what elements drive response and brand value, and generating predictive recommendations for creative optimization.
-
-**When did optalX launch?**
-optalX launched in mid-2025, positioning itself as the first creative analytics platform powered by Intermix Modeling™.
-
-**Does optalX have G2 or Capterra reviews?**
-Not yet. As of early 2026, optalX does not have a public profile with reviews on G2 or Capterra, consistent with being a recently launched platform.
-
-## User Reviews & Social Proof
-
-No public reviews are available on G2 or Capterra for optalX. The platform launched in mid-2025 and has not yet accumulated a public review footprint on major software review sites.
-
-A promotional video was released in July 2025 introducing the platform's core capabilities and Intermix Modeling™ methodology.
+Paid search, paid social, programmatic display, video, CTV, audio, broadcast radio, linear TV and custom channels.
 
 ## optalX vs Alternatives
 
-### optalX vs TapClicks
-TapClicks is a marketing reporting and analytics platform used broadly across agency workflows. It focuses on aggregating media data from multiple sources into unified dashboards. optalX is specifically built around creative performance scoring and brand equity measurement through Intermix Modeling™ — a more specialized use case than TapClicks' general reporting capabilities.
-
-### optalX vs Funnel
-Funnel is a data aggregation and marketing analytics platform designed to consolidate and clean marketing data from dozens of sources. optalX uses connected data to produce AI-driven creative analysis and predictive recommendations. The two serve different functions: Funnel handles data infrastructure, optalX handles creative intelligence.
-
-### optalX vs Pixis Prism
-[Pixis Prism](/pixis-prism) is an AI-powered creative intelligence and optimization platform. Like optalX, it focuses on creative performance analysis. Both platforms aim to quantify creative impact, though optalX differentiates through its Intermix Modeling™ approach to measuring brand equity alongside direct response.
-
 ### optalX vs Measured
-[Measured](/measured) focuses on incrementality testing and marketing mix modeling — measuring whether media channels drive incremental outcomes. optalX focuses on creative-level performance analysis within channels. The two address different measurement questions and could be complementary for teams that want both channel-level and creative-level attribution.
+[Measured](/measured) focuses on incrementality testing to measure whether channels drive incremental outcomes. optalX focuses on forward-looking mix planning and forecasting. Teams could use Measured to validate results and optalX to plan.
 
-### optalX vs Northbeam
-[Northbeam](/northbeam) is a multi-touch attribution platform for performance marketers, particularly in e-commerce. optalX's Intermix Modeling™ goes beyond click-based attribution to capture brand equity. For direct-response advertisers, Northbeam offers more established attribution infrastructure; optalX offers deeper creative scoring.
+### optalX vs Recast
+[Recast](/recast) is a Bayesian marketing mix modeling platform that relies on a brand's own historical data. optalX leans on industry benchmarks so it can forecast with minimal history.
 
-## Recent Updates (2025–2026)
+### optalX vs Keen
+[Keen](/keen) is a predictive budget allocation and media planning platform. Both forecast outcomes from spend scenarios; optalX adds brand equity metrics and time-lag forecasts.
 
-- **Mid-2025**: optalX launched as the first creative analytics platform powered by Intermix Modeling™, introducing a new approach to measuring both direct response and brand equity from creative assets.
-- **July 2025**: Promotional video released demonstrating the platform's core creative scoring and predictive recommendation capabilities.
-- **2025–2026**: Platform continues to expand multi-channel creative support, with ongoing development across paid social, search, and CTV formats.
+## Sources
+
+- optalX home page and FAQ: https://www.optalx.com/ (accessed Nov 2026)
+- optalX About Us: https://optalx.com/about-us/ (accessed Nov 2026)
+- optalX demo page (former pricing URL redirects here): https://optalx.com/get-demo/ (accessed Nov 2026)
+- optalX resources: https://optalx.com/resources/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

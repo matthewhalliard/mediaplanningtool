@@ -1,9 +1,9 @@
 ---
 id: resonate
 title: Resonate
-seoTitle: "Resonate Pricing 2026: AI Audience Platform & Alternatives"
-h1: "Resonate Pricing 2026: AI Audience Platform & Alternatives"
-description: Resonate's Ignite platform covers 250M US consumer profiles with 15K+ attributes. Enterprise pricing, custom quotes. Compare vs MRI-Simmons, Comscore, GWI.
+seoTitle: "Resonate Review: Ignite, Cortex, Pricing & Alternatives"
+h1: "Resonate Review: Ignite, Cortex, Pricing & Alternatives"
+description: "Resonate predicts 15,000 attributes across 250M+ US adult profiles. Ignite for self-serve audiences, Cortex for agentic campaigns; enterprise pricing by quote. Compare vs MRI-Simmons and GWI."
 tags:
   - audience-research
   - audience-analytics
@@ -30,142 +30,121 @@ functionality:
   - Audience Activation
   - Data Enrichment
   - Segmentation
-  - Personalization
+  - Agentic Campaign Building (Cortex)
 pricing: Enterprise
 category: AI-Powered Consumer Intelligence
+atAGlance:
+  price: "Not published; enterprise pricing by demo and quote (resonate.com, Nov 2026)"
+  bestFor: "US brands and agencies that want to build, enrich and activate audiences based on predicted values, motivations and intent."
+  strengths:
+    - "15,000 predicted attributes on 250M+ US adult profiles"
+    - "Ignite links audience building to channel activation"
+    - "Cortex adds agentic brief-to-audience workflows (2026)"
+    - "Ignition program packages data and tools for independent agencies"
+  drawbacks:
+    - "No published pricing or self-serve trial"
+    - "US only"
+    - "Attributes are modeled predictions, not survey answers from each person"
+  alternatives:
+    - "mri-simmons"
+    - "gwi"
+    - "quantcast"
+    - "scarborough"
+lastChecked: 2026-11-30
 ---
 
-**AI-powered consumer intelligence for every stage of the customer lifecycle**
+**Resonate is a US consumer intelligence company that models values, motivations and intent for 250M+ adults and lets brands and agencies turn that into audiences for insight, targeting and enrichment.**
 
-Resonate's rAI-powered Ignite platform delivers predictive consumer intelligence across 250M US consumer profiles with 15,000+ attributes per profile. From audience building to data enrichment and activation, Resonate gives brands and agencies the consumer understanding needed to target, acquire, and retain customers with precision.
+Resonate, based in Reston, Virginia, says its rAI system predicts 15,000 attributes across more than 250 million US adult profiles, drawing on 30B+ real-world behaviors with a daily data refresh. Its self-serve platform, Ignite, is used to explore attributes, build audiences and activate them across channels. In 2026 Resonate added Cortex, an agentic layer that turns a brief into a campaign-ready audience, and launched Resonate Ignition for independent and mid-sized agencies.
 
 ## Key Features
 
-### rAI-Powered Intelligence
-- Proprietary AI system predicting 15K+ consumer attributes with precision
-- 250M continuously updated US consumer profiles
-- Connected to over 1B identity touchpoints
-- Real-time infrastructure for actionable consumer insights
-- AI feature for automated data aggregation (available within the platform)
+### rAI
+- Resonate's prediction system, which it describes as the core of its products
+- 15,000 predictive attributes covering values, motivations, behaviors and intent
+- 250M+ US adult profiles with daily data refresh, per Resonate
 
 ### Ignite Platform
-- Unified platform for insights, targeting, and activation
-- Flexible audience building across demographics, psychographics, behaviors, and intent
-- Direct activation to preferred DSPs and marketing channels
-- Unlimited connections to the digital ecosystem for media execution
+- Self-serve platform to explore attributes and build audiences
+- Audiences built from demographics, psychographics, behaviors and intent
+- Activation across the user's channels
 
-### Comprehensive Data Coverage
-- Psychographics, values, and motivations analysis
-- Purchase intent and behavioral predictions
-- Media consumption patterns and preferences
-- Real-time updated consumer data with geographic and seasonal targeting
+### Cortex
+- Agentic layer announced in February 2026
+- Converts first-party data and briefs into audience segments and campaign blueprints
+- Refines audiences in the user's own language and pushes them to channels
+- Look-alike modeling and optimization using digital engagement signals
 
-### Advanced Analytics and Enrichment
-- First-party data enrichment with thousands of variables
-- Custom audience segmentation and persona development
-- Predictive modeling and audience optimization
-- Website personalization and visitor intelligence
-
-## Business Impact
-
-Resonate is used by brands and agencies that need to go beyond demographics and reach consumers based on who they actually are — their values, behaviors, and motivations. Key outcomes include:
-
-- **Customer Acquisition**: Precise targeting reduces cost per acquisition
-- **Campaign Performance**: AI-powered optimization improves ROAS
-- **Customer Lifetime Value**: Deep consumer understanding drives retention
-- **CRM Enrichment**: First-party data enhanced with 15K+ predictive attributes
-
-## Platform Capabilities
-
-### Data for Insights
-- Dynamic consumer and market intelligence
-- Competitive landscape analysis
-- Consumer trend identification and tracking
-- Custom research and persona modeling
-
-### Data for Targeting
-- Precise audience activation across digital channels
-- Cross-platform campaign optimization
-- Real-time performance measurement
-- Advanced attribution modeling
-
-### Data for Enrichment
-- CRM and CDP enhancement with rich consumer data
-- Website visitor intelligence and personalization
-- Model optimization using Resonate's predictive attributes
-- Marketing automation integration
+### Data Uses
+- **Insights:** audience and market research, consumer trend reports
+- **Targeting:** audience activation across digital channels
+- **Enrichment:** adding Resonate attributes to first-party and CRM data
 
 ## Industry Solutions
 
-Resonate serves clients across financial services, retail and e-commerce, media and entertainment, and political/advocacy segments. The platform's 15K+ attributes per profile enable industry-specific use cases — from financial product targeting to voter engagement and seasonal retail planning.
+Resonate's published reports and releases cover areas such as retail and holiday spending, consumer finances and debt, and healthcare audience segmentation.
 
 ## Pricing
 
-Resonate operates on an **Enterprise** pricing model with no published tiers. Pricing is customized based on use case (insights, targeting, enrichment), data volume, and integration requirements. Contact Resonate for a quote.
+Resonate does not publish pricing. Its site offers demos, and pricing is set by Resonate sales.
 
 ## Frequently Asked Questions
 
 **How much does Resonate cost?**
-Resonate does not publish pricing. It is an enterprise platform with custom pricing based on use case and data requirements. Contact Resonate's sales team for a quote.
+Resonate does not publish pricing. Contact Resonate's sales team for a quote.
 
 **Is Resonate free?**
-No. Resonate is an enterprise product with no free tier or trial. It is designed for brands and agencies with significant audience data and targeting needs.
+No free plan is listed on Resonate's site. Some research reports, such as its annual predictions report, are free downloads.
 
 **What is the Ignite platform?**
-Ignite is Resonate's core product — a unified consumer intelligence platform for building audiences, generating insights, and activating data across channels. It houses Resonate's 250M consumer profiles and the rAI engine that powers predictive attributes.
+Ignite is Resonate's self-serve platform for exploring its 15,000 attributes, building audiences and activating them across channels.
+
+**What is Resonate Cortex?**
+Cortex is an agentic AI product Resonate announced on February 24, 2026. It takes first-party data and campaign briefs, proposes audience segments and campaign blueprints, and pushes audiences to channels.
 
 **How does Resonate compare to MRI-Simmons?**
-[MRI-Simmons](/mri-simmons) is a survey-based consumer research database used for media planning and audience profiling, particularly for traditional media. Resonate covers a broader set of 250M digital profiles with real-time predictive attributes. MRI-Simmons is stronger for traditional media audience research; Resonate is better for digital targeting and first-party data enrichment.
-
-**How does Resonate compare to Comscore?**
-[Comscore](/comscore) focuses on media measurement — audience reach, frequency, and cross-platform exposure. Resonate is a consumer intelligence platform focused on the who behind audiences — their values, motivations, and behaviors. They serve different functions in a media planning stack.
+[MRI-Simmons](/mri-simmons) is survey-based consumer research. Resonate uses AI to predict attributes across a much larger set of US adult profiles. MRI-Simmons suits survey-grounded planning research; Resonate suits digital targeting and data enrichment.
 
 **What makes Resonate different from a DMP or CDP?**
-Resonate goes beyond identity matching. Its rAI engine predicts 15K+ consumer attributes — including psychographics and motivations — not just behavioral signals. This makes it a consumer intelligence layer that can enrich CDPs and DMPs with deeper profile data.
-
-**Does Resonate have AI capabilities?**
-Yes. The rAI engine powers Resonate's predictive attributes across 250M profiles. The platform also includes a newer AI feature for automated data aggregation, allowing users to get AI-generated summaries of audience insights without manual analysis.
-
-## User Reviews & Social Proof
-
-Resonate's CX product holds a **4.6/5 rating on G2** from **458 reviews**. The Ignite Platform carries a **4.3/5** rating from **22 reviews**.
-
-> "Resonate does a great job of having a plethora of ways to use the data insights from the audiences you build. They recently rolled out an AI feature which aggregates the data for you too..." — Verified G2 reviewer, Ignite Platform
-
-> "Customer Sentiment Insights That Help Us Pivot and Celebrate Team Wins" — Jenni G., G2 reviewer
-
-> "A powerful, well-supported Voice of Customer platform delivering measurable impact" — Matthew G., G2 reviewer
-
-Reviewers highlight the breadth of consumer data and the platform's activation capabilities. The AI aggregation feature, recently added, receives specific positive mentions for reducing manual analysis time.
+Resonate supplies predicted consumer attributes, such as values and motivations, rather than only storing and matching a company's own data. It can enrich CDP and CRM records with those attributes.
 
 ## Resonate vs Alternatives
 
 ### Resonate vs MRI-Simmons
-[MRI-Simmons](/mri-simmons) is the standard consumer research database for traditional media audience planning in the US. It's survey-based with deep demographic and media behavior data. Resonate provides a larger digital profile base (250M vs. survey panel) with real-time predictive attributes. MRI-Simmons is often preferred for upfront media planning; Resonate for digital activation and CRM enrichment.
+[MRI-Simmons](/mri-simmons) is a US survey-based consumer research database used for audience planning. Resonate models attributes for 250M+ US adults and connects them to activation. MRI-Simmons is often preferred for planning research; Resonate for digital activation and CRM enrichment.
 
 ### Resonate vs Comscore
-[Comscore](/comscore) specializes in media measurement — measuring who is exposed to media, across TV, digital, and audio. Resonate focuses on consumer intelligence — understanding the motivations and behaviors that drive consumer decisions. Most large planning teams use both for different purposes.
+[Comscore](/comscore) measures who is exposed to media across TV, digital and audio. Resonate focuses on the motivations and intent behind consumer decisions. Many planning teams use both for different jobs.
 
 ### Resonate vs GWI
-GWI (formerly GlobalWebIndex) is a survey-based consumer intelligence platform covering global markets. Resonate is US-focused with a larger profile base and real-time predictive modeling. GWI has a broader geographic footprint; Resonate offers deeper attribute depth for US audiences.
+[GWI](/gwi) is survey-based consumer research covering many countries. Resonate is US only and model-based, with activation built in. GWI has broader geography; Resonate is built for US targeting.
 
 ### Resonate vs Commspoint Influence
-[Commspoint Influence](/commspoint-influence) uses Nielsen audience data for channel mix strategy. Resonate provides consumer intelligence at the individual profile level, enabling granular audience segmentation and activation. Resonate is better suited for teams needing behavioral and psychographic depth; Commspoint Influence for strategic channel planning.
+[Commspoint Influence](/commspoint-influence) helps plan channel mix. Resonate works at the audience level for segmentation and activation. Resonate suits teams needing audience depth; Commspoint Influence suits channel strategy.
 
-## Recent Updates (2025–2026)
+## Recent Updates (2026)
 
-- **January 2026**: Published the first annual 2026 Predictions Report, forecasting an era of consumer spending restraint as Americans take on more debt for everyday purchases — providing clients with forward-looking intelligence for campaign planning.
-- **2025 (ongoing)**: Rolled out a new AI feature within the Ignite platform that auto-aggregates data insights, reducing manual analysis time for planners and researchers.
-- **2025**: Maintained its position in the consumer intelligence market with continued investment in rAI model updates and profile freshness.
+- **2026-08-18:** Published 2026 Holiday Spending Predictions, arguing brands should segment holiday shoppers by intent and values. ([source](https://www.resonate.com/newsroom/resonates-2026-holiday-spending-predictions-challenge-brand-assumptions-about-holiday-shoppers/))
+- **2026-04-07:** Launched Resonate Ignition, a program giving independent and mid-sized agencies data, agentic workflows and activation tools. ([source](https://lite.aol.com/pf/story/0022/20260407/9684830.htm))
+- **2026-02-24:** Announced Cortex, an agentic AI product for building and activating campaign audiences. ([source](https://www.resonate.com/newsroom/resonate-announces-cortex-driving-the-marketing-campaign-lifecycle-with-agentic-ai-for-superior-performance/))
+- **2026-01-20:** Released its 2026 Predictions Report, forecasting consumer spending restraint as more Americans take on debt for everyday purchases. ([source](https://www.resonate.com/newsroom/resonates-2026-predictions-report-forecasts-an-era-of-consumer-spending-restraint-as-americans-take-on-more-debt-for-everyday-purchases/))
+
+## Sources
+
+- Resonate homepage: https://www.resonate.com/ (accessed Nov 2026)
+- Resonate, Resonate announces Cortex (February 24, 2026): https://www.resonate.com/newsroom/resonate-announces-cortex-driving-the-marketing-campaign-lifecycle-with-agentic-ai-for-superior-performance/ (accessed Nov 2026)
+- GlobeNewswire via AOL, Resonate unveils Ignition (April 7, 2026): https://lite.aol.com/pf/story/0022/20260407/9684830.htm (accessed Nov 2026)
+- Resonate, 2026 Predictions Report release (January 20, 2026): https://www.resonate.com/newsroom/resonates-2026-predictions-report-forecasts-an-era-of-consumer-spending-restraint-as-americans-take-on-more-debt-for-everyday-purchases/ (accessed Nov 2026)
+- Resonate, 2026 Holiday Spending Predictions release (August 18, 2026): https://www.resonate.com/newsroom/resonates-2026-holiday-spending-predictions-challenge-brand-assumptions-about-holiday-shoppers/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
-- **[MRI-Simmons](/mri-simmons)** — Survey-based consumer research database for US media planning and audience profiling
-- **[Comscore](/comscore)** — Cross-platform media measurement for reach, frequency, and audience validation
-- **[GWI](/gwi)** — Global consumer intelligence platform for survey-based audience insights
-- **[Nielsen Media Impact](/nielsen-media-impact)** — Nielsen's cross-media reach and frequency planning tool
-- **[Commspoint Influence](/commspoint-influence)** — Nielsen's channel mix optimization tool for strategic media planning
-- **[Akkio](/akkio)** — AI analytics platform for media agencies with audience segmentation and predictive modeling
+- **[MRI-Simmons](/mri-simmons)** — Survey-based consumer research for US media planning
+- **[Comscore](/comscore)** — Cross-platform media measurement
+- **[GWI](/gwi)** — Global survey-based consumer research
+- **[Nielsen Media Impact](/nielsen-media-impact)** — Nielsen's cross-media planning tool
+- **[Commspoint Influence](/commspoint-influence)** — Channel mix planning for media strategy
+- **[Akkio](/akkio)** — AI workflow platform for media agencies
 - **[Halliard](/halliard)** — Media planning and flowchart tool built for independent agencies
 
 

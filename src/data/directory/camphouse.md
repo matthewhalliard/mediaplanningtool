@@ -1,9 +1,9 @@
 ---
 id: camphouse
 title: "Camphouse (formerly Mediatool)"
-seoTitle: "Mediatool Is Now Camphouse 2026: Pricing & Reviews"
-h1: "Mediatool Is Now Camphouse 2026: Pricing & Reviews"
-description: "Mediatool rebranded to Camphouse in 2023. Custom pricing, 20-user minimum. See G2 reviews, what changed in the rebrand, and alternatives from $199/mo."
+seoTitle: "Camphouse (formerly Mediatool): Pricing, Plans and AI Features"
+h1: "Camphouse (formerly Mediatool): Pricing, Plans and AI Features"
+description: "Mediatool rebranded as Camphouse in February 2025. Pro, Plus and Enterprise plans with custom pricing and no per-seat fees. See features, Ivar AI agent and alternatives."
 tags:
   - media-planning
   - multi-channel
@@ -31,167 +31,142 @@ functionality:
   - Automated Reporting
 pricing: Enterprise
 category: Campaign Workflow Management Platform
+atAGlance:
+  price: "Custom pricing on Pro, Plus and Enterprise plans; no per-seat fees, unlimited users; 20% saving on annual billing (camphouse.io/pricing, Nov 2026)"
+  bestFor: "Multi-brand, multi-market advertisers and their agencies that want one planning system of record with planned vs. actuals reporting."
+  strengths:
+    - "Unlimited users with pricing tied to media spend (brands) or markets (agencies)"
+    - "Planned vs. actuals reporting with taxonomy and naming-convention enforcement"
+    - "Ivar AI agent and a Camphouse MCP server for Claude and other LLMs"
+    - "Approval workflows and multi-market roll-ups for global teams"
+  drawbacks:
+    - "No published prices; every plan requires a sales call"
+    - "AI agent and forecasting sit in the top Enterprise plan"
+    - "Aimed at teams managing roughly $10M to $500M+ in media, so heavy for small agencies"
+  alternatives:
+    - "bionic"
+    - "mediaplanhq"
+    - "mediaocean"
+    - "guideline"
+lastChecked: 2026-11-30
 ---
 
-**The campaign workflow management platform — formerly Mediatool — that replaces fragmented spreadsheets with a single source of truth**
+**The media operations platform, formerly Mediatool, that replaces spreadsheet media plans with one planning system of record**
 
-Camphouse (formerly Mediatool) is the dedicated hub for media campaign management. Operating at camphouse.io since its February 2025 rebrand, the platform centralizes planning, budget tracking, and reporting for enterprise marketing teams operating across multiple channels, markets, and brand portfolios. It targets organizations where fragmented tools and manual data entry create operational drag and reporting inaccuracies.
+Camphouse is a Stockholm-founded media tech company that operated as Mediatool until February 27, 2025, when it rebranded as Camphouse ("House of Campaigns"). It now describes itself as "the intelligent media operations platform" for advertisers and agencies, centralizing media plans, budgets, approvals, activation and planned vs. actuals reporting. Camphouse says it is trusted by 13,000+ professionals, and its pricing page targets teams managing $10M to $500M+ in media.
 
 ## Key Features
 
-### Campaign Workflow Management
-- Complete campaign lifecycle management from planning through results reporting
-- Unlimited plans, files, and organizations within a single platform
-- Real-time campaign tracking and optimization across all active channels
-- Automated workflow processes reducing manual administrative overhead
-- Enterprise-grade collaboration tools for global and distributed teams
+### Planning System of Record
+- Every media plan, from first draft to final version, kept in one place with version history and approvals
+- Campaign calendar and sheet views
+- Custom data hierarchy for brands, markets and clients
+- Naming conventions, taxonomy enforcement and tracking (UTMs)
 
-### Centralized Data Intelligence
-- Single source of truth for all media investments and performance data
-- Custom taxonomy and naming conventions to enforce consistent data structure
-- Structured, AI-ready data architecture for advanced analytics downstream
-- Real-time synchronization across all team members and stakeholders
-- Comprehensive data governance and audit capabilities
+### Budgets, Approvals and Collaboration
+- Budget management and global budget roll-ups (Plus plan)
+- Campaign approval tools, with advanced approval workflows on Plus
+- Advertiser and agency working in the same space, exchanging plans and versions
+- Role-based data access, SSO and access control
 
-### Advanced Planning & Optimization
-- Strategic media planning with cross-channel budget allocation tools
-- Custom KPI integration and budget oversight controls
-- Scenario planning and forecasting for forward-looking decisions
-- Planned vs. actual performance comparisons in automated reports
-- Live KPI & pacing tracking — ROAS, CPA, spend, and delivery status visible in real time
+### Activation and Planned vs. Actuals
+- Push approved, naming-compliant placements to ad platforms' business managers
+- Connectors for Google Ads, Meta, LinkedIn, TikTok, Amazon Ads, Google Analytics, Google Sheets and Search Console
+- Open REST API and MCP access for other data sources
+- Reports and dashboards comparing planned with actual spend and performance
 
-### AI-Powered Features (2026)
-- Smart Spend Analysis: Ask Camphouse AI which regions, ads, or channels are performing best — get instant answers without digging through dashboards
-- Automated Insertion Order generation directly from your media plan — no manual formatting, no double entry
-- Target threshold alerts when performance drifts from campaign goals
-- AI workflows for secure, controlled handling of marketing data
-
-### Enterprise Integration
-- Integrations with Google Analytics, Meta, LinkedIn, Facebook Ads, and Google AdWords
-- Custom UTM code generation for granular content and channel performance
-- API connections for automated data ingestion and reporting
-- Third-party tool compatibility for existing martech stacks
-- Celigo integration connector (plus hundreds of additional app connections)
+### Camphouse AI
+- **Ivar**: a media operations agent inside Camphouse that answers data questions, drafts plans from a brief and budget, analyses pacing and makes bulk changes after the user confirms
+- **Camphouse MCP**: a Model Context Protocol server that lets Claude and other MCP-compatible agents read and write plans, budgets and planned vs. actuals with the same permissions and approval rules as users
+- Both run on Agent Compute Units unlocked through an AI Unlock Package
+- Forecasting and the AI agent are listed in the Enterprise plan
 
 ## Business Impact
 
-- **Efficiency**: Reduces reliance on scattered spreadsheets and duplicate data entry
-- **Collaboration**: Unified workflows improve coordination across media, creative, and finance teams
-- **Oversight**: Full visibility into media costs across campaigns, markets, and brands
-- **Reporting**: Automated planned vs. actual reporting accelerates campaign reviews
+- **Efficiency**: replaces scattered spreadsheet plans and duplicate data entry
+- **Collaboration**: media, finance and marketing work from the same plan data
+- **Oversight**: budgets and approved allocations visible across campaigns, markets and brands
+- **Reporting**: planned vs. actuals reporting without manual exports
 
-## Enterprise Features
+## Plans
 
-### Global Team Collaboration
-- Multi-market management coordinating local campaigns with global oversight
-- Streamlined approval workflows for campaigns and client communications
-- Shared calendars and unified scheduling visibility
-- Role-based access controls and user permissions
-- Cloud storage for centralized file and document management
+Camphouse sells three plans:
 
-### Advanced Analytics & Reporting
-- Custom dashboards for performance visualization by stakeholder need
-- Automated reporting comparing planned vs. actual spend and performance
-- Budget oversight with comprehensive financial tracking and cost allocation
-- Flexible data export formats for finance, agency, and client communications
-
-### Security & Compliance
-- Granular user access permissions for data governance
-- Industry-standard encryption for all marketing data
-- Comprehensive audit trails and activity monitoring
-- GDPR compliance with data protection measures
+- **Pro**: campaign calendar and sheet view, custom data hierarchy, reports and dashboards, budget management, campaign approval tools, SSO and access control, naming conventions and tracking, unlimited users
+- **Plus**: everything in Pro plus media inventory management, workflow collaboration tools, role-based data access, direct connectors, advanced approval workflows, global budget management, campaign data export templates and multi-market/brand roll-ups
+- **Enterprise**: everything in Plus plus forecasting, the Camphouse AI Agent, advanced automation rules, custom integrations, a dedicated account manager, priority support and custom SLAs
 
 ## Pricing
 
-Camphouse uses **custom enterprise pricing**. Starting from approximately **$149 per user per year** based on GetApp data, with enterprise contracts negotiated directly.
-
-- **Structure**: Per-user monthly pricing, minimum 10 users required
-- **Contract terms**: Annual and multi-year options available
-- **No free trial**: Prospective customers engage through a sales demo process
-- **Includes**: Dedicated key account person, onboarding training, and prioritized support
-- **Enterprise add-ons**: Prioritized feature requests, organization setup, API access
-
-Contact Camphouse sales at camphouse.io for a custom quote based on team size, markets, and feature requirements.
+Camphouse does not publish prices; all three plans are "Custom" and require contacting sales. It does not charge per-seat fees. Camphouse says pricing is a single annual fee based on media spend for brands, and on the number and size of markets for agencies, with add-ons available. Monthly or annual billing is offered, with a 20% saving for annual commitment.
 
 ## Frequently Asked Questions
 
 **What is Camphouse?**
-Camphouse is a campaign workflow management platform that centralizes media planning, budget tracking, and reporting for enterprise marketing teams. It was formerly known as Mediatool before rebranding in February 2025. The platform is available at camphouse.io.
+Camphouse is a media operations platform that centralizes media planning, budgets, approvals, activation and planned vs. actuals reporting for advertisers and agencies. It was known as Mediatool until February 2025.
 
 **Is Camphouse the same as Mediatool?**
-Yes. Mediatool rebranded as Camphouse on February 27, 2025. The platform and core functionality remain the same; the rebrand positions the product as the "obvious home for media campaigns." Existing Mediatool customers transitioned to the Camphouse platform.
+Yes. Mediatool rebranded as Camphouse on February 27, 2025, with a new name and brand identity.
 
 **How much does Camphouse cost?**
-Pricing starts from approximately $149 per user per year for the business plan, with enterprise contracts negotiated per customer. The platform offers accounts with a minimum of 10 users and uses custom per-user pricing on annual contracts. Contact the sales team at camphouse.io for a quote specific to your team size and requirements.
+Camphouse does not publish prices. Its Pro, Plus and Enterprise plans are quoted individually. There are no per-seat fees: brands pay an annual fee based on media spend, agencies based on the number and size of markets.
 
-**Is there a free trial for Camphouse?**
-No free trial is offered. The company runs a demo-led sales process, offering detailed walkthroughs of the platform before purchase.
+**Does Camphouse limit the number of users?**
+No. Camphouse lists unlimited users and says it does not charge per seat.
 
-**What AI features does Camphouse offer in 2026?**
-Camphouse now includes Smart Spend Analysis — an AI assistant that answers questions about which regions, ads, or channels are performing best without requiring manual dashboard digging. The platform also supports AI workflows for data management and has an AI-powered insights layer added to campaign performance reporting.
+**What AI features does Camphouse offer?**
+Camphouse AI includes Ivar, a media operations agent built into the platform, and Camphouse MCP, which lets Claude and other MCP-compatible tools read and write Camphouse plans and budgets. Camphouse publicly launched both with its new website in October 2026.
 
-**How does Camphouse compare to Bionic for media planning?**
-[Bionic](/tools/bionic) is primarily a media plan building and trafficking tool with strong RFP and flowchart functionality. Camphouse focuses more on workflow management, budget oversight, and cross-team collaboration across the full campaign lifecycle. Teams focused purely on plan creation may prefer Bionic; teams needing to manage entire campaign operations tend toward Camphouse.
+**Which platforms does Camphouse connect to?**
+Camphouse lists Google Ads, Meta, LinkedIn, TikTok, Amazon Ads, Google Analytics, Google Sheets and Search Console, plus REST API and MCP access for other sources.
+
+**How does Camphouse compare to Bionic?**
+[Bionic](/bionic) publishes per-user pricing and covers plans, RFPs, IOs, pacing and vendor bill reconciliation. Camphouse focuses on a shared planning system of record, approvals and planned vs. actuals across brands and markets, with pricing based on scale rather than seats.
 
 **How does Camphouse compare to Mediaocean?**
-[Mediaocean](/tools/mediaocean) is a broader media management platform with billing, reconciliation, and agency workflow tools built in. Camphouse is lighter on financial reconciliation but stronger on collaborative planning and real-time campaign management UX for internal marketing teams.
-
-**What integrations does Camphouse support?**
-The platform integrates with Google Analytics, Meta, LinkedIn, Facebook, Instagram, and Google AdWords, plus custom API connections for proprietary systems. A Celigo integration connector opens access to hundreds of additional third-party apps.
-
-**How does Camphouse handle multi-market campaigns?**
-Camphouse supports a hierarchical structure — set up at the company level with individual brand or client accounts built within that structure. Every brand works and reports using the same data structure, giving global teams one way of working while allowing local market customization.
-
-## User Reviews & Social Proof
-
-Camphouse holds a **4.7/5 rating on GetApp** across 11 reviews, with 100% positive ratings. On G2, the platform has a 3.8/5 rating based on 2 reviews.
-
-> "What we appreciate with Camphouse is that we can have 100% visibility of all of our costs related to our marketing efforts, both during set-up and for specific campaigns." — Enterprise customer (camphouse.io)
-
-> "Except that Mediatool is a great end-to-end tool for media planning… we finally have all media data gathered in one place." — G2 reviewer
-
-> "Mediatool buys my time back, helps to improve planning & reporting. At the end of the day, Mediatool increases profitability…" — Capterra reviewer
-
-> "What I like the most is the overview and the ability to filter on whatever I want. That saves me a lot of time!" — SoftwareAdvice reviewer
-
-- **GetApp rating**: 4.7/5 (11 reviews) — Ease of Use: 4.6, Features: 4.5, Value for Money: 4.8, Customer Support: 4.9
-- **Likelihood to recommend**: 9.27/10 on GetApp
+[Mediaocean](/mediaocean) runs enterprise buying, ad serving and media finance through Prisma and Innovid. Camphouse is focused on planning, approvals and planned vs. actuals rather than invoice-level reconciliation.
 
 ## Camphouse vs Alternatives
 
 ### Camphouse vs Bionic
-[Bionic](/tools/bionic) is a purpose-built media planning platform with strong flowcharting, RFP management, and vendor communication tools. Camphouse is broader in scope — better suited for teams that need collaborative budget management and full campaign lifecycle oversight rather than focused plan production.
+[Bionic](/bionic) is a media planning and buying platform with RFP, IO, pacing and vendor bill reconciliation tools and published pricing. Camphouse is better suited to teams that want a shared plan of record across many brands, markets and agencies.
 
 ### Camphouse vs Mediaocean
-[Mediaocean](/tools/mediaocean) serves large agencies with deep billing, reconciliation, and financial workflow features. Camphouse targets in-house marketing teams and mid-to-large agencies that prioritize real-time collaboration and campaign visibility over financial back-office operations.
+[Mediaocean](/mediaocean) serves large agencies with buying, ad serving and financial workflow. Camphouse targets advertisers and agencies that prioritize plan governance, collaboration and planned vs. actuals visibility.
 
-### Camphouse vs Media Plan HQ
-[MediaPlanHQ](/tools/mediaplanhq) is a simpler, more accessible media planning tool suited for smaller teams. Camphouse has more robust enterprise features — custom taxonomy, multi-market management, approval workflows — making it better suited for complex organizations.
+### Camphouse vs MediaPlanHQ
+[MediaPlanHQ](/mediaplanhq) is a simpler media planning tool with published plans for smaller teams. Camphouse has more enterprise features such as custom data hierarchies, multi-market roll-ups and approval workflows.
 
 ### Camphouse vs ClickUp
-[ClickUp](/tools/clickup) is a general project management platform that some marketing teams adapt for campaign management. Camphouse is purpose-built for media planning, meaning native integrations, budget tracking, and media-specific data structures that ClickUp requires heavy customization to replicate.
+[ClickUp](/clickup) is a general project management platform that some marketing teams adapt for campaign management. Camphouse is built for media, with ad platform connectors, budgets and media-specific data structures.
 
 ### Camphouse vs Guideline
-[Guideline](/tools/guideline) is an AI-powered media intelligence platform aggregating $156B in global ad spend data for benchmarking and planning. Camphouse focuses on operational campaign management and execution; Guideline is better for pre-planning market intelligence and rate benchmarking.
+[Guideline](/guideline) provides ad spend and media cost intelligence plus media plan management. Camphouse focuses on operational planning, approvals and planned vs. actuals; Guideline is stronger for market benchmarking.
 
 ## Recent Updates (2025–2026)
 
-- **February 2025**: Mediatool rebranded as Camphouse, with a new identity at camphouse.io positioned around being "the obvious home for media campaigns" — House of Campaigns
-- **Q1 2026**: Insertion Order (IO) generation feature added — builds I/Os directly from campaign plans, eliminating double-entry and formatting errors
-- **Q1 2026**: Smart Spend Analysis AI assistant launched — answers performance questions across regions, channels, and ads without manual dashboard digging
-- **2025**: Target Threshold alerts introduced — real-time notifications when campaign performance drifts from set goals
-- **2025**: Celigo integration connector added — enabling connections to hundreds of third-party apps beyond native integrations
-- **2025**: AI-powered insights layer added to campaign performance reporting, including secure AI workflow capabilities
+- **2026-10-02**: Launched a new website and publicly launched Camphouse AI: the Ivar media operations agent and Camphouse MCP. ([source](https://camphouse.io/camphouse-ai))
+- **2026-06-09**: Raised €5 million from existing investors, bringing total funding to €14.5 million, to develop AI capabilities and customer support. ([source](https://www.journaldunet.com/adtech/1551059-camphouse-ex-mediatool-annonce-une-levee-de-5-millions-d-euros/))
+- **2025-02-27**: Mediatool rebranded as Camphouse. ([source](https://www.prnewswire.com/news-releases/mediatool-becomes-camphouse--pivoting-to-be-the-obvious-home-for-media-campaigns-302387602.html))
+
+## Sources
+
+- https://camphouse.io/ (accessed Nov 2026)
+- https://camphouse.io/pricing (accessed Nov 2026)
+- https://camphouse.io/camphouse-ai (accessed Nov 2026)
+- https://camphouse.io/faq (accessed Nov 2026)
+- https://www.prnewswire.com/news-releases/mediatool-becomes-camphouse--pivoting-to-be-the-obvious-home-for-media-campaigns-302387602.html (accessed Nov 2026)
+- https://www.journaldunet.com/adtech/1551059-camphouse-ex-mediatool-annonce-une-levee-de-5-millions-d-euros/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
-- **[Bionic](/tools/bionic)** — Media planning platform with strong RFP, flowchart, and trafficking capabilities
-- **[Mediaocean](/tools/mediaocean)** — End-to-end agency media management with billing and reconciliation
-- **[MediaPlanHQ](/tools/mediaplanhq)** — Accessible media planning tool for smaller teams and independent planners
-- **[Halliard](/tools/halliard)** — Media planning and strategy tool built for modern planning workflows
-- **[Guideline](/tools/guideline)** — AI-powered media intelligence platform aggregating $156B in global ad spend data
-- **[Nielsen Media Impact](/tools/nielsen-media-impact)** — Industry-standard cross-channel reach and frequency planning
-- **[Keen](/tools/keen)** — Marketing mix modeling platform for optimizing budget allocation across channels
+- **[Bionic](/bionic)** — Media planning platform with strong RFP, flowchart, and trafficking capabilities
+- **[Mediaocean](/mediaocean)** — End-to-end agency media management with billing and reconciliation
+- **[MediaPlanHQ](/mediaplanhq)** — Accessible media planning tool for smaller teams and independent planners
+- **[Halliard](/halliard)** — Media planning and strategy tool built for modern planning workflows
+- **[Guideline](/guideline)** — Ad spend and media cost intelligence plus media plan management
+- **[Nielsen Media Impact](/nielsen-media-impact)** — Industry-standard cross-channel reach and frequency planning
+- **[Keen](/keen)** — Marketing mix modeling platform for optimizing budget allocation across channels
 
 
 ### 📚 Planning Resources

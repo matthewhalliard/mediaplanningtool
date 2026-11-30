@@ -89,14 +89,14 @@ VideoAmp competes most directly with Nielsen and Comscore for TV currency.
 - **April 8, 2026:** Weigel Broadcasting picks VideoAmp as its first alternative currency.
 - **May 20, 2026:** FETV and FMC pick VideoAmp as their first advanced currency provider.
 - **June 17, 2026:** AI-powered reporting launches in beta. Users can ask plain-English questions about reach, frequency and outcome reports. Omnicom Media is the first adopter. VideoAmp also said an MCP server and natural-language task execution were planned for later in 2026, but had not released them as of that announcement.
-- **July 2026:** The MRC's quarterly update reports that VideoAmp (and Nielsen One) withdrew from the accreditation process, with a reassessment planned for 2027.
+- **July 2026:** The MRC's quarterly update reports that VideoAmp withdrew from the accreditation process (Nielsen One Ads was also withdrawn, citing planned methodology changes), with a reassessment planned for 2027.
 - **July 29, 2026:** Expanded MediaRadar integration.
 - **September 22, 2026:** The JIC re-certifies VideoAmp, Comscore and iSpot as national currencies for the 2026–2028 term.
 
 ## FAQ
 
 **Is VideoAmp accredited by the MRC?**
-No. It withdrew from the MRC accreditation process, and the MRC says it will reassess in 2027. Nielsen One withdrew from the process at the same time, according to the MRC's Q2 2026 update. It is certified by the U.S. JIC, which renewed that certification in September 2026.
+No. It withdrew from the MRC accreditation process, and the MRC says it will reassess in 2027. Nielsen One Ads was also withdrawn in the same update, which cited planned methodology changes for that product. It is certified by the U.S. JIC, which renewed that certification in September 2026.
 
 **Can I buy VideoAmp data on a self-serve plan?**
 There is no public self-serve plan or price list. Access is arranged through VideoAmp's sales team.
