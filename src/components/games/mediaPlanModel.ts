@@ -308,6 +308,8 @@ export interface AudienceOption {
   propensity: number;
   /** How much of the client's core market they cover: awareness built among them counts toward the KPI at this rate. */
   relevance: number;
+  /** Share of the client's buyers who are in this audience (from the purchase panel). */
+  buyers: number;
   /** Targeting premium on CPMs. */
   cpm: number;
   note: string;
@@ -391,9 +393,9 @@ export const BRIEFS: Brief[] = [
       'This KPI is awareness, so the last-click dashboard will tell you almost nothing useful.',
     ],
     audiences: [
-      { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Big, young and hard to impress." },
-      { id: "latte", label: "Oat-latte regulars 18–34", key: "genz", universe: 6_000_000, propensity: 1.7, relevance: 0.4, cpm: 1.4, note: "Already order oat milk at cafés. Smaller, primed to try." },
-      { id: "broad", label: "All adults 18–54", key: "adults", universe: 60_000_000, propensity: 0.45, relevance: 0.9, cpm: 0.85, note: "Cheap and huge, but most will never buy oat milk." },
+      { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Big, young and hard to impress." },
+      { id: "latte", label: "Oat-latte regulars 18–34", key: "genz", universe: 6_000_000, propensity: 1.7, relevance: 0.33, buyers: 0.56, cpm: 1.4, note: "Already order oat milk at cafés. Smaller, primed to try." },
+      { id: "broad", label: "All adults 18–54", key: "adults", universe: 60_000_000, propensity: 0.45, relevance: 0.95, buyers: 0.97, cpm: 0.85, note: "Cheap and huge, but most will never buy oat milk." },
     ],
   },
   {
@@ -415,9 +417,9 @@ export const BRIEFS: Brief[] = [
       "Watch the CFO's CPM cap. TV and CTV are expensive per thousand, so balance them with cheaper reach.",
     ],
     audiences: [
-      { id: "core", label: "Adults 25–54", key: "adults", universe: 30_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Everyone sleeps." },
-      { id: "movers", label: "Recent movers", key: "adults", universe: 5_000_000, propensity: 2.2, relevance: 0.25, cpm: 1.5, note: "People who just moved. They buy mattresses at 3x the normal rate." },
-      { id: "over55", label: "Adults 55+", key: "over55", universe: 22_000_000, propensity: 0.6, relevance: 0.35, cpm: 0.9, note: "Big TV audience, but they replace mattresses rarely." },
+      { id: "core", label: "Adults 25–54", key: "adults", universe: 30_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Everyone sleeps." },
+      { id: "movers", label: "Recent movers", key: "adults", universe: 5_000_000, propensity: 2.2, relevance: 0.17, buyers: 0.37, cpm: 1.5, note: "People who just moved. They buy mattresses at 3x the normal rate." },
+      { id: "over55", label: "Adults 55+", key: "over55", universe: 22_000_000, propensity: 0.6, relevance: 0.25, buyers: 0.15, cpm: 0.9, note: "Big TV audience, but they replace mattresses rarely." },
     ],
   },
   {
@@ -439,9 +441,9 @@ export const BRIEFS: Brief[] = [
       'Budgets get decided in weeks 7–8. Being remembered then matters most.',
     ],
     audiences: [
-      { id: "core", label: "Finance decision-makers", key: "b2b", universe: 4_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Controllers, VPs of finance and their teams." },
-      { id: "cfos", label: "CFOs at 50–500 person firms", key: "b2b", universe: 600_000, propensity: 2.4, relevance: 0.3, cpm: 1.6, note: "The people who sign. Tiny audience, expensive to target." },
-      { id: "broad", label: "All business professionals", key: "b2b", universe: 25_000_000, propensity: 0.25, relevance: 0.9, cpm: 0.8, note: "Cheap reach, but few will ever buy accounting software." },
+      { id: "core", label: "Finance decision-makers", key: "b2b", universe: 4_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Controllers, VPs of finance and their teams." },
+      { id: "cfos", label: "CFOs at 50–500 person firms", key: "b2b", universe: 600_000, propensity: 2.4, relevance: 0.15, buyers: 0.36, cpm: 1.6, note: "The people who sign. Tiny audience, expensive to target." },
+      { id: "broad", label: "All business professionals", key: "b2b", universe: 25_000_000, propensity: 0.25, relevance: 0.95, buyers: 0.97, cpm: 0.8, note: "Cheap reach, but few will ever buy accounting software." },
     ],
   },
   {
@@ -463,9 +465,9 @@ export const BRIEFS: Brief[] = [
       "Open enrollment runs weeks 5–8. That's when searches for dental plans spike.",
     ],
     audiences: [
-      { id: "core", label: "Adults 60+", key: "over55", universe: 22_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Most are already covered somewhere." },
-      { id: "turning65", label: "Turning 65 this year", key: "over55", universe: 4_000_000, propensity: 2.2, relevance: 0.3, cpm: 1.5, note: "Leaving employer coverage. The people actually shopping for a plan." },
-      { id: "kids", label: "Adult children of seniors", key: "adults", universe: 30_000_000, propensity: 0.35, relevance: 0.3, cpm: 0.9, note: "They influence the choice, but they don't buy the plan." },
+      { id: "core", label: "Adults 60+", key: "over55", universe: 22_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Most are already covered somewhere." },
+      { id: "turning65", label: "Turning 65 this year", key: "over55", universe: 4_000_000, propensity: 2.2, relevance: 0.18, buyers: 0.4, cpm: 1.5, note: "Leaving employer coverage. The people actually shopping for a plan." },
+      { id: "kids", label: "Adult children of seniors", key: "adults", universe: 30_000_000, propensity: 0.35, relevance: 0.1, buyers: 0.04, cpm: 0.9, note: "They influence the choice, but they don't buy the plan." },
     ],
   },
   {
@@ -487,9 +489,9 @@ export const BRIEFS: Brief[] = [
       'Gen Z: strong on social and online video, weak on TV.',
     ],
     audiences: [
-      { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Young, online, hype-driven." },
-      { id: "sneakerheads", label: "Runners & sneakerheads", key: "genz", universe: 3_500_000, propensity: 2.4, relevance: 0.3, cpm: 1.5, note: "They track every drop. Small, loud and ready to buy." },
-      { id: "broad", label: "All adults 18–44", key: "adults", universe: 60_000_000, propensity: 0.4, relevance: 0.9, cpm: 0.85, note: "Massive reach, little interest in limited drops." },
+      { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Young, online, hype-driven." },
+      { id: "sneakerheads", label: "Runners & sneakerheads", key: "genz", universe: 3_500_000, propensity: 2.4, relevance: 0.19, buyers: 0.47, cpm: 1.5, note: "They track every drop. Small, loud and ready to buy." },
+      { id: "broad", label: "All adults 18–44", key: "adults", universe: 60_000_000, propensity: 0.4, relevance: 0.95, buyers: 0.97, cpm: 0.85, note: "Massive reach, little interest in limited drops." },
     ],
   },
   {
@@ -511,9 +513,9 @@ export const BRIEFS: Brief[] = [
       'Search, social and retail drive action. Out-of-home and audio make people familiar with you first.',
     ],
     audiences: [
-      { id: "core", label: "Adults 18–54 in-market", key: "adults", universe: 3_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Everyone who lives near a store." },
-      { id: "commuters", label: "Commuters near stores", key: "adults", universe: 900_000, propensity: 2.0, relevance: 0.45, cpm: 1.4, note: "Pass a store every weekday. The likeliest app users." },
-      { id: "students", label: "College students", key: "genz", universe: 600_000, propensity: 1.3, relevance: 0.3, cpm: 1.1, note: "Caffeine-dependent and app-happy, but a small slice of the city." },
+      { id: "core", label: "Adults 18–54 in-market", key: "adults", universe: 3_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Everyone who lives near a store." },
+      { id: "commuters", label: "Commuters near stores", key: "adults", universe: 900_000, propensity: 2.0, relevance: 0.3, buyers: 0.6, cpm: 1.4, note: "Pass a store every weekday. The likeliest app users." },
+      { id: "students", label: "College students", key: "genz", universe: 600_000, propensity: 1.3, relevance: 0.2, buyers: 0.26, cpm: 1.1, note: "Caffeine-dependent and app-happy, but a small slice of the city." },
     ],
   },
   {
@@ -535,9 +537,9 @@ export const BRIEFS: Brief[] = [
       'Adults 30–64 are well covered by TV, CTV and online video. Combining them reaches people the others miss.',
     ],
     audiences: [
-      { id: "core", label: "Adults 30–64", key: "adults", universe: 40_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Broad, mainstream car buyers." },
-      { id: "intenders", label: "EV intenders", key: "adults", universe: 6_000_000, propensity: 2.4, relevance: 0.3, cpm: 1.5, note: "Already researching electric cars. Small and expensive to target." },
-      { id: "families", label: "Affluent families", key: "parents", universe: 9_000_000, propensity: 1.5, relevance: 0.35, cpm: 1.15, note: "Need an SUV, can afford a new one." },
+      { id: "core", label: "Adults 30–64", key: "adults", universe: 40_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Broad, mainstream car buyers." },
+      { id: "intenders", label: "EV intenders", key: "adults", universe: 6_000_000, propensity: 2.4, relevance: 0.15, buyers: 0.36, cpm: 1.5, note: "Already researching electric cars. Small and expensive to target." },
+      { id: "families", label: "Affluent families", key: "parents", universe: 9_000_000, propensity: 1.5, relevance: 0.2, buyers: 0.3, cpm: 1.15, note: "Need an SUV, can afford a new one." },
     ],
   },
   {
@@ -559,9 +561,9 @@ export const BRIEFS: Brief[] = [
       'Back-to-school stock-up peaks in week 5. Build awareness before it, then convert during it.',
     ],
     audiences: [
-      { id: "core", label: "Parents of kids under 12", key: "parents", universe: 25_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. They fill the lunchboxes." },
-      { id: "grocer", label: "Parents who shop the grocer", key: "parents", universe: 9_000_000, propensity: 1.8, relevance: 0.5, cpm: 1.35, note: "Already in the stores carrying Crunchwell. Easy to convert." },
-      { id: "healthy", label: "Health-conscious snackers", key: "adults", universe: 20_000_000, propensity: 1.1, relevance: 0.45, cpm: 1.05, note: "Like better-for-you snacks, but not all shop for kids." },
+      { id: "core", label: "Parents of kids under 12", key: "parents", universe: 25_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. They fill the lunchboxes." },
+      { id: "grocer", label: "Parents who shop the grocer", key: "parents", universe: 9_000_000, propensity: 1.8, relevance: 0.36, buyers: 0.65, cpm: 1.35, note: "Already in the stores carrying Crunchwell. Easy to convert." },
+      { id: "healthy", label: "Health-conscious snackers", key: "adults", universe: 20_000_000, propensity: 1.1, relevance: 0.3, buyers: 0.33, cpm: 1.05, note: "Like better-for-you snacks, but not all shop for kids." },
     ],
   },
 ];
@@ -1376,4 +1378,172 @@ export function analyzeRun(brief: Brief, plan: Plan, setup: Setup, mods: Modifie
   // Keep the strongest entry for each label.
   const seen = new Set<string>();
   return out.sort((a, b) => b.delta - a.delta).filter((d) => (seen.has(d.label) ? false : (seen.add(d.label), true)));
+}
+
+// ---------------------------------------------------------------- decision scorecard
+
+export type Grade = 'best' | 'good' | 'missed' | 'costly';
+export interface Verdict {
+  area: 'audience' | 'role' | 'property' | 'daypart' | 'creative' | 'flighting' | 'event' | 'review';
+  channel?: ChannelKey;
+  yours: string;
+  better?: string;
+  /** Points the better option would have added (0 if yours was best). */
+  delta: number;
+  grade: Grade;
+  why: string;
+}
+
+export function gradeFor(delta: number, base: number): Grade {
+  const r = delta / Math.max(1, base);
+  return r <= 0.015 ? 'best' : r <= 0.06 ? 'good' : r <= 0.15 ? 'missed' : 'costly';
+}
+
+/** How the audience options compare on the evidence shown to the player. */
+export function audienceEvidence(brief: Brief, a: AudienceOption) {
+  const core = brief.audiences[0];
+  const popShare = a.universe / core.universe;
+  return { popShare, buyerShare: a.buyers, coverage: a.relevance };
+}
+
+/** Points for a plan and setup, with the run's events and client bonus applied. */
+export function pointsFor(brief: Brief, plan: Plan, setup: Setup, mods: Modifiers, mood: number) {
+  const mult = 1 + (brief.ask.check(plan) ? 0.1 : 0) + mood * 0.03;
+  return Math.round(outcomeIndex(brief, simulate(brief, plan, mods, calibrate(brief), setup)) * 10_000 * mult);
+}
+
+/** Grade the audience pick against the alternatives, using a standard plan so it can be judged before the plan exists. */
+export function audienceVerdicts(brief: Brief) {
+  const ref = referencePlan(brief);
+  const st = referenceSetup(brief, planKeys(ref));
+  const scores = brief.audiences.map((a) => ({ a, pts: pointsFor(brief, ref, { ...st, audience: a }, emptyMods(), 0) }));
+  const best = Math.max(...scores.map((x) => x.pts));
+  return scores.map(({ a, pts }) => ({ id: a.id, pts, delta: best - pts, grade: gradeFor(best - pts, best) }));
+}
+
+export function audienceWhy(brief: Brief, better: AudienceOption, yours: AudienceOption) {
+  const e = audienceEvidence(brief, better);
+  const y = audienceEvidence(brief, yours);
+  const pct = (x: number) => `${Math.round(x * 100)}%`;
+  if (brief.objective === 'awareness') {
+    return `Awareness only counts among ${brief.audiences[0].label.toLowerCase()}. ${better.label} covers ${pct(e.coverage)} of them; ${yours.label} covers ${pct(y.coverage)}.`;
+  }
+  return `${better.label} holds ${pct(e.buyerShare)} of the client's buyers in ${pct(e.popShare)} as many people as the brief's audience (vs. ${pct(y.buyerShare)} in ${pct(y.popShare)} for ${yours.label.toLowerCase()}). Concentrated buyers mean every dollar finds more of them.`;
+}
+
+/**
+ * Grade every planning decision by re-running the final plan with that one
+ * decision changed and keeping everything else (events included) the same.
+ */
+export function decisionScorecard(brief: Brief, plan: Plan, setup: Setup, mods: Modifiers, mood: number): Verdict[] {
+  const base = pointsFor(brief, plan, setup, mods, mood);
+  const out: Verdict[] = [];
+  const keys = planKeys(plan);
+  const aud = setup.audience;
+
+  // Audience: judged on a standard plan, the same verdict the player got at lock-in.
+  {
+    const verdicts = audienceVerdicts(brief);
+    const mine = verdicts.find((v) => v.id === aud.id) ?? verdicts[0];
+    const bestV = verdicts.reduce((x, y) => (y.pts > x.pts ? y : x));
+    const bestA = brief.audiences.find((a) => a.id === bestV.id)!;
+    out.push({
+      area: 'audience', yours: aud.label, delta: mine.delta, grade: mine.grade,
+      better: mine.grade === 'best' ? undefined : bestA.label,
+      why: mine.grade === 'best'
+        ? (brief.objective === 'awareness' ? 'Right call: it covers the market whose awareness counts.' : 'Right call: it concentrates the buyers, so every dollar finds more of them.')
+        : audienceWhy(brief, bestA, aud),
+    });
+  }
+
+  // Per-channel tactics: try each alternative across the whole flight.
+  const withTactic = (k: ChannelKey, patch: Partial<Tactic>): Setup => ({
+    ...setup,
+    tactics: setup.tactics.map((t) => ({ ...t, [k]: { ...(t[k] ?? defaultTactic(brief, k)), ...patch } })),
+  });
+  for (const k of keys) {
+    const ch = CHANNEL_BY_KEY[k];
+    const cur = setup.tactics[WEEKS - 1]?.[k] ?? defaultTactic(brief, k);
+    const tryAll = <T extends string>(area: Verdict['area'], options: { id: T; name: string }[], current: T, patch: (id: T) => Partial<Tactic>, why: (id: T, isBest: boolean) => string) => {
+      let best = { id: current, pts: base };
+      for (const o of options) {
+        if (o.id === current) continue;
+        const pts = pointsFor(brief, plan, withTactic(k, patch(o.id)), mods, mood);
+        if (pts > best.pts) best = { id: o.id, pts };
+      }
+      const delta = best.pts - base;
+      const g = gradeFor(delta, base);
+      out.push({
+        area, channel: k, delta, grade: g,
+        yours: options.find((o) => o.id === current)?.name ?? current,
+        better: g === 'best' ? undefined : options.find((o) => o.id === best.id)?.name,
+        why: why(g === 'best' ? current : best.id, g === 'best'),
+      });
+    };
+    tryAll('role', ROLES.map((r) => ({ id: r.key, name: r.name })), cur.role, (id) => ({ role: id }), (id, isBest) =>
+      isBest ? `${ch.name} is doing the job it's built for.` : `${ch.name} is built for ${ch.goodRoles.map((r) => ROLE_BY_KEY[r].name.toLowerCase()).join(' and ')}. ${ROLE_BY_KEY[id].name}: ${ROLE_BY_KEY[id].blurb}`);
+    tryAll('property', PROPERTIES[k].map((p) => ({ id: p.id, name: p.name })), cur.property, (id) => ({ property: id }), (id, isBest) => {
+      const p = PROPERTIES[k].find((x) => x.id === id)!;
+      return isBest ? `${p.name}: ${p.blurb}` : `${p.blurb}${p.fit?.[aud.key] && p.fit[aud.key]! > 1 ? ` It reaches ${aud.label.toLowerCase()} better.` : ''}`;
+    });
+    if (DAYPART_CHANNELS.includes(k)) {
+      tryAll('daypart', DAYPARTS.map((d) => ({ id: d.key, name: d.name })), cur.daypart, (id) => ({ daypart: id }), (id) => {
+        const d = DAYPART_BY_KEY[id];
+        return d.bestFor.includes(aud.key) ? `${d.name} is when ${aud.label.toLowerCase()} are watching or listening.` : d.blurb;
+      });
+    }
+    tryAll('creative', conceptsFor(brief, k).map((c) => ({ id: c.id, name: `"${c.name}"` })), cur.creative, (id) => ({ creative: id }), (id, isBest) => {
+      const c = getConcept(brief, id);
+      const res = resonanceOf(c, aud.id);
+      const land = res >= 1.2 ? 'lands strongly' : res >= 1.0 ? 'lands well' : 'lands weakly';
+      const suits = MESSAGE_BY_KEY[c.message].bestChannels.includes(k) ? `, and a ${MESSAGE_BY_KEY[c.message].name} idea suits ${ch.name}` : '';
+      return isBest ? `"${c.name}" ${land} with ${aud.label.toLowerCase()}${suits}.` : `"${c.name}" ${land} with ${aud.label.toLowerCase()}${suits}.`;
+    });
+  }
+
+  // Flighting: same money per channel, laid out differently.
+  {
+    const hot = brief.demand.map((d, w) => (d >= 1.3 ? w : -1)).filter((w) => w >= 0);
+    const layouts: { name: string; why: string; plan: Plan }[] = [];
+    const reshape = (weightsFor: (k: ChannelKey) => number[]) => {
+      const p: Plan = {};
+      for (const k of keys) {
+        const total = sum(plan[k]!);
+        const wts = weightsFor(k);
+        const tw = sum(wts) || 1;
+        p[k] = wts.map((x) => (total * x) / tw);
+      }
+      return p;
+    };
+    layouts.push({ name: 'Always-on', why: 'Steady pressure every week keeps awareness from decaying.', plan: reshape(() => Array(WEEKS).fill(1)) });
+    layouts.push({
+      name: 'Built around demand',
+      why: hot.length ? `Weighting spend toward week${hot.length > 1 ? 's' : ''} ${hot.map((w) => w + 1).join(', ')}, when demand peaks, makes each exposure convert better.` : 'Following the demand curve puts money where it converts best.',
+      plan: reshape(() => brief.demand.map((d) => d ** 2)),
+    });
+    layouts.push({
+      name: 'Brand early, convert late',
+      why: 'Build awareness first so the conversion channels have warm demand to capture at the peak.',
+      plan: reshape((k) => {
+        const role = setup.tactics[0]?.[k]?.role ?? defaultTactic(brief, k).role;
+        return brief.demand.map((d, w) => (role === 'awareness' ? Math.max(0.2, 1.6 - w * 0.2) : role === 'conversion' ? d ** 2 * (0.4 + w * 0.15) : d));
+      }),
+    });
+    let best = { name: 'Your flighting', why: '', pts: base };
+    for (const l of layouts) {
+      const pts = pointsFor(brief, l.plan, setup, mods, mood);
+      if (pts > best.pts) best = { name: l.name, why: l.why, pts };
+    }
+    const delta = best.pts - base;
+    const g = gradeFor(delta, base);
+    const weak = keys.filter((k) => plan[k]!.some((s) => s > 0 && s < CHANNEL_BY_KEY[k].minWeekly)).map((k) => CHANNEL_BY_KEY[k].name);
+    out.push({
+      area: 'flighting', yours: 'Your flowchart', delta, grade: g,
+      better: g === 'best' ? undefined : best.name,
+      why: g === 'best'
+        ? 'Your timing beat always-on, demand-led and brand-then-convert layouts of the same money.'
+        : `${best.why}${weak.length ? ` Also: ${weak.join(', ')} ran below the weekly minimum in some weeks.` : ''}`,
+    });
+  }
+  return out;
 }

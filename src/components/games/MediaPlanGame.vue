@@ -156,32 +156,46 @@
     <section v-else-if="stage === 'audience'" class="screen">
       <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
         <h2 class="px screen-title">Select the audience</h2>
-        <button type="button" class="btn btn-gold" @click="go('strategy')">Set the strategy ▶</button>
+        <button v-if="audienceLocked" type="button" class="btn btn-gold" @click="go('strategy')">Set the strategy ▶</button>
       </div>
-      <p class="text-[var(--muted)] mb-5">Who you buy against. Bigger audiences are cheaper to reach and harder to convert. Smaller ones cost more per person and wear out faster.</p>
+      <div class="mission mb-5">
+        <p class="px text-[11px] text-[var(--gold)] mb-1">{{ brief.objective === 'awareness' ? 'Awareness brief' : 'Sales brief' }}</p>
+        <p v-if="brief.objective === 'sales'">You're scored on <strong>incremental sales</strong>. The research team pulled three segments. Find the one where your money reaches the most likely buyers, not just the most people.</p>
+        <p v-else>You're scored on <strong>awareness among {{ brief.audiences[0].label.toLowerCase() }}</strong>. Awareness built outside that market doesn't count. Find the segment that covers the market you're judged on.</p>
+      </div>
 
       <div class="grid grid-cols-1 gap-4 md:grid-cols-3" role="radiogroup" aria-label="Audience">
         <button
           v-for="a in brief.audiences" :key="a.id" type="button" role="radio" :aria-checked="audienceId === a.id"
-          class="aud-card" :class="{ on: audienceId === a.id }" @click="audienceId = a.id"
+          class="aud-card" :class="{ on: audienceId === a.id, locked: audienceLocked && audienceId !== a.id }" :disabled="audienceLocked" @click="audienceId = a.id"
         >
-          <span class="px text-[11px]" :class="a.id === brief.audiences[0].id ? 'text-[var(--cyan)]' : 'text-[var(--muted)]'">{{ a.id === brief.audiences[0].id ? 'From the brief' : 'Alternative' }}</span>
+          <span class="px text-[11px]" :class="a.id === brief.audiences[0].id ? 'text-[var(--cyan)]' : 'text-[var(--muted)]'">{{ a.id === brief.audiences[0].id ? 'From the brief' : 'Research pick' }}</span>
           <span class="block text-lg font-semibold mt-1">{{ a.label }}</span>
           <span class="block text-sm text-[var(--muted)] mt-1 mb-3">{{ a.note }}</span>
+
+          <span class="block px text-[10px] text-[var(--muted)] mb-1">Exhibit A · purchase panel</span>
+          <span class="evidence"><span class="ev-label">Share of the client's buyers</span><span class="ev-track"><span class="ev-bar buy" :style="{ width: `${evidenceOf(a).buyerShare * 100}%` }"></span></span><span class="ev-val">{{ Math.round(evidenceOf(a).buyerShare * 100) }}%</span></span>
+          <span class="evidence"><span class="ev-label">Size vs. the brief's audience</span><span class="ev-track"><span class="ev-bar pop" :style="{ width: `${Math.min(1, evidenceOf(a).popShare / 2.5) * 100}%` }"></span></span><span class="ev-val">{{ Math.round(evidenceOf(a).popShare * 100) }}%</span></span>
+          <span class="evidence"><span class="ev-label">Covers the client's market</span><span class="ev-track"><span class="ev-bar cov" :style="{ width: `${evidenceOf(a).coverage * 100}%` }"></span></span><span class="ev-val">{{ Math.round(evidenceOf(a).coverage * 100) }}%</span></span>
+
+          <span class="block px text-[10px] text-[var(--muted)] mt-3 mb-1">Exhibit B · media buying</span>
           <span class="grid grid-cols-2 gap-1.5 text-left">
             <span class="stat"><span class="dt">People</span><span class="dd">{{ compact(a.universe) }}</span></span>
-            <span class="stat"><span class="dt">$ / person</span><span class="dd">${{ (brief.budget / a.universe).toFixed(2) }}</span></span>
-            <span class="stat"><span class="dt">Buy rate</span><span class="dd">{{ a.propensity.toFixed(1) }}×</span></span>
-            <span class="stat"><span class="dt">Core coverage</span><span class="dd">{{ Math.round(a.relevance * 100) }}%</span></span>
-            <span class="stat col-span-2"><span class="dt">Targeting cost</span><span class="dd">{{ a.cpm === 1 ? 'Standard CPMs' : a.cpm > 1 ? `+${Math.round((a.cpm - 1) * 100)}% CPMs` : `${Math.round((a.cpm - 1) * 100)}% CPMs` }}</span></span>
+            <span class="stat"><span class="dt">Targeting cost</span><span class="dd">{{ a.cpm === 1 ? 'Standard' : a.cpm > 1 ? `+${Math.round((a.cpm - 1) * 100)}% CPMs` : `${Math.round((a.cpm - 1) * 100)}% CPMs` }}</span></span>
           </span>
-          <span class="block text-[11px] text-[var(--muted)] mt-3">{{ AUDIENCE_NOTES[a.key] }}</span>
+          <span class="block text-[11px] text-[var(--muted)] mt-2">Best reached on {{ topChannelsFor(a) }}.</span>
         </button>
       </div>
-      <p class="text-sm text-[var(--muted)] mt-4">
-        <strong class="text-[var(--ink)]">Buy rate</strong> is how likely they are to buy compared with the client's audience.
-        <strong class="text-[var(--ink)]">Core coverage</strong> is how much of the client's market they include, which is how much of the awareness you build counts toward the KPI.
-      </p>
+
+      <div v-if="!audienceLocked" class="flex flex-wrap items-center gap-3 mt-5">
+        <button type="button" class="btn btn-gold" :disabled="!audienceId" @click="lockAudience()">{{ audienceId ? `Lock in: ${audience.label}` : 'Pick a segment' }}</button>
+        <span class="text-sm text-[var(--muted)]">Once you lock it in, your strategy director will tell you what they think. No take-backs.</span>
+      </div>
+      <div v-else-if="audienceVerdict" class="verdict mt-5" :class="`g-${audienceVerdict.grade}`">
+        <p class="px text-[12px] mb-1">{{ GRADE_LABEL[audienceVerdict.grade] }}<span v-if="audienceVerdict.points" class="ml-2">{{ audienceVerdict.points }}</span></p>
+        <p>{{ audienceVerdict.why }}</p>
+        <button type="button" class="btn btn-gold mt-3" @click="go('strategy')">Set the strategy ▶</button>
+      </div>
     </section>
 
     <!-- ============================================================ 3. STRATEGY -->
@@ -318,6 +332,11 @@
       </div>
 
       <div class="p-3 sm:p-5">
+        <p class="board-hint">
+          <span><strong>{{ tool === 'place' ? 'Tap or click' : 'Erase mode:' }}</strong> {{ tool === 'place' ? `a week to add ${brush} block${brush === 1 ? '' : 's'}` : `tap a week to remove ${brush} block${brush === 1 ? '' : 's'}` }}. Drag to paint across weeks.</span>
+          <span class="hidden sm:inline">Right-click a week to remove blocks.</span>
+          <span>Use ↺ to clear a row, or <button type="button" class="link-btn" @click="clearBoard()">clear the board</button>.</span>
+        </p>
         <div class="board">
           <div class="board-row board-head">
             <div class="row-label px text-[10px] text-[var(--muted)]">Week</div>
@@ -333,6 +352,7 @@
             <div class="row-label">
               <span class="truncate text-[13px]"><span aria-hidden="true">{{ CHANNEL_BY_KEY[k].emoji }}</span> {{ CHANNEL_BY_KEY[k].name }}</span>
               <span class="text-[11px] text-[var(--muted)] tabular-nums">{{ usd(rowDollars(k)) }} · {{ Math.round(rowShare(k) * 100) }}%</span>
+              <button type="button" class="row-x" :disabled="!rowDollars(k)" :aria-label="`Clear ${CHANNEL_BY_KEY[k].name}`" title="Clear this row" @click="clearRow(k)">↺</button>
             </div>
             <div class="cells">
               <button
@@ -341,8 +361,11 @@
                 data-cell :data-k="k" :data-w="w"
                 :aria-label="`${CHANNEL_BY_KEY[k].name} week ${w + 1}: ${n} blocks. Press to ${tool === 'place' ? 'add' : 'remove'} ${brush}.`"
                 @pointerdown="startPaint($event, k, w)"
+                @contextmenu.prevent
                 @keydown.enter.prevent="applyTool(k, w)"
                 @keydown.space.prevent="applyTool(k, w)"
+                @keydown.delete.prevent="applyTool(k, w, 'erase')"
+                @keydown.backspace.prevent="applyTool(k, w, 'erase')"
               >
                 <span class="stack" :style="{ height: `${Math.min(100, (n / cellScale) * 100)}%` }"></span>
                 <span v-if="n" class="cell-n tabular-nums">{{ kShort(n * blockValue) }}</span>
@@ -360,7 +383,7 @@
               Place all {{ TOTAL_BLOCKS }} blocks to launch.
               <button type="button" class="link-btn" @click="spreadLeftovers()">Spread the {{ bank }} left across your blocks</button>
             </p>
-            <p class="text-xs text-[var(--muted)]">Tip: hold and drag across weeks to paint. Switch to Erase to take blocks back.</p>
+            <p class="text-xs text-[var(--muted)]">Every block you place comes out of the budget bank; erase a block and it goes back.</p>
           </div>
           <div class="readout">
             <div><span>Reach</span><strong>{{ (projection?.reachPct ?? 0).toFixed(0) }}%</strong></div>
@@ -584,30 +607,28 @@
         </div>
       </div>
 
-      <div v-if="report.drivers.length" class="panel">
-        <h3 class="px panel-title">🔬 What drove your score</h3>
-        <p class="text-sm text-[var(--muted)] mb-4">We re-ran your campaign with one thing changed at a time.</p>
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
-          <div>
-            <p class="px text-[11px] text-[var(--green)] mb-2">What worked</p>
-            <ul class="space-y-2">
-              <li v-for="d in report.drivers.filter((x) => x.kind === 'helped').slice(0, 3)" :key="d.label" class="driver">
-                <span class="flex justify-between gap-2"><strong>{{ d.label }}</strong><span class="tabular-nums text-[var(--green)] whitespace-nowrap">+{{ d.delta.toLocaleString('en-US') }}</span></span>
-                <span class="text-xs text-[var(--muted)]">{{ d.detail }}</span>
-              </li>
-              <li v-if="!report.drivers.some((x) => x.kind === 'helped')" class="text-sm text-[var(--muted)]">Nothing stood out.</li>
-            </ul>
-          </div>
-          <div>
-            <p class="px text-[11px] text-[var(--orange)] mb-2">Points you left on the table</p>
-            <ul class="space-y-2">
-              <li v-for="d in report.drivers.filter((x) => x.kind === 'missed').slice(0, 3)" :key="d.label" class="driver">
-                <span class="flex justify-between gap-2"><strong>{{ d.label }}</strong><span class="tabular-nums text-[var(--orange)] whitespace-nowrap">+{{ d.delta.toLocaleString('en-US') }}</span></span>
-                <span class="text-xs text-[var(--muted)]">{{ d.detail }}</span>
-              </li>
-              <li v-if="!report.drivers.some((x) => x.kind === 'missed')" class="text-sm text-[var(--muted)]">Hard to improve on. Nice.</li>
-            </ul>
-          </div>
+      <div class="panel">
+        <h3 class="px panel-title">🧾 Decision scorecard</h3>
+        <p class="text-sm text-[var(--muted)] mb-4">
+          We re-ran your campaign with each decision swapped for the alternatives, everything else held the same.
+          <span class="whitespace-nowrap">{{ gradeCounts.best }} best call{{ gradeCounts.best === 1 ? '' : 's' }}</span> ·
+          <span class="whitespace-nowrap">{{ gradeCounts.good }} good</span> ·
+          <span class="whitespace-nowrap">{{ gradeCounts.missed + gradeCounts.costly }} to rethink</span>
+        </p>
+        <div class="space-y-4">
+          <section v-for="sec in scoreSections" :key="sec.title" class="sc-section">
+            <p class="px text-[12px] text-[var(--cyan)] mb-2">{{ sec.title }}</p>
+            <div v-if="sec.items.some((v) => v.grade === 'best')" class="flex flex-wrap gap-1.5 mb-2">
+              <span v-for="v in sec.items.filter((x) => x.grade === 'best')" :key="v.area + v.yours" class="sc-chip" :title="v.why">✔ {{ AREA_LABEL[v.area] }}<span class="text-[var(--muted)]"> · {{ v.yours }}</span></span>
+            </div>
+            <div v-for="v in sec.items.filter((x) => x.grade !== 'best')" :key="v.area + v.yours" class="sc-row" :class="`g-${v.grade}`">
+              <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                <span><span class="px text-[10px] sc-badge">{{ GRADE_LABEL[v.grade] }}</span> <strong>{{ AREA_LABEL[v.area] }}</strong> <span class="text-[var(--muted)]">· {{ v.yours }}</span></span>
+                <span class="tabular-nums text-sm">→ {{ v.better }} <span class="text-[var(--gold)] whitespace-nowrap">+{{ v.delta.toLocaleString('en-US') }} pts</span></span>
+              </div>
+              <p class="text-xs text-[var(--muted)] mt-1">{{ v.why }}</p>
+            </div>
+          </section>
         </div>
       </div>
 
@@ -694,10 +715,11 @@ import { computed, defineComponent, h, nextTick, onBeforeUnmount, reactive, ref,
 import {
   AUDIENCE_NOTES, BRIEFS, CHANNELS, CHANNEL_BY_KEY, CHANNEL_FORMAT, DAYPARTS, DAYPART_BY_KEY, DAYPART_CHANNELS, FORMAT_LABEL, MESSAGE_BY_KEY,
   PROPERTIES, ROLES, ROLE_BY_KEY, WEEKS, WEIGHTS,
-  COMPETITION, analyzeRun, blendedCpm, calibrate, channelRatings, clonePlan, comparisonField, conceptsFor, defaultTactic, drawEvents, emptyMods,
+  COMPETITION, blendedCpm, calibrate, channelRatings, clonePlan, comparisonField, conceptsFor, defaultTactic, drawEvents, emptyMods,
+  audienceEvidence, audienceVerdicts, audienceWhy, decisionScorecard, gradeFor, pointsFor,
   getConcept, hashString, parResult, planKeys, planTotal, resonanceOf, scoreRun, searchCapacity, simulate, sum,
 } from './mediaPlanModel';
-import type { ChannelKey, Concept, Driver, EventChoice, GameEvent, Modifiers, Plan, Property, Role, Setup, SimResult, Tactic, Tactics } from './mediaPlanModel';
+import type { AudienceOption, ChannelKey, Concept, Grade, Verdict, EventChoice, GameEvent, Modifiers, Plan, Property, Role, Setup, SimResult, Tactic, Tactics } from './mediaPlanModel';
 
 // ---------------------------------------------------------------- small pieces
 const Pips = defineComponent({
@@ -790,7 +812,9 @@ function go(s: Stage) {
 }
 
 function resetPlan() {
-  audienceId.value = brief.value.audiences[0].id;
+  audienceId.value = '';
+  audienceLocked.value = false;
+  audienceVerdict.value = null;
   for (const r of ROLES) lanes[r.key] = [];
   for (const k of Object.keys(tactics) as ChannelKey[]) delete tactics[k];
   for (const k of Object.keys(blocks) as ChannelKey[]) delete blocks[k];
@@ -816,8 +840,38 @@ function backToDaily() {
 }
 
 // ---------------------------------------------------------------- 2. audience
-const audienceId = ref(BRIEFS[dailyIndex].audiences[0].id);
+const audienceId = ref('');
 const audience = computed(() => brief.value.audiences.find((a) => a.id === audienceId.value) ?? brief.value.audiences[0]);
+const audienceLocked = ref(false);
+const audienceVerdict = ref<{ grade: Grade; why: string; points: string } | null>(null);
+const GRADE_LABEL: Record<Grade, string> = { best: '✔ Best call', good: '👍 Good call', missed: '⚠ Missed points', costly: '✖ Costly' };
+const evidenceOf = (a: AudienceOption) => audienceEvidence(brief.value, a);
+const topChannelsFor = (a: AudienceOption) =>
+  [...CHANNELS].sort((x, y) => y.fit[a.key] - x.fit[a.key]).slice(0, 3).map((c) => c.name.toLowerCase()).join(', ');
+function lockAudience() {
+  if (!audienceId.value) return;
+  const verdicts = audienceVerdicts(brief.value);
+  const mine = verdicts.find((v) => v.id === audienceId.value)!;
+  const bestV = verdicts.reduce((a, b) => (b.pts > a.pts ? b : a));
+  const bestA = brief.value.audiences.find((a) => a.id === bestV.id)!;
+  const pct = (x: number) => `${Math.round(x * 100)}%`;
+  let why: string;
+  let points: string;
+  if (mine.grade === 'best') {
+    const e = evidenceOf(audience.value);
+    why = brief.value.objective === 'awareness'
+      ? `Right call. It covers ${pct(e.coverage)} of the market you're judged on, at a price that buys real reach.`
+      : `Right call. ${audience.value.label} holds ${pct(e.buyerShare)} of the client's buyers in ${pct(e.popShare)} as many people as the brief's audience, so every dollar finds more of them.`;
+    const runnerUp = Math.min(...verdicts.filter((v) => v.id !== mine.id).map((v) => v.delta - mine.delta));
+    points = runnerUp > 0 ? `≈ +${runnerUp.toLocaleString('en-US')} pts vs. the next best` : '';
+  } else {
+    why = audienceWhy(brief.value, bestA, audience.value);
+    points = `≈ −${mine.delta.toLocaleString('en-US')} pts vs. ${bestA.label.toLowerCase()}`;
+  }
+  audienceVerdict.value = { grade: mine.grade, why, points };
+  audienceLocked.value = true;
+  track('game_audience', { audience: audienceId.value, grade: mine.grade });
+}
 
 // ---------------------------------------------------------------- 3. strategy
 const lanes = reactive<Record<Role, ChannelKey[]>>({ awareness: [], consideration: [], conversion: [] });
@@ -941,18 +995,24 @@ const cellScale = computed(() => Math.max(6, ...rows.value.flatMap((k) => blocks
 const rowDollars = (k: ChannelKey) => sum(blocks[k] ?? []) * blockValue.value;
 const rowShare = (k: ChannelKey) => sum(blocks[k] ?? []) / TOTAL_BLOCKS;
 
-function applyTool(k: ChannelKey, w: number) {
+type ToolMode = 'place' | 'erase';
+function applyTool(k: ChannelKey, w: number, mode: ToolMode = tool.value) {
   const row = blocks[k];
   if (!row) return;
-  if (tool.value === 'place') row[w] += Math.min(brush.value, bank.value);
+  if (mode === 'place') row[w] += Math.min(brush.value, bank.value);
   else row[w] -= Math.min(brush.value, row[w]);
 }
+function clearRow(k: ChannelKey) { if (blocks[k]) blocks[k] = Array(WEEKS).fill(0); }
+function clearBoard() { for (const k of rows.value) clearRow(k); }
 let painted: Set<string> | null = null;
+let strokeMode: ToolMode = 'place';
 function startPaint(e: PointerEvent, k: ChannelKey, w: number) {
-  if (e.button > 0) return;
+  if (e.button !== 0 && e.button !== 2) return;
   e.preventDefault();
+  // Right-click (or the Erase tool) removes blocks.
+  strokeMode = e.button === 2 ? 'erase' : tool.value;
   painted = new Set([`${k}:${w}`]);
-  applyTool(k, w);
+  applyTool(k, w, strokeMode);
   window.addEventListener('pointermove', paintMove);
   window.addEventListener('pointerup', endPaint, { once: true });
   window.addEventListener('pointercancel', endPaint, { once: true });
@@ -966,7 +1026,7 @@ function paintMove(e: PointerEvent) {
   const id = `${k}:${w}`;
   if (painted.has(id)) return;
   painted.add(id);
-  applyTool(k, w);
+  applyTool(k, w, strokeMode);
 }
 function endPaint() {
   painted = null;
@@ -1117,9 +1177,21 @@ const live = computed(() => {
 });
 const livePoints = computed(() => Math.round(live.value.index * 10_000));
 
+// Everything needed to replay the flight with one in-flight decision changed.
+type Action =
+  | { type: 'event'; id: string; choice: number }
+  | { type: 'review'; week: number; weights: Partial<Record<ChannelKey, number>>; tactics: Tactics };
+let launchPlan: Plan = {};
+let launchSetup: Setup = { audience: BRIEFS[0].audiences[0], tactics: [] };
+let actions: Action[] = [];
+const cloneSetup = (st: Setup): Setup => ({ audience: st.audience, tactics: st.tactics.map((t) => JSON.parse(JSON.stringify(t)) as Tactics) });
+
 function launch() {
   runPlan.value = clonePlan(plan.value);
   runSetup.value = { audience: audience.value, tactics: setup.value.tactics.map((t) => JSON.parse(JSON.stringify(t)) as Tactics) };
+  launchPlan = clonePlan(runPlan.value);
+  launchSetup = cloneSetup(runSetup.value);
+  actions = [];
   runMods = emptyMods();
   mood.value = 0;
   events = drawEvents(brief.value, runPlan.value, seed.value);
@@ -1173,6 +1245,7 @@ function choose(c: EventChoice) {
   const p = clonePlan(runPlan.value);
   mood.value += c.apply(p, runMods);
   runPlan.value = p;
+  actions.push({ type: 'event', id: ev.id, choice: ev.choices.indexOf(c) });
   resolved.add(ev.id);
   run.log.push({ week: ev.week, text: `${ev.emoji} ${ev.title}. You chose: ${c.label}.` });
   pendingEvent.value = null;
@@ -1213,14 +1286,17 @@ function runSoFar(k: ChannelKey) {
 const reviewWeightTotal = computed(() => reviewRows.value.reduce((s, k) => s + (reviewWeights[k] ?? 0), 0));
 const reviewDollars = (k: ChannelKey) => (reviewWeightTotal.value ? (remainingTotal.value * (reviewWeights[k] ?? 0)) / reviewWeightTotal.value : 0);
 
-function applyReview() {
-  const W = run.week;
+/** Apply a review's budget weights and tactics from week W on. Pure, so the report can replay it. */
+function reviewTo(plan0: Plan, setup0: Setup, W: number, weights: Partial<Record<ChannelKey, number>>, newTactics: Tactics) {
   const changes: string[] = [];
-  if (reviewWeightTotal.value > 0) {
-    const p = clonePlan(runPlan.value);
+  const keys = Object.keys(weights) as ChannelKey[];
+  const remaining = keys.reduce((s2, k) => s2 + sum((plan0[k] ?? []).slice(W)), 0);
+  const totalW = keys.reduce((s2, k) => s2 + (weights[k] ?? 0), 0);
+  const p = clonePlan(plan0);
+  if (totalW > 0) {
     let moved = 0;
-    for (const k of reviewRows.value) {
-      const target = reviewDollars(k);
+    for (const k of keys) {
+      const target = (remaining * (weights[k] ?? 0)) / totalW;
       const row = p[k] ?? Array(WEEKS).fill(0);
       const cur = sum(row.slice(W));
       moved += Math.abs(target - cur);
@@ -1229,18 +1305,29 @@ function applyReview() {
       p[k] = row;
       if (target === 0 && cur > 0) changes.push(`paused ${CHANNEL_BY_KEY[k].name}`);
     }
-    if (moved / 2 > remainingTotal.value * 0.05) changes.push(`moved ${usd(moved / 2)} between channels`);
-    runPlan.value = p;
+    if (moved / 2 > remaining * 0.05) changes.push(`moved ${usd(moved / 2)} between channels`);
   }
-  const t = runSetup.value.tactics.map((x) => ({ ...x }));
-  for (const k of reviewRows.value) {
+  const t = setup0.tactics.map((x) => ({ ...x }));
+  for (const k of Object.keys(newTactics) as ChannelKey[]) {
     const before = t[W]?.[k] ?? defaultTactic(brief.value, k);
-    const after = reviewTactics[k]!;
+    const after = newTactics[k]!;
     if (after.creative !== before.creative) changes.push(`${CHANNEL_BY_KEY[k].name} creative → "${getConcept(brief.value, after.creative).name}"`);
-    if (after.property !== before.property) changes.push(`${CHANNEL_BY_KEY[k].name} → ${PROPERTIES[k].find((p) => p.id === after.property)?.name}`);
+    if (after.property !== before.property) changes.push(`${CHANNEL_BY_KEY[k].name} → ${PROPERTIES[k].find((x) => x.id === after.property)?.name}`);
     for (let w = W; w < WEEKS; w++) t[w] = { ...t[w], [k]: { ...after } };
   }
-  runSetup.value = { ...runSetup.value, tactics: t };
+  return { plan: p, setup: { ...setup0, tactics: t }, changes };
+}
+
+function applyReview() {
+  const W = run.week;
+  const weights: Partial<Record<ChannelKey, number>> = {};
+  const newTactics: Tactics = {};
+  for (const k of reviewRows.value) { weights[k] = reviewWeights[k] ?? 0; newTactics[k] = { ...reviewTactics[k]! }; }
+  const r = reviewTo(runPlan.value, runSetup.value, W, weights, newTactics);
+  const changes = r.changes;
+  runPlan.value = r.plan;
+  runSetup.value = r.setup;
+  if (changes.length) actions.push({ type: 'review', week: W, weights, tactics: newTactics });
   run.log.push({ week: W - 1, text: changes.length ? `🔧 Optimization: ${changes.join('; ')}.` : '🔧 Optimization review: no changes.' });
   track('game_review', { week: W, changes: changes.length, detail: changes.join('; ') });
   closeReview();
@@ -1257,7 +1344,63 @@ function closeReview() {
 }
 
 // ---------------------------------------------------------------- report
-interface Report { result: SimResult; finalPlan: Plan; score: ReturnType<typeof scoreRun>; drivers: Driver[] }
+interface Report { result: SimResult; finalPlan: Plan; score: ReturnType<typeof scoreRun>; scorecard: Verdict[] }
+
+/** Replay the flight from launch with a given list of in-flight decisions. */
+function replay(list: Action[]) {
+  let p = clonePlan(launchPlan);
+  let st = cloneSetup(launchSetup);
+  const m = emptyMods();
+  let md = 0;
+  for (const a of list) {
+    if (a.type === 'event') {
+      const ev = events.find((e) => e.id === a.id);
+      if (ev) md += ev.choices[a.choice].apply(p, m);
+    } else {
+      const r = reviewTo(p, st, a.week, a.weights, a.tactics);
+      p = r.plan;
+      st = r.setup;
+    }
+  }
+  return pointsFor(brief.value, p, st, m, md);
+}
+
+/** Grade each event choice, and the optimization changes as a whole, by replaying the flight. */
+function inFlightVerdicts(): Verdict[] {
+  const out: Verdict[] = [];
+  const base = replay(actions);
+  actions.forEach((a, i) => {
+    if (a.type !== 'event') return;
+    const ev = events.find((e) => e.id === a.id);
+    if (!ev) return;
+    let best = { choice: a.choice, pts: base };
+    ev.choices.forEach((_, j) => {
+      if (j === a.choice) return;
+      const alt = actions.map((x, n) => (n === i ? { ...a, choice: j } : x));
+      const pts = replay(alt);
+      if (pts > best.pts) best = { choice: j, pts };
+    });
+    const delta = best.pts - base;
+    const g = gradeFor(delta, base);
+    out.push({
+      area: 'event', yours: `${ev.emoji} ${ev.title}: "${ev.choices[a.choice].label}"`, delta, grade: g,
+      better: g === 'best' ? undefined : `"${ev.choices[best.choice].label}"`,
+      why: g === 'best' ? `Right call. ${ev.choices[a.choice].detail}` : ev.choices[best.choice].detail,
+    });
+  });
+  const reviews = actions.filter((a) => a.type === 'review');
+  if (reviews.length) {
+    const without = replay(actions.filter((a) => a.type !== 'review'));
+    const gain = base - without;
+    out.push({
+      area: 'review', yours: `${reviews.length} optimization${reviews.length === 1 ? '' : 's'}`,
+      delta: gain >= 0 ? 0 : -gain, grade: gain >= 0 ? 'best' : gradeFor(-gain, without),
+      better: gain >= 0 ? undefined : 'Leaving the plan alone',
+      why: gain >= 0 ? `Your mid-flight changes added about ${gain.toLocaleString('en-US')} points.` : `Your mid-flight changes cost about ${(-gain).toLocaleString('en-US')} points. The platform numbers you were reacting to are last-click.`,
+    });
+  }
+  return out;
+}
 const report = shallowRef<Report | null>(null);
 const newHigh = ref(false);
 
@@ -1268,8 +1411,8 @@ function finish() {
     const result = simulate(b, runPlan.value, runMods, cal.value, runSetup.value);
     const field = comparisonField(b, events);
     const score = scoreRun(b, runPlan.value, result, mood.value, field);
-    const drivers = analyzeRun(b, runPlan.value, runSetup.value, runMods, mood.value);
-    report.value = { result, finalPlan: runPlan.value, score, drivers };
+    const scorecard = [...decisionScorecard(b, runPlan.value, runSetup.value, runMods, mood.value), ...inFlightVerdicts()];
+    report.value = { result, finalPlan: runPlan.value, score, scorecard };
     newHigh.value = false;
     if (mode.value === 'daily') {
       try {
@@ -1307,6 +1450,30 @@ const outcomeRows = computed(() => {
     { key: 'aware', label: 'Awareness', value: `+${r.result.coreLiftPts.toFixed(1)} pts among ${brief.value.audiences[0].label.toLowerCase()}`, ratio: x.aware, points: Math.round(w.aware * x.aware * 10_000), color: 'var(--cyan)' },
     { key: 'buzz', label: 'Buzz', value: `${compact(r.result.mentions)} mentions`, ratio: x.buzz, points: Math.round(w.buzz * x.buzz * 10_000), color: 'var(--pink)' },
   ];
+});
+const AREA_LABEL: Record<Verdict['area'], string> = {
+  audience: 'Audience', role: 'Role', property: 'Property', daypart: 'Daypart', creative: 'Creative',
+  flighting: 'Flighting', event: 'Event call', review: 'Optimizations',
+};
+const scoreSections = computed(() => {
+  const sc = report.value?.scorecard ?? [];
+  const secs: { title: string; items: Verdict[] }[] = [];
+  const aud = sc.filter((v) => v.area === 'audience');
+  if (aud.length) secs.push({ title: '🎯 Audience', items: aud });
+  for (const k of flowRows(report.value?.finalPlan ?? {}).map((r) => r.key)) {
+    const items = sc.filter((v) => v.channel === k);
+    if (items.length) secs.push({ title: `${CHANNEL_BY_KEY[k].emoji} ${CHANNEL_BY_KEY[k].name}`, items });
+  }
+  const fl = sc.filter((v) => v.area === 'flighting');
+  if (fl.length) secs.push({ title: '📅 Flighting', items: fl });
+  const inflight = sc.filter((v) => v.area === 'event' || v.area === 'review');
+  if (inflight.length) secs.push({ title: '⚡ In-flight calls', items: inflight });
+  return secs;
+});
+const gradeCounts = computed(() => {
+  const c = { best: 0, good: 0, missed: 0, costly: 0 };
+  for (const v of report.value?.scorecard ?? []) c[v.grade]++;
+  return c;
 });
 const outcomeMax = computed(() => Math.max(2, ...outcomeRows.value.map((o) => o.ratio)) * 1.05);
 
@@ -1666,4 +1833,38 @@ function retry() {
 .driver > span { display: flex; }
 .driver > span + span { display: block; margin-top: 0.15rem; }
 .comp-bar { display: block; width: 100%; background: var(--pink); opacity: 0.75; }
+.board-hint { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; font-size: 12px; color: var(--muted); margin-bottom: 0.6rem; }
+.board-hint strong { color: var(--gold); font-weight: 600; }
+.row-x:disabled { opacity: 0.25; }
+
+/* audience evidence + verdicts */
+.mission { background: var(--panel); border: 2px solid var(--line); border-left: 6px solid var(--gold); padding: 0.75rem 0.9rem; }
+.aud-card.locked { opacity: 0.45; }
+.aud-card:disabled { cursor: default; }
+.evidence { display: grid; grid-template-columns: 1fr 70px 40px; align-items: center; gap: 0.4rem; font-size: 11px; margin-top: 4px; }
+.ev-label { color: var(--muted); }
+.ev-track { display: block; height: 10px; background: var(--cell); border: 1px solid var(--line); }
+.ev-bar { display: block; height: 100%; }
+.ev-bar.buy { background: var(--green); }
+.ev-bar.pop { background: var(--muted); }
+.ev-bar.cov { background: var(--cyan); }
+.ev-val { text-align: right; font-variant-numeric: tabular-nums; }
+.verdict { background: var(--panel); border: 3px solid var(--line); border-left-width: 8px; padding: 0.8rem 1rem; box-shadow: 4px 4px 0 var(--line); }
+.verdict.g-best, .sc-row.g-best { border-left-color: var(--green); }
+.verdict.g-best > p:first-child { color: var(--green); }
+.verdict.g-good, .sc-row.g-good { border-left-color: var(--cyan); }
+.verdict.g-good > p:first-child { color: var(--cyan); }
+.verdict.g-missed, .sc-row.g-missed { border-left-color: var(--orange); }
+.verdict.g-missed > p:first-child { color: var(--orange); }
+.verdict.g-costly, .sc-row.g-costly { border-left-color: var(--pink); }
+.verdict.g-costly > p:first-child { color: var(--pink); }
+
+/* scorecard */
+.sc-section { border-top: 2px solid var(--line-soft); padding-top: 0.75rem; }
+.sc-section:first-child { border-top: 0; padding-top: 0; }
+.sc-chip { font-size: 12px; padding: 0.2rem 0.5rem; background: var(--panel2); border: 1px solid var(--green); color: var(--green); }
+.sc-row { background: var(--panel2); border: 2px solid var(--line); border-left: 6px solid var(--muted); padding: 0.5rem 0.7rem; margin-top: 0.4rem; }
+.sc-row.g-good .sc-badge { color: var(--cyan); }
+.sc-row.g-missed .sc-badge { color: var(--orange); }
+.sc-row.g-costly .sc-badge { color: var(--pink); }
 </style>
