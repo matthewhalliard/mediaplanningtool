@@ -162,7 +162,33 @@
           "description": "GRPs × cost per point"
         }
       }
-    ]
+    ],
+    "planner": {
+      "title": "Plan GRPs across channels",
+      "intro": "Enter a budget and CPM for each channel to see the GRPs each one delivers, the total, and the reach and frequency behind them once the overlap between channels is removed.",
+      "universe": 5000000,
+      "points_label": "GRPs",
+      "channels": [
+        {
+          "name": "Linear TV",
+          "budget": 60000,
+          "cpm": 25,
+          "ceiling": 85
+        },
+        {
+          "name": "Connected TV",
+          "budget": 40000,
+          "cpm": 32,
+          "ceiling": 70
+        },
+        {
+          "name": "Online video",
+          "budget": 20000,
+          "cpm": 12,
+          "ceiling": 85
+        }
+      ]
+    }
   },
   "content": {
     "intro": "Gross rating points (GRPs) are the traditional TV planning currency — one GRP equals 1% of the target audience reached once. Modern media planning uses GRPs across linear TV, CTV, and increasingly cross-platform audience-based buying (often called TRPs, or Target Rating Points). This calculator computes GRPs from any reach and frequency combination and includes realistic benchmarks for different flight weights.",
@@ -171,6 +197,10 @@
       {
         "question": "What is the difference between GRPs and TRPs?",
         "answer": "GRPs (gross rating points) measure exposure against a broad demographic like Adults 18+. TRPs (target rating points) measure exposure against a specific target audience like 'women 25-54 with household income $100K+' or 'light category buyers of SUVs.' TRPs are more useful for planning because they measure against who you actually want to reach, not a generic demo. All modern audience-based TV and CTV planning (ACR-driven buys, programmatic CTV) uses TRPs."
+      },
+      {
+        "question": "Do GRPs add up across channels?",
+        "answer": "Yes, GRPs add up: they count exposures, so 48 GRPs of linear TV, 25 of CTV and 33 of online video make **106 GRPs**. Reach does not add up, because some people see more than one channel. In that plan the channels reach 37%, 21% and 28% on their own, but together reach about **64%**, not 85%, at an average frequency of 1.7, and only 10% see the ad 3 or more times. Use the planner above to see this for your own plan."
       },
       {
         "question": "How many GRPs do I need for a brand campaign?",

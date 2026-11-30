@@ -140,7 +140,33 @@
           "trps": 600
         }
       }
-    ]
+    ],
+    "planner": {
+      "title": "Plan TRPs across channels",
+      "intro": "Enter a budget and CPM for each channel against your target audience to see the TRPs each one delivers, the total, and the reach and frequency behind them once the overlap between channels is removed.",
+      "universe": 5000000,
+      "points_label": "TRPs",
+      "channels": [
+        {
+          "name": "Linear TV",
+          "budget": 60000,
+          "cpm": 25,
+          "ceiling": 85
+        },
+        {
+          "name": "Connected TV",
+          "budget": 40000,
+          "cpm": 32,
+          "ceiling": 70
+        },
+        {
+          "name": "Online video",
+          "budget": 20000,
+          "cpm": 12,
+          "ceiling": 85
+        }
+      ]
+    }
   },
   "content": {
     "intro": "Target rating points (TRPs) measure how much of a schedule lands on the people you actually want to reach, such as women 25–54 or recent SUV intenders, rather than a broad demo. They use the same math as GRPs, but against your target audience. This calculator works out TRPs from reach and frequency, turns TRPs into target impressions, and prices a schedule from your cost per point.",
@@ -150,6 +176,10 @@
       {
         "question": "What is the difference between TRP and GRP?",
         "answer": "GRPs measure exposure against a broad demographic such as adults 18+. TRPs measure exposure against your specific target, such as women 25–54 with household income over $100K. The math is the same, **reach × frequency**, but TRPs only count people in your target, so they're the better guide to whether a schedule reaches who you want."
+      },
+      {
+        "question": "Do TRPs add up across channels?",
+        "answer": "Yes, TRPs add up: they count exposures within your target audience, so 48 TRPs of linear TV, 25 of CTV and 33 of online video make **106 TRPs**. Target reach does not add up, because some people see more than one channel. In that plan the channels reach 37%, 21% and 28% of the target on their own, but together about **64%**, not 85%, at an average frequency of 1.7, with 10% reached 3 or more times. Use the planner above to see this for your own plan."
       },
       {
         "question": "How do you calculate TRPs from GRPs?",
