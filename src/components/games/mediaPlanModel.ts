@@ -98,6 +98,29 @@ export const CHANNELS: Channel[] = [
   },
 ];
 
+/** Plain-language notes on each audience's media habits, for the briefing. */
+export const AUDIENCE_NOTES: Record<AudienceKey, string> = {
+  genz: 'Streams everything, scrolls constantly, rarely watches live TV.',
+  parents: 'Time-poor. Streams after bedtime, shops online and in store, always on their phone.',
+  b2b: 'Busy professionals. Reachable at work on LinkedIn, and off the clock like everyone else.',
+  over55: 'Heavy linear TV viewers. Lighter on social, and almost never on LinkedIn.',
+  adults: 'A broad mainstream audience. Most channels reach a good share of them.',
+};
+
+/**
+ * 1–5 ratings derived from the model's own numbers, so the rate card the
+ * player sees is honest: brand power per dollar, response per dollar, and how
+ * long the channel lasts before wearing out.
+ */
+export function channelRatings(ch: Channel) {
+  const bucket = (v: number, edges: number[]) => 1 + edges.filter((e) => v >= e).length;
+  return {
+    brand: bucket((ch.aw / ch.cpm) * 1000, [12, 22, 32, 42]),
+    response: bucket((ch.cv / ch.cpm) * 1000, [6, 12, 25, 45]),
+    stamina: bucket(ch.wear, [5, 6, 8, 10]),
+  };
+}
+
 export const CHANNEL_BY_KEY = Object.fromEntries(CHANNELS.map((c) => [c.key, c])) as Record<ChannelKey, Channel>;
 
 export interface ClientAsk {
@@ -127,6 +150,12 @@ export interface Brief {
   moment: string;
   stakeholder: string;
   ask: ClientAsk;
+  /** Short labels for notable weeks (0-based), shown on the seasonality chart. */
+  weekLabels: Record<number, string>;
+  /** What happened last year, for the briefing. */
+  lastYear: { plan: string; dashboard: string; reality: string };
+  /** Planner's notes: hints that are true in the model. */
+  notes: string[];
 }
 
 /** spend[channel][week] in dollars. */
@@ -146,6 +175,17 @@ export const BRIEFS: Brief[] = [
     demand: [1.3, 1.2, 1, 1, 1, 1, 1, 1], moment: 'Launch is week 1. First impressions count.',
     stakeholder: 'The founder',
     ask: { quote: '"Our customers live on their phones. I want social to be the backbone."', rule: 'Paid social ≥ 35% of budget', check: (p) => share(p, ['social']) >= 0.35 },
+    weekLabels: { 0: 'Launch' },
+    lastYear: {
+      plan: 'Paid social only, always-on.',
+      dashboard: 'Cheap CPMs and a great click-through rate. Social got the credit for every sale.',
+      reality: 'Awareness barely moved. Frequency climbed past 10 and the ads wore out by week 4.',
+    },
+    notes: [
+      'A launch builds awareness over time. Exposures in weeks 1–3 keep paying off for the rest of the flight.',
+      'Gen Z is hard to reach on linear TV. Check how much of the audience a channel can reach before you pay for it.',
+      'This KPI is awareness, so the last-click dashboard will tell you almost nothing useful.',
+    ],
   },
   {
     id: 'hearthside', client: 'Hearthside Mattress', emoji: '🛏️', product: 'a bed-in-a-box brand going into Black Friday',
@@ -154,6 +194,17 @@ export const BRIEFS: Brief[] = [
     demand: [0.8, 0.8, 0.9, 1, 1.2, 1.6, 2.2, 1.4], moment: 'Black Friday is week 7. Demand more than doubles.',
     stakeholder: 'The CFO',
     ask: { quote: '"I read that CPMs are a scam. Keep the blended CPM under $18."', rule: 'Blended CPM under $18', check: (p) => blendedCpm(p) < 18 },
+    weekLabels: { 5: 'Cyber', 6: 'Black Fri', 7: 'Holiday' },
+    lastYear: {
+      plan: '70% paid search, 30% paid social, spread evenly over 8 weeks.',
+      dashboard: 'Search showed a 9x ROAS. The team called it the best channel by a mile.',
+      reality: "Search hit its ceiling by week 2: there just weren't more mattress searches to buy. Incremental sales were flat.",
+    },
+    notes: [
+      'Search can only capture demand that exists. Brand channels grow the number of people searching.',
+      'Demand more than doubles in Black Friday week. Money spent in early October works much less hard.',
+      "Watch the CFO's CPM cap. TV and CTV are expensive per thousand, so balance them with cheaper reach.",
+    ],
   },
   {
     id: 'ledgerly', client: 'Ledgerly', emoji: '📒', product: 'accounting software for 50–500 person companies',
@@ -162,6 +213,17 @@ export const BRIEFS: Brief[] = [
     demand: [1, 1, 1, 1, 1.1, 1.2, 1.4, 1.5], moment: 'Fiscal year-end budgeting peaks in weeks 7–8.',
     stakeholder: 'The VP of Sales',
     ask: { quote: '"My reps only trust LinkedIn leads."', rule: 'LinkedIn ≥ 25% of budget', check: (p) => share(p, ['linkedin']) >= 0.25 },
+    weekLabels: { 6: 'FY end', 7: 'Budgets' },
+    lastYear: {
+      plan: '100% LinkedIn, always-on.',
+      dashboard: 'Cost per lead looked fine. Reps complained the same 40,000 people saw every ad.',
+      reality: 'Frequency hit 20+. LinkedIn wore out halfway through and cost per demo doubled.',
+    },
+    notes: [
+      'B2B audiences are small. Reach wears out fast, so rotate channels instead of hammering one.',
+      "Finance leaders also watch online video, listen to podcasts and search. LinkedIn isn't the only place they are.",
+      'Budgets get decided in weeks 7–8. Being remembered then matters most.',
+    ],
   },
   {
     id: 'brightside', client: 'Brightside Dental Plans', emoji: '🦷', product: 'dental insurance for seniors during open enrollment',
@@ -170,6 +232,17 @@ export const BRIEFS: Brief[] = [
     demand: [0.7, 0.7, 0.8, 1, 1.4, 1.6, 1.6, 1.3], moment: 'Open enrollment runs weeks 5–8.',
     stakeholder: 'The CMO',
     ask: { quote: '"My mom watches TV. Everyone\'s mom watches TV."', rule: 'Linear TV ≥ 30% of budget', check: (p) => share(p, ['tv']) >= 0.3 },
+    weekLabels: { 4: 'Enroll opens', 7: 'Deadline' },
+    lastYear: {
+      plan: 'TV in weeks 1–4, then nothing during enrollment.',
+      dashboard: "TV looked like it 'didn't work': the dashboard credited almost nothing to it.",
+      reality: 'Awareness peaked before enrollment opened and had faded by the time people were choosing a plan.',
+    },
+    notes: [
+      'Adults 60+ are the easiest audience for linear TV, and hard to reach on LinkedIn or retail media.',
+      'Awareness fades about 20% a week without new exposures. Time your brand spend for when people decide.',
+      "Open enrollment runs weeks 5–8. That's when searches for dental plans spike.",
+    ],
   },
   {
     id: 'volt', client: 'Volt Kicks', emoji: '👟', product: 'a limited running shoe drop',
@@ -178,6 +251,17 @@ export const BRIEFS: Brief[] = [
     demand: [0.6, 0.6, 0.7, 0.8, 0.9, 1.1, 2.4, 1.8], moment: 'The drop goes live in week 7.',
     stakeholder: 'The brand lead',
     ask: { quote: '"Hype is a feeling. We can\'t ever go quiet."', rule: 'No dark weeks: spend every week', check: (p) => weeklyTotals(p).every((w) => w > 0) },
+    weekLabels: { 6: 'Drop day', 7: 'Restock' },
+    lastYear: {
+      plan: 'Social and search, both burst into the drop week only.',
+      dashboard: 'Drop week sold out on the dashboard, then sales fell off a cliff.',
+      reality: 'Nobody knew the drop was coming, so there were few searches to capture. Most buyers were already fans.',
+    },
+    notes: [
+      'Hype builds before the drop. Awareness in weeks 4–6 turns into searches and sales in week 7.',
+      'The brand lead wants spend every week. Light always-on with a heavy burst satisfies both of you.',
+      'Gen Z: strong on social and online video, weak on TV.',
+    ],
   },
   {
     id: 'pine', client: 'Pine & Pour Coffee', emoji: '☕', product: 'a 40-store regional coffee chain launching a loyalty app',
@@ -186,6 +270,17 @@ export const BRIEFS: Brief[] = [
     demand: [1, 1, 1, 1, 1, 1, 1.1, 1.1], moment: 'No big moment. Steady demand.',
     stakeholder: 'The owner',
     ask: { quote: '"I want to see a billboard on my drive to work."', rule: 'Out-of-home ≥ 10% of budget', check: (p) => share(p, ['ooh']) >= 0.1 },
+    weekLabels: {},
+    lastYear: {
+      plan: 'Out-of-home only: 12 billboards for 8 weeks.',
+      dashboard: 'No dashboard at all. The owner loved the boards.',
+      reality: 'App sign-ups barely moved. Billboards build fame, but nothing told people to download the app.',
+    },
+    notes: [
+      'A small, local audience: 3 million people. Every channel will wear out faster than you expect.',
+      "Demand is steady, so there's no big moment to burst into. Pace yourself.",
+      'Search, social and retail drive action. Out-of-home and audio make people familiar with you first.',
+    ],
   },
   {
     id: 'northwind', client: 'Northwind Motors', emoji: '🚙', product: 'a new electric SUV',
@@ -194,6 +289,17 @@ export const BRIEFS: Brief[] = [
     demand: [1.2, 1.1, 1, 1, 1, 1, 1.1, 1.2], moment: 'Reveal in week 1, dealer weekend in week 8.',
     stakeholder: 'The CMO',
     ask: { quote: '"It\'s a car launch. It needs to be on TV."', rule: 'Linear TV + CTV ≥ 40% of budget', check: (p) => share(p, ['tv', 'ctv']) >= 0.4 },
+    weekLabels: { 0: 'Reveal', 7: 'Dealer wknd' },
+    lastYear: {
+      plan: 'TV and CTV only, all in the reveal week.',
+      dashboard: 'Huge reach in week 1. Nothing on the dashboard.',
+      reality: 'Awareness spiked and then decayed for seven weeks. Few people remembered it by dealer weekend.',
+    },
+    notes: [
+      'This KPI averages awareness across the whole flight. A single spike decays fast.',
+      'With $3M, TV minimums are easy to meet. Smaller channels need real money per week to matter.',
+      'Adults 30–64 are well covered by TV, CTV and online video. Combining them reaches people the others miss.',
+    ],
   },
   {
     id: 'crunchwell', client: 'Crunchwell Snacks', emoji: '🥨', product: 'a better-for-you pretzel getting into a national grocer',
@@ -202,6 +308,17 @@ export const BRIEFS: Brief[] = [
     demand: [0.9, 0.9, 1, 1.2, 1.4, 1.2, 1, 0.9], moment: 'Back-to-school stock-up peaks week 5.',
     stakeholder: 'The grocer',
     ask: { quote: '"Our co-op deal needs retail media in the mix."', rule: 'Retail media ≥ 20% of budget', check: (p) => share(p, ['retail']) >= 0.2 },
+    weekLabels: { 3: 'B2S', 4: 'Stock-up', 5: 'B2S' },
+    lastYear: {
+      plan: '90% retail media, always-on.',
+      dashboard: 'Retail media showed an 8x ROAS. The grocer was thrilled.',
+      reality: 'Most of those buyers were already loyal shoppers. Incremental sales were a fraction of what the dashboard said.',
+    },
+    notes: [
+      'Retail media gets credit for shoppers who were going to buy anyway. Treat its ROAS with suspicion.',
+      'Parents of young kids: strong on social, CTV and online video. Check reach before you pick.',
+      'Back-to-school stock-up peaks in week 5. Build awareness before it, then convert during it.',
+    ],
   },
 ];
 
