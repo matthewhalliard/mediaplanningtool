@@ -185,12 +185,12 @@
 
     <!-- ============================================================ RUN -->
     <section v-else-if="stage === 'run'" class="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4 sm:p-6 relative">
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-        <div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-primary-600 dark:text-primary-400">Campaign live · {{ brief.client }}</p>
+      <div class="flex items-start justify-between gap-3 mb-4">
+        <div class="min-w-0">
+          <p class="text-xs font-semibold uppercase tracking-wider text-primary-600 dark:text-primary-400 truncate">Campaign live · {{ brief.client }}</p>
           <h3 class="text-2xl font-semibold tabular-nums">Week {{ Math.min(run.week + (run.week < WEEKS ? 1 : 0), WEEKS) }} of {{ WEEKS }}</h3>
         </div>
-        <button type="button" class="btn-ghost" :disabled="!!pendingEvent" @click="skipToEnd()">Skip to the end ⏭</button>
+        <button type="button" class="btn-ghost shrink-0" :disabled="!!pendingEvent" @click="skipToEnd()">Skip ⏭</button>
       </div>
 
       <div class="h-2 rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden mb-6">
@@ -198,7 +198,7 @@
       </div>
 
       <p class="text-xs text-gray-500 dark:text-gray-400 mb-2">Platform dashboard (last-click attribution)</p>
-      <div class="grid grid-cols-2 md:grid-cols-5 gap-3 mb-6">
+      <div class="grid grid-cols-3 md:grid-cols-5 gap-2 sm:gap-3 mb-6">
         <div class="tile"><span class="tile-label">Spend</span><span class="tile-value">{{ usd(liveTotals.spend) }}</span></div>
         <div class="tile"><span class="tile-label">Impressions</span><span class="tile-value">{{ compact(liveTotals.impressions) }}</span></div>
         <div class="tile"><span class="tile-label">Reach</span><span class="tile-value">{{ liveTotals.reachPct.toFixed(0) }}%</span></div>
@@ -207,7 +207,7 @@
       </div>
 
       <!-- Weekly chart -->
-      <div class="grid grid-cols-8 gap-2 items-end h-40 mb-2" aria-hidden="true">
+      <div class="grid grid-cols-8 gap-1.5 sm:gap-2 items-end h-28 sm:h-40 mb-2" aria-hidden="true">
         <div v-for="w in WEEKS" :key="w" class="h-full flex flex-col justify-end items-center gap-1">
           <div
             class="w-full rounded-t-md transition-all duration-500"
@@ -216,7 +216,7 @@
           ></div>
         </div>
       </div>
-      <div class="grid grid-cols-8 gap-2 text-center text-[11px] text-gray-500 dark:text-gray-400 mb-2">
+      <div class="grid grid-cols-8 gap-1.5 sm:gap-2 text-center text-[11px] text-gray-500 dark:text-gray-400 mb-2">
         <span v-for="w in WEEKS" :key="w">W{{ w }}</span>
       </div>
       <p class="text-xs text-gray-500 dark:text-gray-400">{{ capitalize(brief.unit) }} the dashboard credits each week.</p>
@@ -228,15 +228,15 @@
       </ul>
 
       <!-- Event modal -->
-      <div v-if="pendingEvent" class="fixed inset-0 z-50 bg-gray-900/50 backdrop-blur-[2px] flex items-center justify-center p-4" role="dialog" aria-modal="true" :aria-labelledby="'ev-title'">
-        <div class="w-full max-w-lg rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-xl p-5 sm:p-6">
+      <div v-if="pendingEvent" class="fixed inset-0 z-50 overflow-y-auto bg-gray-900/50 backdrop-blur-[2px] flex items-center justify-center p-4" role="dialog" aria-modal="true" :aria-labelledby="'ev-title'">
+        <div class="w-full max-w-lg max-h-[calc(100dvh-2rem)] overflow-y-auto rounded-2xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-xl p-4 sm:p-6">
           <p class="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-1">Week {{ pendingEvent.week + 1 }} · Something happened</p>
           <h4 id="ev-title" class="text-xl font-semibold mb-2"><span aria-hidden="true">{{ pendingEvent.emoji }}</span> {{ pendingEvent.title }}</h4>
-          <p class="text-gray-600 dark:text-gray-300 mb-5">{{ pendingEvent.body }}</p>
+          <p class="text-gray-600 dark:text-gray-300 mb-4 sm:mb-5">{{ pendingEvent.body }}</p>
           <div class="space-y-2">
             <button
               v-for="(c, i) in pendingEvent.choices" :key="i" type="button"
-              class="w-full text-left rounded-xl border border-gray-200 dark:border-gray-600 p-3 hover:border-primary-500 hover:bg-primary-50 dark:hover:bg-primary-950/40 transition-colors"
+              class="w-full text-left rounded-xl border border-gray-200 dark:border-gray-600 p-2.5 sm:p-3 hover:border-primary-500 hover:bg-primary-50 dark:hover:bg-primary-950/40 transition-colors"
               @click="choose(c)"
             >
               <span class="font-medium block">{{ c.label }}</span>
@@ -719,8 +719,9 @@ function retry() {
 :global(.dark) .btn-secondary { background: var(--color-gray-800); border-color: var(--color-gray-600); color: var(--color-gray-100); }
 :global(.dark) .btn-ghost { color: var(--color-gray-300); }
 :global(.dark) .btn-ghost:hover:not(:disabled) { background: var(--color-gray-700); }
-.tile { display: flex; flex-direction: column; gap: 0.15rem; border-radius: 0.75rem; padding: 0.75rem; background: var(--color-gray-50); }
+.tile { display: flex; flex-direction: column; gap: 0.15rem; border-radius: 0.75rem; padding: 0.6rem 0.7rem; min-width: 0; background: var(--color-gray-50); }
 :global(.dark) .tile { background: rgb(17 24 39 / 0.5); }
-.tile-label { font-size: 0.75rem; color: var(--color-gray-500); }
-.tile-value { font-size: 1.25rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tile-label { font-size: 0.7rem; color: var(--color-gray-500); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tile-value { font-size: 1.05rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) { .tile-value { font-size: 1.25rem; } .tile-label { font-size: 0.75rem; } }
 </style>
