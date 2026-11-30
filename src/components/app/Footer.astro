@@ -1,6 +1,8 @@
 ---
 import AppLogo from "./Logo.astro";
+import { getCollection } from "astro:content";
 
+const listingCount = (await getCollection("directory")).length;
 
 const navigation = [
   {
@@ -15,10 +17,10 @@ const navigation = [
   {
     title: "Compare Tools",
     links: [
-      { title: "Bionic vs. Halliard", link: "https://www.halliardmedia.com/compare/bionic?utm_source=mediaplanningtool&utm_medium=referral&utm_campaign=directory&utm_content=footer" },
+      { title: "Trade Desk alternatives", link: "/the-trade-desk/alternatives" },
       { title: "Mediaocean", link: "/mediaocean" },
       { title: "Camphouse", link: "/camphouse" },
-      { title: "All 54 Tools", link: "/" },
+      { title: `All ${listingCount} Tools`, link: "/" },
     ],
   },
   {

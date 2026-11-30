@@ -227,6 +227,6 @@ If you're building or rebuilding a media planning tech stack, start with the bas
 3. **Programmatic activation third**: The Trade Desk, Equativ, or Google DV360 depending on inventory priorities and independence preferences.
 4. **Measurement always**: Nielsen, Comscore, or Keen for cross-channel attribution and MMM.
 
-For a full directory of 47+ media planning tools with detailed feature breakdowns, reviews, and comparison guides, visit [MediaPlanningTool.com](/).
+For the full directory of media planning tools, with feature breakdowns, pricing and comparison guides, visit [MediaPlanningTool.com](/).
 
 For agency-side media planning support and strategic counsel, see [Halliard Media](https://www.halliardmedia.com/?utm_source=mediaplanningtool&utm_medium=referral&utm_campaign=directory&utm_content=blog).
