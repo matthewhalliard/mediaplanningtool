@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "@layouts/BaseLayout.astro";
 import AppShell from "@components/app/AppShell.astro";
 import CalculatorTool from "@components/pseo/CalculatorTool.vue";
+import ReachPlanner from "@components/pseo/ReachPlanner.vue";
 import SharedCTA from "@components/pseo/SharedCTA.astro";
 import { halliardUrl } from "@lib/halliard";
 import { inlineMarkdownToHtml, stripInlineMarkdown, slugToTitle } from "@util/inlineMarkdown";
@@ -94,6 +95,19 @@ const jsonLd = [
           <div class="rounded-xl border border-primary-200 bg-primary-50 dark:border-primary-800 dark:bg-primary-900/20 p-6 mb-2">
             <p class="text-sm font-medium uppercase tracking-wide text-primary-700 dark:text-primary-300 mb-2">Quick answer</p>
             <p class="text-lg text-gray-900 dark:text-gray-100 leading-relaxed" set:html={inlineMarkdownToHtml(data.content.quick_answer)} />
+          </div>
+        )}
+
+        <!-- Multi-channel planner: budgets per channel, combined and effective reach -->
+        {data.tool_config.planner && (
+          <div class="mt-6">
+            <ReachPlanner
+              title={data.tool_config.planner.title}
+              intro={data.tool_config.planner.intro}
+              universe={data.tool_config.planner.universe}
+              channels={data.tool_config.planner.channels}
+              client:visible
+            />
           </div>
         )}
 

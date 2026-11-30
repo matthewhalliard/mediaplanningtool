@@ -4,14 +4,15 @@
     "channel": "linear-tv"
   },
   "seo": {
-    "title": "Reach and Frequency Calculator: Reach, Frequency and Impressions (Free)",
-    "description": "Free reach and frequency calculator. Estimate unique reach and average frequency from impressions and audience size, or the impressions you need to hit a reach goal. Includes effective frequency guidance.",
+    "title": "Reach and Frequency Calculator: 3+ Effective Reach and Multi-Channel (Free)",
+    "description": "Free reach and frequency calculator. Estimate reach and average frequency from impressions, see effective reach at 3+, and combine reach across TV, CTV, video and social budgets with overlap removed.",
     "keywords": [
       "reach and frequency calculator",
+      "effective reach calculator",
+      "3+ reach",
+      "combined reach across channels",
       "reach frequency formula",
-      "unique reach calculator",
-      "average frequency calculator",
-      "effective frequency"
+      "average frequency calculator"
     ],
     "slug": "reach-and-frequency-calculator"
   },
@@ -149,15 +150,52 @@
       "y_label": "Estimated reach",
       "y_format": "percentage",
       "caption": "Each extra impression reaches fewer new people, which is why reach flattens while frequency keeps climbing."
+    },
+    "planner": {
+      "title": "Plan reach across channels",
+      "intro": "Enter a budget and CPM for each channel. The planner removes the overlap between channels and shows combined reach, effective reach at your frequency threshold, and how many times people actually see the ad.",
+      "universe": 5000000,
+      "channels": [
+        {
+          "name": "Connected TV",
+          "budget": 50000,
+          "cpm": 30,
+          "ceiling": 70
+        },
+        {
+          "name": "Online video",
+          "budget": 30000,
+          "cpm": 12,
+          "ceiling": 85
+        },
+        {
+          "name": "Paid social",
+          "budget": 20000,
+          "cpm": 8,
+          "ceiling": 75
+        }
+      ]
     }
   },
   "content": {
     "intro": "Reach and frequency are the foundational currency of awareness-driven media planning. Reach is the percentage of your audience universe exposed to the campaign at least once; frequency is how often each reached person sees the ad. Impressions alone can't tell you either — 10 million impressions could mean 10 million people seeing one ad or 1 million people seeing ten. This calculator models unique reach and lets you experiment with frequency caps to find the right balance.",
-    "how_it_works": "The calculator uses the standard planning estimate that assumes impressions land at random across the audience: **Reach % = 100 × (1 − e^(−impressions ÷ universe))**. Average frequency is **impressions ÷ people reached**. For example, 10,000,000 impressions against a 5,000,000-person universe is 2 impressions per person on average, which reaches about 86% of the audience (4.3 million people) at an average frequency of about 2.3. Reach rises fast at first and then flattens, because each extra impression is more likely to land on someone who has already seen the ad. Real campaigns usually reach a little less than this, because ads concentrate on heavy media users; measured reach curves from your platform or a measurement partner will be more precise. To plan backwards, **impressions needed = −universe × ln(1 − target reach)**: reaching 60% of a 5 million audience takes about 4.6 million impressions.",
+    "how_it_works": "The calculator uses the standard planning estimate that assumes impressions land at random across the audience: **Reach % = 100 × (1 − e^(−impressions ÷ universe))**. Average frequency is **impressions ÷ people reached**. For example, 10,000,000 impressions against a 5,000,000-person universe is 2 impressions per person on average, which reaches about 86% of the audience at an average frequency of about 2.3. Reach rises fast at first and then flattens, because each extra impression is more likely to land on someone who has already seen the ad. To plan backwards, **impressions needed = −universe × ln(1 − target reach)**: reaching 60% of a 5 million audience takes about 4.6 million impressions. The multi-channel planner goes further. For each channel it works out impressions from **budget ÷ CPM × 1,000**, spreads them at random across the share of the audience that channel can reach, and counts how many people see the ad 0, 1, 2, 3 or more times (a Poisson distribution). It then combines channels assuming they overlap at random, which gives **combined reach = 1 − (1 − reach₁) × (1 − reach₂) × …**, the Sainsbury formula used in cross-media planning. Worked example (the planner's default): $50,000 of CTV at a $30 CPM, $30,000 of online video at $12 and $20,000 of paid social at $8, against 5 million people. That is 6.7 million impressions and 133 GRPs. Each channel alone reaches 27–38%, and added up they would be 101%, but because audiences overlap the combined reach is **71%** at an average frequency of 1.9. Only **16%** of the audience sees the ad 3 or more times, which is why a plan can look strong on reach and still miss its effective frequency goal. Real campaigns usually reach a little less than these estimates, because ads concentrate on heavy media users and channels overlap more than at random; measured reach curves from your platforms or a measurement partner will be more precise.",
     "faq": [
       {
         "question": "How do you calculate reach and frequency?",
         "answer": "Estimate reach from impressions and audience size with **reach % = 100 × (1 − e^(−impressions ÷ audience))**, then **frequency = impressions ÷ people reached**. 3 million impressions against a 1 million audience reach about 95% of it at a frequency of about 3.2."
+      },
+      {
+        "question": "What does 3+ reach mean?",
+        "answer": "3+ reach (also called effective reach at 3+) is the share of your audience that sees the ad **at least three times**. It matters because one exposure rarely changes what people remember or do; 3 is the classic awareness threshold. A plan can show 71% reach (1+) but only 16% at 3+: most people saw the ad once or twice. Use the planner above to see reach at every level from 1+ to 10+."
+      },
+      {
+        "question": "How do you combine reach across channels?",
+        "answer": "You can't add reach across channels, because some people see more than one. The standard estimate assumes channels overlap at random: **combined reach = 1 − (1 − reach A) × (1 − reach B) × …**. CTV at 27%, online video at 38% and social at 37% combine to about 71%, not 101%. This is known as the Sainsbury formula."
+      },
+      {
+        "question": "What is a frequency distribution?",
+        "answer": "A frequency distribution shows how many people saw the ad once, twice, three times and so on. Average frequency hides this: an average of 2 can mean everyone saw it twice, or a few heavy viewers saw it ten times while most saw it once. The bar chart in the planner shows the distribution for your plan."
       },
       {
         "question": "Why can't reach go above 100%?",

@@ -158,6 +158,30 @@ export const freeToolSchema = z.object({
         caption: z.string().optional(),
       })
       .optional(),
+    /**
+     * Optional multi-channel reach planner shown under the calculator
+     * (ReachPlanner.vue). Each channel is a budget and CPM, plus the share of
+     * the audience that channel can reach at all. The planner works out each
+     * channel's reach, the combined reach, effective reach (1+, 2+, 3+…) and
+     * the frequency distribution.
+     */
+    planner: z
+      .object({
+        title: z.string(),
+        intro: z.string().optional(),
+        universe: z.number().positive(),
+        channels: z
+          .array(
+            z.object({
+              name: z.string(),
+              budget: z.number().nonnegative(),
+              cpm: z.number().positive(),
+              ceiling: z.number().min(1).max(100),
+            })
+          )
+          .min(1),
+      })
+      .optional(),
   }),
   content: z.object({
     intro: z.string(),
