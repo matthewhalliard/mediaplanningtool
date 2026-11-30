@@ -37,6 +37,10 @@ export interface Channel {
   wear: number;
   /** Share of each audience the channel can reach at all. */
   fit: Record<AudienceKey, number>;
+  /** Funnel roles the channel is naturally good at. */
+  goodRoles: Role[];
+  /** Word-of-mouth / social chatter generated per effective impression. */
+  buzz: number;
   /** Directory listings that do this for real. */
   tools: { name: string; href: string }[];
 }
@@ -45,54 +49,63 @@ export const CHANNELS: Channel[] = [
   {
     key: 'tv', wear: 10, name: 'Linear TV', emoji: '📺', blurb: 'Huge reach, big minimums, hard to track.',
     cpm: 30, minWeekly: 60_000, aw: 1.5, cv: 0.12, incrementality: 1, ownCredit: 0.05, stealCredit: 0,
+    goodRoles: ['awareness'], buzz: 0.5,
     fit: { genz: 0.25, parents: 0.6, b2b: 0.45, over55: 0.9, adults: 0.7 },
     tools: [{ name: 'Nielsen', href: '/nielsen-media-impact' }, { name: 'SQAD', href: '/sqad' }],
   },
   {
     key: 'ctv', wear: 9, name: 'Connected TV', emoji: '🛋️', blurb: 'TV-grade attention with digital targeting.',
     cpm: 35, minWeekly: 20_000, aw: 1.35, cv: 0.2, incrementality: 1, ownCredit: 0.1, stealCredit: 0,
+    goodRoles: ['awareness', 'consideration'], buzz: 0.3,
     fit: { genz: 0.65, parents: 0.75, b2b: 0.6, over55: 0.55, adults: 0.7 },
     tools: [{ name: 'Madhive', href: '/madhive' }, { name: 'The Trade Desk', href: '/the-trade-desk' }],
   },
   {
     key: 'olv', wear: 7, name: 'Online video', emoji: '▶️', blurb: 'Pre-roll at scale. Cheaper than TV, skippable.',
     cpm: 14, minWeekly: 5_000, aw: 0.7, cv: 0.18, incrementality: 1, ownCredit: 0.15, stealCredit: 0,
+    goodRoles: ['awareness', 'consideration'], buzz: 0.4,
     fit: { genz: 0.85, parents: 0.75, b2b: 0.6, over55: 0.6, adults: 0.75 },
     tools: [{ name: 'Google DV360', href: '/google-dv360' }, { name: 'StackAdapt', href: '/stackadapt' }],
   },
   {
     key: 'social', wear: 4, name: 'Paid social', emoji: '📱', blurb: 'Cheap reach, strong response, fatigues fast.',
     cpm: 9, minWeekly: 2_000, aw: 0.25, cv: 0.3, incrementality: 0.7, ownCredit: 0.85, stealCredit: 0.1,
+    goodRoles: ['consideration', 'conversion'], buzz: 0.9,
     fit: { genz: 0.9, parents: 0.8, b2b: 0.5, over55: 0.6, adults: 0.8 },
     tools: [{ name: 'Meta Business Manager', href: '/meta-business-manager' }, { name: 'TikTok Ads Manager', href: '/tiktok-ads-manager' }],
   },
   {
     key: 'search', wear: 20, name: 'Paid search', emoji: '🔍', blurb: 'Captures demand. Cannot create it.',
     cpm: 45, minWeekly: 1_000, aw: 0.15, cv: 9, incrementality: 0.35, ownCredit: 1, stealCredit: 0.35,
+    goodRoles: ['conversion'], buzz: 0,
     fit: { genz: 0.5, parents: 0.5, b2b: 0.5, over55: 0.5, adults: 0.5 },
     tools: [{ name: 'Adobe Advertising', href: '/adobe-advertising-cloud' }, { name: 'Pixis', href: '/pixis' }],
   },
   {
     key: 'audio', wear: 8, name: 'Podcast & audio', emoji: '🎧', blurb: 'Trusted voices, loyal listeners, modest scale.',
     cpm: 22, minWeekly: 8_000, aw: 0.95, cv: 0.2, incrementality: 1, ownCredit: 0.05, stealCredit: 0,
+    goodRoles: ['awareness', 'consideration'], buzz: 0.5,
     fit: { genz: 0.55, parents: 0.5, b2b: 0.6, over55: 0.35, adults: 0.5 },
     tools: [{ name: 'Nexxen', href: '/nexxen' }],
   },
   {
     key: 'ooh', wear: 10, name: 'Out-of-home', emoji: '🪧', blurb: 'Billboards and screens. Fame, not clicks.',
     cpm: 6, minWeekly: 15_000, aw: 0.3, cv: 0.06, incrementality: 1, ownCredit: 0, stealCredit: 0,
+    goodRoles: ['awareness'], buzz: 0.7,
     fit: { genz: 0.6, parents: 0.55, b2b: 0.55, over55: 0.5, adults: 0.6 },
     tools: [{ name: 'Vistar Media', href: '/vistar-media' }, { name: 'Hivestack', href: '/hivestack' }, { name: 'Geopath', href: '/geopath' }],
   },
   {
     key: 'retail', wear: 6, name: 'Retail media', emoji: '🛒', blurb: 'Ads at the shelf. Great ROAS, partly organic.',
     cpm: 15, minWeekly: 5_000, aw: 0.3, cv: 0.7, incrementality: 0.45, ownCredit: 0.95, stealCredit: 0.1,
+    goodRoles: ['conversion'], buzz: 0.05,
     fit: { genz: 0.4, parents: 0.75, b2b: 0.12, over55: 0.6, adults: 0.55 },
     tools: [{ name: 'Amazon DSP', href: '/amazon-dsp' }, { name: 'Criteo', href: '/criteo' }, { name: 'CommerceIQ', href: '/commerceiq' }],
   },
   {
     key: 'linkedin', wear: 5, name: 'LinkedIn', emoji: '💼', blurb: 'Job-title targeting at a job-title price.',
     cpm: 38, minWeekly: 3_000, aw: 0.7, cv: 0.9, incrementality: 0.8, ownCredit: 0.7, stealCredit: 0.05,
+    goodRoles: ['consideration', 'conversion'], buzz: 0.35,
     fit: { genz: 0.12, parents: 0.2, b2b: 0.75, over55: 0.12, adults: 0.22 },
     tools: [{ name: 'LinkedIn Campaign Manager', href: '/linkedin-campaign-manager' }],
   },
@@ -122,6 +135,159 @@ export function channelRatings(ch: Channel) {
 }
 
 export const CHANNEL_BY_KEY = Object.fromEntries(CHANNELS.map((c) => [c.key, c])) as Record<ChannelKey, Channel>;
+
+// ---------------------------------------------------------------- strategy & tactics
+//
+// Every choice below is a set of multipliers on the channel's base numbers.
+// The hints shown to players describe these multipliers honestly.
+
+export type Role = 'awareness' | 'consideration' | 'conversion';
+export interface RoleDef { key: Role; name: string; blurb: string; cpm: number; aw: number; cv: number; buzz: number }
+export const ROLES: RoleDef[] = [
+  { key: 'awareness', name: 'Awareness', blurb: 'Buy for reach. Cheaper impressions, builds the brand, weak on direct response.', cpm: 0.9, aw: 1.2, cv: 0.7, buzz: 1 },
+  { key: 'consideration', name: 'Consideration', blurb: 'Buy for engagement. Balanced, and the best at getting people talking.', cpm: 1, aw: 1, cv: 1, buzz: 1.3 },
+  { key: 'conversion', name: 'Conversion', blurb: 'Buy for action. Pricier, tighter targeting, strong response, little brand effect.', cpm: 1.25, aw: 0.6, cv: 1.5, buzz: 0.7 },
+];
+export const ROLE_BY_KEY = Object.fromEntries(ROLES.map((r) => [r.key, r])) as Record<Role, RoleDef>;
+
+export interface Property {
+  id: string; name: string; blurb: string;
+  cpm: number; aw: number; cv: number; buzz: number;
+  /** Multiplies the share of the audience the property can reach. */
+  fit?: Partial<Record<AudienceKey, number>>;
+  /** Multiplies how incremental its conversions are. */
+  incr?: number;
+}
+const P = (id: string, name: string, blurb: string, m: Partial<Omit<Property, 'id' | 'name' | 'blurb'>> = {}): Property =>
+  ({ id, name, blurb, cpm: 1, aw: 1, cv: 1, buzz: 1, ...m });
+
+export const PROPERTIES: Record<ChannelKey, Property[]> = {
+  tv: [
+    P('networks', 'Broadcast networks', 'Big shows, big audiences, premium prices.', { cpm: 1.25, aw: 1.2 }),
+    P('cable', 'Cable & syndication', 'Cheaper spots, lighter attention.', { cpm: 0.75, aw: 0.85 }),
+    P('sports', 'Live sports', 'Expensive, watched live, talked about.', { cpm: 1.5, aw: 1.3, buzz: 1.8, fit: { genz: 1.3, b2b: 1.2, over55: 0.85 } }),
+  ],
+  ctv: [
+    P('premium', 'Premium streamers', 'Top apps, full screen, no skipping.', { cpm: 1.15, aw: 1.15 }),
+    P('fast', 'Free ad-supported channels', 'Cheap and broad. Skews older.', { cpm: 0.7, aw: 0.85, fit: { over55: 1.2, genz: 0.85 } }),
+    P('shoppable', 'Shoppable CTV', 'Scan-to-buy ads. Drives action.', { cpm: 1.1, aw: 0.9, cv: 1.5 }),
+  ],
+  olv: [
+    P('youtube', 'YouTube', 'Huge scale, skippable.', { fit: { genz: 1.1 } }),
+    P('open', 'Open exchange', 'The cheapest video, on lower-quality sites.', { cpm: 0.7, aw: 0.75, cv: 0.8 }),
+    P('creators', 'Creator integrations', 'Creators make the ad. Pricey, trusted, shareable.', { cpm: 1.4, aw: 1.1, cv: 1.1, buzz: 2, fit: { genz: 1.15, over55: 0.7 } }),
+  ],
+  social: [
+    P('meta', 'Facebook & Instagram', 'Reaches nearly everyone. Strong for parents and over-55s.', { fit: { parents: 1.1, over55: 1.15, genz: 0.85 } }),
+    P('tiktok', 'TikTok', 'Young, fast, and built for buzz.', { cpm: 0.9, buzz: 1.8, fit: { genz: 1.15, over55: 0.5, parents: 0.9, b2b: 0.6 } }),
+    P('creators', 'Paid creator posts', 'Influencers post for you. Expensive, very shareable.', { cpm: 1.5, aw: 1.1, cv: 1.1, buzz: 2.2, fit: { b2b: 0.6 } }),
+  ],
+  search: [
+    P('brand', 'Brand terms', 'Cheap clicks from people already looking for you. Mostly not incremental.', { cpm: 0.6, cv: 1.2, aw: 0.5, incr: 0.5 }),
+    P('generic', 'Category terms', 'People shopping the category. Costlier, far more incremental.', { cpm: 1.4, cv: 0.9, incr: 1.6 }),
+    P('conquest', 'Competitor terms', 'Steal shoppers from rivals. Expensive, very incremental.', { cpm: 1.6, cv: 0.8, incr: 1.9, buzz: 0.5 }),
+  ],
+  audio: [
+    P('hostread', 'Host-read podcasts', 'The host vouches for you. Trusted and memorable.', { cpm: 1.3, aw: 1.2, cv: 1.3, buzz: 1.5 }),
+    P('streaming', 'Streaming audio', 'Music and radio streams. Cheaper, background listening.', { cpm: 0.8, aw: 0.9 }),
+  ],
+  ooh: [
+    P('billboards', 'Roadside billboards', 'Classic scale. Great for drivers.', { fit: { over55: 1.1, genz: 0.85 } }),
+    P('transit', 'Transit & digital screens', 'Stations, malls, elevators. Urban and younger.', { cpm: 1.2, aw: 1.05, fit: { genz: 1.2, b2b: 1.15, over55: 0.7 } }),
+    P('stunt', 'Spectacular / stunt', 'One huge placement people photograph. Very expensive.', { cpm: 2.5, aw: 1.3, buzz: 3 }),
+  ],
+  retail: [
+    P('onsite', 'Onsite search ads', "Top of the retailer's search results.", { cv: 1.2, incr: 0.9 }),
+    P('offsite', 'Offsite retail audiences', 'Retailer shopper data, used across the web.', { cpm: 0.8, aw: 1.4, cv: 0.8, incr: 1.4 }),
+  ],
+  linkedin: [
+    P('sponsored', 'Sponsored content', 'Ads in the feed, targeted by job title.'),
+    P('leadgen', 'Lead gen forms', 'One-tap forms. More leads, less brand.', { cpm: 1.2, cv: 1.5, aw: 0.7 }),
+    P('thought', 'Thought leadership', "Promote your execs' posts. Builds credibility and chatter.", { cpm: 0.9, aw: 1.3, cv: 0.8, buzz: 1.5 }),
+  ],
+};
+
+export type DaypartKey = 'prime' | 'balanced' | 'fringe';
+export interface Daypart { key: DaypartKey; name: string; blurb: string; cpm: number; aw: number; cv: number; bestFor: AudienceKey[] }
+export const DAYPARTS: Daypart[] = [
+  { key: 'prime', name: 'Prime / drive time', blurb: 'Evenings and commutes. Pricey, high attention. Best for working adults and parents.', cpm: 1.35, aw: 1.2, cv: 1.1, bestFor: ['parents', 'adults', 'b2b'] },
+  { key: 'balanced', name: 'Balanced rotation', blurb: 'Spread across the day. Average price, average attention.', cpm: 1, aw: 1, cv: 1, bestFor: [] },
+  { key: 'fringe', name: 'Daytime & late night', blurb: 'Cheap slots. Daytime suits retirees; late night suits Gen Z.', cpm: 0.65, aw: 0.8, cv: 0.85, bestFor: ['over55', 'genz'] },
+];
+export const DAYPART_BY_KEY = Object.fromEntries(DAYPARTS.map((d) => [d.key, d])) as Record<DaypartKey, Daypart>;
+/** Channels bought by time of day. */
+export const DAYPART_CHANNELS: ChannelKey[] = ['tv', 'ctv', 'audio'];
+
+export type MessageKey = 'story' | 'product' | 'offer' | 'proof' | 'launch';
+export interface Message { key: MessageKey; name: string; blurb: string; aw: number; cv: number; buzz: number; bestRole: Role; bestChannels: ChannelKey[] }
+export const MESSAGES: Message[] = [
+  { key: 'story', name: 'Brand story', blurb: 'Emotional and memorable. Builds the brand; sells slowly.', aw: 1.25, cv: 0.8, buzz: 1.1, bestRole: 'awareness', bestChannels: ['tv', 'ctv', 'olv'] },
+  { key: 'product', name: 'Product benefits', blurb: "What it does and why it's better. A solid all-rounder.", aw: 1.05, cv: 1.1, buzz: 0.9, bestRole: 'consideration', bestChannels: ['olv', 'audio', 'linkedin'] },
+  { key: 'offer', name: 'Offer / promo', blurb: 'A reason to buy now. Strong response, weak brand.', aw: 0.7, cv: 1.4, buzz: 0.8, bestRole: 'conversion', bestChannels: ['search', 'retail', 'social'] },
+  { key: 'proof', name: 'Reviews & UGC', blurb: 'Real customers vouch for you. Shareable and convincing.', aw: 0.95, cv: 1.15, buzz: 1.5, bestRole: 'consideration', bestChannels: ['social', 'audio', 'olv'] },
+  { key: 'launch', name: 'Launch news', blurb: 'Big news, big splash. Strong early, fades after week 3.', aw: 1.3, cv: 1, buzz: 1.4, bestRole: 'awareness', bestChannels: ['tv', 'ooh', 'social'] },
+];
+export const MESSAGE_BY_KEY = Object.fromEntries(MESSAGES.map((m) => [m.key, m])) as Record<MessageKey, Message>;
+
+export interface Tactic { role: Role; property: string; daypart: DaypartKey; message: MessageKey }
+export type Tactics = Partial<Record<ChannelKey, Tactic>>;
+
+const ROLE_DEFAULT_MESSAGE: Record<Role, MessageKey> = { awareness: 'story', consideration: 'product', conversion: 'offer' };
+export function defaultTactic(k: ChannelKey, role?: Role): Tactic {
+  const r = role ?? CHANNEL_BY_KEY[k].goodRoles[0];
+  return { role: r, property: PROPERTIES[k][0].id, daypart: 'balanced', message: ROLE_DEFAULT_MESSAGE[r] };
+}
+
+/** Multipliers a channel's tactic applies this week. */
+export function tacticEffect(k: ChannelKey, t: Tactic, aud: AudienceKey, week: number, distinctMessages: number) {
+  const ch = CHANNEL_BY_KEY[k];
+  const role = ROLE_BY_KEY[t.role];
+  const prop = PROPERTIES[k].find((p) => p.id === t.property) ?? PROPERTIES[k][0];
+  const dp = DAYPART_CHANNELS.includes(k) ? DAYPART_BY_KEY[t.daypart] : null;
+  const msg = MESSAGE_BY_KEY[t.message];
+  const roleFit = ch.goodRoles.includes(t.role) ? 1 : 0.8;
+  const msgRole = msg.bestRole === t.role ? 1.1 : 1;
+  const msgChan = msg.bestChannels.includes(k) ? 1.15 : 1;
+  const dpFit = dp && dp.bestFor.includes(aud) ? 1.25 : 1;
+  const launch = t.message === 'launch' ? (week < 3 ? 1.25 : 0.8) : 1;
+  // One or two messages across the plan reinforce each other; four or more fragment it.
+  const integration = distinctMessages <= 2 ? 1.1 : distinctMessages >= 4 ? 0.9 : 1;
+  return {
+    cpm: role.cpm * prop.cpm * (dp?.cpm ?? 1),
+    fit: prop.fit?.[aud] ?? 1,
+    aw: role.aw * prop.aw * (dp?.aw ?? 1) * dpFit * roleFit * msg.aw * msgRole * msgChan * launch * integration,
+    cv: role.cv * prop.cv * (dp?.cv ?? 1) * dpFit * roleFit * msg.cv * msgRole * msgChan,
+    buzz: role.buzz * prop.buzz * msg.buzz * msgChan * launch,
+    incr: prop.incr ?? 1,
+  };
+}
+
+export interface AudienceOption {
+  id: string;
+  label: string;
+  /** Which media-habit profile they share. */
+  key: AudienceKey;
+  universe: number;
+  /** How likely they are to buy, relative to the client's core buyers. */
+  propensity: number;
+  /** How much of the client's core market they cover: awareness built among them counts toward the KPI at this rate. */
+  relevance: number;
+  /** Targeting premium on CPMs. */
+  cpm: number;
+  note: string;
+}
+
+/** The audience choice plus the tactics in force each week. */
+export interface Setup {
+  audience: AudienceOption;
+  tactics: Tactics[];
+}
+
+export function referenceSetup(brief: Brief, keys: ChannelKey[]): Setup {
+  const t: Tactics = {};
+  for (const k of keys) t[k] = defaultTactic(k);
+  return { audience: brief.audiences[0], tactics: Array.from({ length: WEEKS }, () => ({ ...t })) };
+}
 
 export interface ClientAsk {
   /** What the client says. */
@@ -156,6 +322,8 @@ export interface Brief {
   lastYear: { plan: string; dashboard: string; reality: string };
   /** Planner's notes: hints that are true in the model. */
   notes: string[];
+  /** Audience options. The first is the client's stated audience and the reference for scoring. */
+  audiences: AudienceOption[];
 }
 
 /** spend[channel][week] in dollars. */
@@ -186,6 +354,11 @@ export const BRIEFS: Brief[] = [
       'Gen Z is hard to reach on linear TV. Check how much of the audience a channel can reach before you pay for it.',
       'This KPI is awareness, so the last-click dashboard will tell you almost nothing useful.',
     ],
+    audiences: [
+      { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Big, young and hard to impress." },
+      { id: "latte", label: "Oat-latte regulars 18–34", key: "genz", universe: 6_000_000, propensity: 1.7, relevance: 0.4, cpm: 1.4, note: "Already order oat milk at cafés. Smaller, primed to try." },
+      { id: "broad", label: "All adults 18–54", key: "adults", universe: 60_000_000, propensity: 0.45, relevance: 0.9, cpm: 0.85, note: "Cheap and huge, but most will never buy oat milk." },
+    ],
   },
   {
     id: 'hearthside', client: 'Hearthside Mattress', emoji: '🛏️', product: 'a bed-in-a-box brand going into Black Friday',
@@ -204,6 +377,11 @@ export const BRIEFS: Brief[] = [
       'Search can only capture demand that exists. Brand channels grow the number of people searching.',
       'Demand more than doubles in Black Friday week. Money spent in early October works much less hard.',
       "Watch the CFO's CPM cap. TV and CTV are expensive per thousand, so balance them with cheaper reach.",
+    ],
+    audiences: [
+      { id: "core", label: "Adults 25–54", key: "adults", universe: 30_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Everyone sleeps." },
+      { id: "movers", label: "Recent movers", key: "adults", universe: 5_000_000, propensity: 2.2, relevance: 0.25, cpm: 1.5, note: "People who just moved. They buy mattresses at 3x the normal rate." },
+      { id: "over55", label: "Adults 55+", key: "over55", universe: 22_000_000, propensity: 0.6, relevance: 0.35, cpm: 0.9, note: "Big TV audience, but they replace mattresses rarely." },
     ],
   },
   {
@@ -224,6 +402,11 @@ export const BRIEFS: Brief[] = [
       "Finance leaders also watch online video, listen to podcasts and search. LinkedIn isn't the only place they are.",
       'Budgets get decided in weeks 7–8. Being remembered then matters most.',
     ],
+    audiences: [
+      { id: "core", label: "Finance decision-makers", key: "b2b", universe: 4_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Controllers, VPs of finance and their teams." },
+      { id: "cfos", label: "CFOs at 50–500 person firms", key: "b2b", universe: 600_000, propensity: 2.4, relevance: 0.3, cpm: 1.6, note: "The people who sign. Tiny audience, expensive to target." },
+      { id: "broad", label: "All business professionals", key: "b2b", universe: 25_000_000, propensity: 0.25, relevance: 0.9, cpm: 0.8, note: "Cheap reach, but few will ever buy accounting software." },
+    ],
   },
   {
     id: 'brightside', client: 'Brightside Dental Plans', emoji: '🦷', product: 'dental insurance for seniors during open enrollment',
@@ -242,6 +425,11 @@ export const BRIEFS: Brief[] = [
       'Adults 60+ are the easiest audience for linear TV, and hard to reach on LinkedIn or retail media.',
       'Awareness fades about 20% a week without new exposures. Time your brand spend for when people decide.',
       "Open enrollment runs weeks 5–8. That's when searches for dental plans spike.",
+    ],
+    audiences: [
+      { id: "core", label: "Adults 60+", key: "over55", universe: 22_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Most are already covered somewhere." },
+      { id: "turning65", label: "Turning 65 this year", key: "over55", universe: 4_000_000, propensity: 2.2, relevance: 0.3, cpm: 1.5, note: "Leaving employer coverage. The people actually shopping for a plan." },
+      { id: "kids", label: "Adult children of seniors", key: "adults", universe: 30_000_000, propensity: 0.35, relevance: 0.3, cpm: 0.9, note: "They influence the choice, but they don't buy the plan." },
     ],
   },
   {
@@ -262,6 +450,11 @@ export const BRIEFS: Brief[] = [
       'The brand lead wants spend every week. Light always-on with a heavy burst satisfies both of you.',
       'Gen Z: strong on social and online video, weak on TV.',
     ],
+    audiences: [
+      { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Young, online, hype-driven." },
+      { id: "sneakerheads", label: "Runners & sneakerheads", key: "genz", universe: 3_500_000, propensity: 2.4, relevance: 0.3, cpm: 1.5, note: "They track every drop. Small, loud and ready to buy." },
+      { id: "broad", label: "All adults 18–44", key: "adults", universe: 60_000_000, propensity: 0.4, relevance: 0.9, cpm: 0.85, note: "Massive reach, little interest in limited drops." },
+    ],
   },
   {
     id: 'pine', client: 'Pine & Pour Coffee', emoji: '☕', product: 'a 40-store regional coffee chain launching a loyalty app',
@@ -280,6 +473,11 @@ export const BRIEFS: Brief[] = [
       'A small, local audience: 3 million people. Every channel will wear out faster than you expect.',
       "Demand is steady, so there's no big moment to burst into. Pace yourself.",
       'Search, social and retail drive action. Out-of-home and audio make people familiar with you first.',
+    ],
+    audiences: [
+      { id: "core", label: "Adults 18–54 in-market", key: "adults", universe: 3_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Everyone who lives near a store." },
+      { id: "commuters", label: "Commuters near stores", key: "adults", universe: 900_000, propensity: 2.0, relevance: 0.45, cpm: 1.4, note: "Pass a store every weekday. The likeliest app users." },
+      { id: "students", label: "College students", key: "genz", universe: 600_000, propensity: 1.3, relevance: 0.3, cpm: 1.1, note: "Caffeine-dependent and app-happy, but a small slice of the city." },
     ],
   },
   {
@@ -300,6 +498,11 @@ export const BRIEFS: Brief[] = [
       'With $3M, TV minimums are easy to meet. Smaller channels need real money per week to matter.',
       'Adults 30–64 are well covered by TV, CTV and online video. Combining them reaches people the others miss.',
     ],
+    audiences: [
+      { id: "core", label: "Adults 30–64", key: "adults", universe: 40_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. Broad, mainstream car buyers." },
+      { id: "intenders", label: "EV intenders", key: "adults", universe: 6_000_000, propensity: 2.4, relevance: 0.3, cpm: 1.5, note: "Already researching electric cars. Small and expensive to target." },
+      { id: "families", label: "Affluent families", key: "parents", universe: 9_000_000, propensity: 1.5, relevance: 0.35, cpm: 1.15, note: "Need an SUV, can afford a new one." },
+    ],
   },
   {
     id: 'crunchwell', client: 'Crunchwell Snacks', emoji: '🥨', product: 'a better-for-you pretzel getting into a national grocer',
@@ -318,6 +521,11 @@ export const BRIEFS: Brief[] = [
       'Retail media gets credit for shoppers who were going to buy anyway. Treat its ROAS with suspicion.',
       'Parents of young kids: strong on social, CTV and online video. Check reach before you pick.',
       'Back-to-school stock-up peaks in week 5. Build awareness before it, then convert during it.',
+    ],
+    audiences: [
+      { id: "core", label: "Parents of kids under 12", key: "parents", universe: 25_000_000, propensity: 1, relevance: 1, cpm: 1, note: "The client's brief. They fill the lunchboxes." },
+      { id: "grocer", label: "Parents who shop the grocer", key: "parents", universe: 9_000_000, propensity: 1.8, relevance: 0.5, cpm: 1.35, note: "Already in the stores carrying Crunchwell. Easy to convert." },
+      { id: "healthy", label: "Health-conscious snackers", key: "adults", universe: 20_000_000, propensity: 1.1, relevance: 0.45, cpm: 1.05, note: "Like better-for-you snacks, but not all shop for kids." },
     ],
   },
 ];
@@ -397,32 +605,39 @@ export const emptyMods = (): Modifiers => ({ cpm: {}, power: {}, awAll: Array(WE
 export interface Calibration {
   convScale: number;
   kappa: number;
+  buzzScale: number;
 }
 
 export interface WeekResult {
   spend: number;
   impressions: number;
-  reachPct: number; // cumulative combined reach, % of audience
+  reachPct: number; // cumulative combined reach, % of the targeted audience
   frequency: number; // avg cumulative frequency among reached
-  liftPts: number; // aided awareness lift, points
+  liftPts: number; // aided awareness lift in the targeted audience, points
   trueConv: number; // incremental conversions this week
   dashConv: number; // last-click dashboard conversions this week
+  mentions: number; // social mentions and word of mouth this week
+}
+
+export interface ChannelResult {
+  spend: number; impressions: number; reachPct: number; frequency: number;
+  trueConv: number; dashConv: number; wasted: number; mentions: number;
 }
 
 export interface SimResult {
   weeks: WeekResult[];
-  byChannel: Partial<Record<ChannelKey, {
-    spend: number; impressions: number; reachPct: number; frequency: number;
-    trueConv: number; dashConv: number; wasted: number;
-  }>>;
+  byChannel: Partial<Record<ChannelKey, ChannelResult>>;
   reachPct: number;
   effReachPct: number; // reached 3+ times
   frequency: number;
   liftPts: number;
   /** Average awareness lift over the flight, weighted by weekly demand. */
   avgLiftPts: number;
+  /** avgLiftPts counted among the client's actual buyers. */
+  coreLiftPts: number;
   trueConv: number;
   dashConv: number;
+  mentions: number;
   spend: number;
   impressions: number;
   searchCapped: boolean;
@@ -432,21 +647,27 @@ const MAX_LIFT = 35;
 const AW_DECAY = 0.8;
 const SYNERGY = 12; // every 12 points of awareness lift adds 100% to response
 const SAT = 2.5; // useful weekly exposures per person before returns flatten
-const SEARCH_BASE_RATE = 0.012; // weekly searches per person in the audience, before any advertising
+const SEARCH_BASE_RATE = 0.012; // weekly searches per person in the core audience, before any advertising
+const EARNED = 0.4; // how much buzz feeds awareness
 
-/** Weekly search impressions available, given current awareness lift. */
+/** Weekly search impressions available, given current awareness lift. Search demand comes from the core market. */
 export const searchCapacity = (brief: Brief, liftPts: number, week: number) =>
-  brief.universe * SEARCH_BASE_RATE * brief.demand[week] * (1 + liftPts / 10);
+  brief.audiences[0].universe * SEARCH_BASE_RATE * brief.demand[week] * (1 + liftPts / 10);
 
-export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods(), cal?: Calibration): SimResult {
-  const c = cal ?? calibrate(brief);
-  const U = brief.universe;
+export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods(), cal?: Calibration, setup?: Setup): SimResult {
   const keys = planKeys(plan);
+  const st = setup ?? referenceSetup(brief, keys);
+  const aud = st.audience;
+  const U = aud.universe;
+  const c = cal ?? calibrate(brief);
+  const tacticOf = (k: ChannelKey, w: number) => st.tactics[w]?.[k] ?? defaultTactic(k);
   const cumImps: Partial<Record<ChannelKey, number>> = {};
+  const pools: Partial<Record<ChannelKey, number>> = {};
   const byChannel: SimResult['byChannel'] = {};
   for (const k of keys) {
     cumImps[k] = 0;
-    byChannel[k] = { spend: 0, impressions: 0, reachPct: 0, frequency: 0, trueConv: 0, dashConv: 0, wasted: 0 };
+    pools[k] = U * Math.min(0.95, CHANNEL_BY_KEY[k].fit[aud.key]);
+    byChannel[k] = { spend: 0, impressions: 0, reachPct: 0, frequency: 0, trueConv: 0, dashConv: 0, wasted: 0, mentions: 0 };
   }
   let A = 0;
   let lift = 0;
@@ -454,13 +675,20 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
   const weeks: WeekResult[] = [];
 
   for (let w = 0; w < WEEKS; w++) {
-    let spendW = 0, impsW = 0, awPoints = 0;
+    let spendW = 0, impsW = 0, awPoints = 0, buzzW = 0;
+    const live = keys.filter((k) => (plan[k]![w] ?? 0) > 0);
+    const distinct = new Set(live.map((k) => tacticOf(k, w).message)).size;
     const rawConv: Partial<Record<ChannelKey, number>> = {};
+    const incr: Partial<Record<ChannelKey, number>> = {};
+    const buzzBy: Partial<Record<ChannelKey, number>> = {};
     for (const k of keys) {
       const ch = CHANNEL_BY_KEY[k];
       const s = plan[k]![w] ?? 0;
-      if (s <= 0) { rawConv[k] = 0; continue; }
-      const cpm = ch.cpm * (mods.cpm[k]?.[w] ?? 1);
+      rawConv[k] = 0;
+      incr[k] = ch.incrementality;
+      if (s <= 0) continue;
+      const te = tacticEffect(k, tacticOf(k, w), aud.key, w, distinct);
+      const cpm = ch.cpm * te.cpm * aud.cpm * (mods.cpm[k]?.[w] ?? 1);
       let imps = (s / cpm) * 1000 * (mods.delivery[k]?.[w] ?? 1);
       if (s < ch.minWeekly) imps *= 0.5;
       if (k === 'search') {
@@ -471,30 +699,34 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
           searchCapped = true;
         }
       }
-      const pool = U * ch.fit[brief.audience];
+      const pool = U * Math.min(0.95, ch.fit[aud.key] * te.fit);
+      pools[k] = pool;
       // Diminishing returns twice over: within the week (beyond ~SAT exposures per
       // person extra impressions do little) and across the flight (wear-out).
       const wear = Math.exp(-(cumImps[k] ?? 0) / pool / ch.wear);
       const eff = pool * SAT * (1 - Math.exp(-imps / (pool * SAT))) * wear;
       const power = mods.power[k]?.[w] ?? 1;
-      awPoints += (eff * ch.aw * power * mods.awAll[w]) / U;
-      rawConv[k] = (eff / 1000) * ch.cv * power;
+      awPoints += (eff * ch.aw * te.aw * power * mods.awAll[w]) / U;
+      buzzBy[k] = (eff * ch.buzz * te.buzz * power) / U;
+      buzzW += buzzBy[k]!;
+      rawConv[k] = (eff / 1000) * ch.cv * te.cv * power * aud.propensity;
+      incr[k] = Math.min(1, ch.incrementality * te.incr);
       cumImps[k]! += imps;
       byChannel[k]!.spend += s;
       byChannel[k]!.impressions += imps;
       spendW += s;
       impsW += imps;
     }
-    A = A * AW_DECAY + awPoints;
+    A = A * AW_DECAY + awPoints + buzzW * EARNED;
     lift = MAX_LIFT * (1 - Math.exp(-A / c.kappa));
-    const synergy = (1 + lift / SYNERGY) * brief.demand[w];
+    // Awareness makes every channel convert better, up to a point.
+    const synergy = (1 + Math.min(lift, 20) / SYNERGY) * brief.demand[w];
 
     // True incremental conversions vs. what a last-click dashboard reports.
     let trueW = 0, dashW = 0;
     const trueBy: Partial<Record<ChannelKey, number>> = {};
     for (const k of keys) {
-      const raw = (rawConv[k] ?? 0) * synergy * c.convScale;
-      trueBy[k] = raw * CHANNEL_BY_KEY[k].incrementality;
+      trueBy[k] = (rawConv[k] ?? 0) * synergy * c.convScale * (incr[k] ?? 1);
       trueW += trueBy[k]!;
     }
     for (const k of keys) {
@@ -504,10 +736,11 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       const d = raw * ch.ownCredit + others * ch.stealCredit;
       byChannel[k]!.trueConv += trueBy[k]!;
       byChannel[k]!.dashConv += d;
+      byChannel[k]!.mentions += (buzzBy[k] ?? 0) * U * c.buzzScale;
       dashW += d;
     }
 
-    const r = combinedReach(brief, keys, cumImps);
+    const r = combinedReach(U, keys, pools, cumImps);
     const cumImpsTotal = Object.values(cumImps).reduce((s, x) => s + (x ?? 0), 0);
     weeks.push({
       spend: spendW,
@@ -517,28 +750,31 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       liftPts: lift,
       trueConv: trueW,
       dashConv: dashW,
+      mentions: buzzW * U * c.buzzScale,
     });
   }
 
   for (const k of keys) {
-    const ch = CHANNEL_BY_KEY[k];
-    const pool = U * ch.fit[brief.audience];
+    const pool = pools[k]!;
     const reach = pool * (1 - Math.exp(-(cumImps[k] ?? 0) / pool));
     byChannel[k]!.reachPct = (reach / U) * 100;
     byChannel[k]!.frequency = reach ? (cumImps[k] ?? 0) / reach : 0;
   }
 
   const last = weeks[WEEKS - 1];
+  const avgLiftPts = sum(weeks.map((x, i) => x.liftPts * brief.demand[i])) / sum(brief.demand);
   return {
     weeks,
     byChannel,
     reachPct: last.reachPct,
-    effReachPct: (combinedReach(brief, keys, cumImps).eff3 / U) * 100,
+    effReachPct: (combinedReach(U, keys, pools, cumImps).eff3 / U) * 100,
     frequency: last.frequency,
     liftPts: last.liftPts,
-    avgLiftPts: sum(weeks.map((x, i) => x.liftPts * brief.demand[i])) / sum(brief.demand),
+    avgLiftPts,
+    coreLiftPts: avgLiftPts * aud.relevance,
     trueConv: sum(weeks.map((x) => x.trueConv)),
     dashConv: sum(weeks.map((x) => x.dashConv)),
+    mentions: sum(weeks.map((x) => x.mentions)),
     spend: sum(weeks.map((x) => x.spend)),
     impressions: sum(weeks.map((x) => x.impressions)),
     searchCapped,
@@ -549,12 +785,11 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
  * Combined reach across channels, assuming random duplication between them.
  * Within a channel, exposures are Poisson over the people it can reach.
  */
-function combinedReach(brief: Brief, keys: ChannelKey[], cumImps: Partial<Record<ChannelKey, number>>) {
-  const U = brief.universe;
+function combinedReach(U: number, keys: ChannelKey[], pools: Partial<Record<ChannelKey, number>>, cumImps: Partial<Record<ChannelKey, number>>) {
   let notReached = 1;
   let lambdaTotal = 0; // average exposures per person in the universe
   for (const k of keys) {
-    const pool = U * CHANNEL_BY_KEY[k].fit[brief.audience];
+    const pool = pools[k]!;
     const lam = (cumImps[k] ?? 0) / pool;
     const r = (pool / U) * (1 - Math.exp(-lam));
     notReached *= 1 - r;
@@ -574,32 +809,37 @@ function combinedReach(brief: Brief, keys: ChannelKey[], cumImps: Partial<Record
 
 const calCache = new Map<string, Calibration>();
 
-/** Scale conversions and awareness so an average, even plan lands near the brief's reference numbers. */
+/**
+ * Scale the model so the reference ("par") plan lands on round numbers:
+ * 10 points of average awareness lift, the brief's reference cost per
+ * conversion, and a plausible volume of social mentions.
+ */
 export function calibrate(brief: Brief): Calibration {
   const hit = calCache.get(brief.id);
   if (hit) return hit;
   const ref = referencePlan(brief);
-  // Awareness: the reference plan averages 10 points of lift. Bisect kappa (log scale).
+  const setup = referenceSetup(brief, planKeys(ref));
   let lo = Math.log(1e-6), hi = Math.log(1e6);
   for (let i = 0; i < 50; i++) {
     const mid = (lo + hi) / 2;
-    const r = simulate(brief, ref, emptyMods(), { convScale: 1, kappa: Math.exp(mid) });
+    const r = simulate(brief, ref, emptyMods(), { convScale: 1, kappa: Math.exp(mid), buzzScale: 1 }, setup);
     if (r.avgLiftPts > 10) lo = mid; else hi = mid;
   }
   const kappa = Math.exp((lo + hi) / 2);
-  // Conversions: the reference plan hits the brief's reference cost per conversion.
-  const withLift = simulate(brief, ref, emptyMods(), { convScale: 1, kappa });
-  const convScale = brief.budget / brief.refCpa / Math.max(1e-9, withLift.trueConv);
-  const cal = { convScale, kappa };
+  const base = simulate(brief, ref, emptyMods(), { convScale: 1, kappa, buzzScale: 1 }, setup);
+  const convScale = brief.budget / brief.refCpa / Math.max(1e-9, base.trueConv);
+  const buzzScale = (20_000 * Math.sqrt(brief.budget / 1e6)) / Math.max(1e-9, base.mentions);
+  const cal = { convScale, kappa, buzzScale };
   calCache.set(brief.id, cal);
   return cal;
 }
 
-/** An unremarkable plan: the four best-fitting channels, even split, always on. */
-function referencePlan(brief: Brief): Plan {
+/** An unremarkable plan: the three best-fitting channels plus search, even split, always on. */
+export function referencePlan(brief: Brief): Plan {
+  const aud = brief.audiences[0].key;
   const top = [...CHANNELS]
     .filter((c) => c.key !== 'search')
-    .sort((a, b) => b.fit[brief.audience] - a.fit[brief.audience])
+    .sort((a, b) => b.fit[aud] - a.fit[aud])
     .slice(0, 3)
     .map((c) => c.key);
   const weights: Partial<Record<ChannelKey, number>> = { search: 1 };
@@ -857,26 +1097,56 @@ export function drawEvents(brief: Brief, plan: Plan, seed: number): GameEvent[] 
   return events;
 }
 
-/** Replays events against a plan, choosing the first option ("ride it out"). */
-export function runWithDefaultChoices(brief: Brief, plan: Plan, events: GameEvent[], cal: Calibration) {
+/** Replays events against a plan, choosing the first option ("ride it out") each time. */
+export function runWithDefaultChoices(brief: Brief, plan: Plan, setup: Setup, events: GameEvent[], cal: Calibration) {
   const p = clonePlan(plan);
   const m = emptyMods();
   for (const e of events) e.choices[0].apply(p, m);
-  return simulate(brief, p, m, cal);
+  return simulate(brief, p, m, cal, setup);
 }
 
 // ---------------------------------------------------------------- scoring
 
-export function kpiValue(brief: Brief, r: SimResult) {
-  return brief.objective === 'awareness' ? r.avgLiftPts : r.trueConv;
+/** How much each outcome counts toward the score, by objective. */
+export const WEIGHTS: Record<Objective, { sales: number; aware: number; buzz: number }> = {
+  sales: { sales: 0.7, aware: 0.2, buzz: 0.1 },
+  awareness: { sales: 0.2, aware: 0.6, buzz: 0.2 },
+};
+
+const parCache = new Map<string, SimResult>();
+/** What the reference plan delivers: the bar every outcome is measured against. */
+export function parResult(brief: Brief): SimResult {
+  const hit = parCache.get(brief.id);
+  if (hit) return hit;
+  const ref = referencePlan(brief);
+  const r = simulate(brief, ref, emptyMods(), calibrate(brief), referenceSetup(brief, planKeys(ref)));
+  parCache.set(brief.id, r);
+  return r;
+}
+
+export function outcomeRatios(brief: Brief, r: SimResult) {
+  const par = parResult(brief);
+  return {
+    sales: r.trueConv / Math.max(1e-9, par.trueConv),
+    aware: r.coreLiftPts / Math.max(1e-9, par.coreLiftPts),
+    buzz: r.mentions / Math.max(1e-9, par.mentions),
+  };
+}
+
+/** Weighted outcome index: 1.0 = the par plan. */
+export function outcomeIndex(brief: Brief, r: SimResult) {
+  const w = WEIGHTS[brief.objective];
+  const x = outcomeRatios(brief, r);
+  return w.sales * x.sales + w.aware * x.aware + w.buzz * x.buzz;
 }
 
 /** A random but plausible plan, for the comparison field. */
 export function randomPlan(brief: Brief, rnd: () => number): Plan {
   // Planners pick channels that fit the audience: sample in proportion to fit².
+  const aud = brief.audiences[0].key;
   const n = 3 + Math.floor(rnd() * 3);
   const keys = [...CHANNELS]
-    .map((c) => ({ c, r: Math.pow(rnd(), 1 / (c.fit[brief.audience] ** 2)) }))
+    .map((c) => ({ c, r: Math.pow(rnd(), 1 / (c.fit[aud] ** 2)) }))
     .sort((a, b) => b.r - a.r)
     .slice(0, n)
     .map((x) => x.c.key);
@@ -889,86 +1159,61 @@ export function randomPlan(brief: Brief, rnd: () => number): Plan {
   return buildPlan(brief.budget, weights, flights);
 }
 
-/** Field of comparison plans, replayed with the same events (riding each one out). Deterministic per brief. */
-export function comparisonField(brief: Brief, events: GameEvent[] = [], count = 1200) {
+/** Random tactics: mostly sensible roles, any property, daypart and message. */
+export function randomSetup(brief: Brief, plan: Plan, rnd: () => number): Setup {
+  const pick = <T,>(a: T[]) => a[Math.floor(rnd() * a.length)];
+  const t: Tactics = {};
+  for (const k of planKeys(plan)) {
+    const ch = CHANNEL_BY_KEY[k];
+    const role = rnd() < 0.75 ? pick(ch.goodRoles) : pick(ROLES).key;
+    t[k] = { role, property: pick(PROPERTIES[k]).id, daypart: pick(DAYPARTS).key, message: pick(MESSAGES).key };
+  }
+  return { audience: pick(brief.audiences), tactics: Array.from({ length: WEEKS }, () => ({ ...t })) };
+}
+
+/** Field of comparison planners, hit by the same events (riding each one out). Deterministic per brief. */
+export function comparisonField(brief: Brief, events: GameEvent[] = [], count = 800) {
   const cal = calibrate(brief);
   const rnd = mulberry32(hashString(`field:${brief.id}`));
-  const out: { plan: Plan; kpi: number }[] = [];
+  const out: number[] = [];
   for (let i = 0; i < count; i++) {
     const plan = randomPlan(brief, rnd);
-    out.push({ plan, kpi: kpiValue(brief, runWithDefaultChoices(brief, plan, events, cal)) });
+    out.push(outcomeIndex(brief, runWithDefaultChoices(brief, plan, randomSetup(brief, plan, rnd), events, cal)));
   }
-  out.sort((a, b) => a.kpi - b.kpi);
-  return out;
+  return out.sort((a, b) => a - b);
 }
 
-/** Polish the best random plan with a little hill-climbing so "best we found" is a real target. */
-export function bestPlan(brief: Brief, field: { plan: Plan; kpi: number }[], events: GameEvent[] = []) {
-  const cal = calibrate(brief);
-  const rnd = mulberry32(hashString(`best:${brief.id}`));
-  let best = field[field.length - 1];
-  const keys = CHANNELS.map((c) => c.key);
-  // Represent as weights + flights for mutation.
-  const toParts = (p: Plan) => {
-    const weights: Partial<Record<ChannelKey, number>> = {};
-    const flights: Partial<Record<ChannelKey, boolean[]>> = {};
-    for (const k of planKeys(p)) { weights[k] = sum(p[k]!); flights[k] = p[k]!.map((x) => x > 0); }
-    return { weights, flights };
-  };
-  let parts = toParts(best.plan);
-  for (let i = 0; i < 600; i++) {
-    const w = { ...parts.weights };
-    const f: Partial<Record<ChannelKey, boolean[]>> = {};
-    for (const k of Object.keys(parts.flights) as ChannelKey[]) f[k] = [...parts.flights[k]!];
-    const k = keys[Math.floor(rnd() * keys.length)];
-    const move = rnd();
-    if (move < 0.5) {
-      w[k] = Math.max(0, (w[k] ?? 0) + (rnd() - 0.4) * brief.budget * 0.15);
-      if (!f[k]) f[k] = [...PATTERNS[0].weeks];
-    } else if (f[k]) {
-      const wk = Math.floor(rnd() * WEEKS);
-      f[k]![wk] = !f[k]![wk];
-    } else continue;
-    const plan = buildPlan(brief.budget, w, f);
-    if (!planKeys(plan).length) continue;
-    const kpi = kpiValue(brief, runWithDefaultChoices(brief, plan, events, cal));
-    if (kpi > best.kpi) { best = { plan, kpi }; parts = { weights: w, flights: f }; }
-  }
-  return best;
-}
-
-export function percentile(field: { kpi: number }[], kpi: number) {
+export function percentile(field: number[], v: number) {
   let lo = 0, hi = field.length;
-  while (lo < hi) { const mid = (lo + hi) >> 1; if (field[mid].kpi < kpi) lo = mid + 1; else hi = mid; }
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (field[mid] < v) lo = mid + 1; else hi = mid; }
   return lo / field.length;
 }
 
-export function grade(score: number) {
-  if (score >= 95) return 'A+';
-  if (score >= 90) return 'A';
-  if (score >= 85) return 'A-';
-  if (score >= 80) return 'B+';
-  if (score >= 75) return 'B';
-  if (score >= 70) return 'B-';
-  if (score >= 65) return 'C+';
-  if (score >= 60) return 'C';
-  if (score >= 50) return 'D';
+/** Letter grade from the outcome index (1.0 = par). */
+export function grade(index: number) {
+  const bands: [number, string][] = [[2.2, 'S'], [1.9, 'A+'], [1.65, 'A'], [1.45, 'A-'], [1.3, 'B+'], [1.15, 'B'], [0.99, 'B-'], [0.9, 'C+'], [0.8, 'C'], [0.65, 'D']];
+  for (const [min, g] of bands) if (index >= min) return g;
   return 'F';
 }
 
 /**
- * Score out of 100: 80 points for the KPI (half for where you rank among
- * 1,200 plausible plans hit by the same events, half for how close you got
- * to the best plan we found), 20 for keeping the client happy.
+ * Points: 10,000 for matching par, uncapped. Every extra sale, point of
+ * awareness and mention adds to it. Meeting the client's ask adds 10%;
+ * keeping them happy (or not) in flight moves it 3% per call.
  */
-export function scoreRun(brief: Brief, finalPlan: Plan, result: SimResult, field: { kpi: number }[], bestKpi: number, mood: number) {
-  const pct = percentile(field, kpiValue(brief, result));
+export function scoreRun(brief: Brief, finalPlan: Plan, result: SimResult, mood: number, field?: number[]) {
+  const ratios = outcomeRatios(brief, result);
+  const index = outcomeIndex(brief, result);
   const askMet = brief.ask.check(finalPlan);
-  const clientPts = Math.max(0, Math.min(20, (askMet ? 14 : 0) + 3 + mood * 3));
-  // Half for beating the field, half for closing the gap to the best plan we found.
-  const kpi = kpiValue(brief, result);
-  const vsBest = Math.max(0, Math.min(1, kpi / bestKpi));
-  const kpiPts = Math.round((pct * 0.5 + vsBest * 0.5) * 80);
-  const score = Math.max(0, Math.min(100, kpiPts + Math.round(clientPts)));
-  return { pct, vsBest, askMet, clientPts: Math.round(clientPts), kpiPts, score, grade: grade(score) };
+  const bonus = (askMet ? 0.1 : 0) + mood * 0.03;
+  const total = index * (1 + bonus);
+  return {
+    ratios,
+    index,
+    askMet,
+    bonus,
+    points: Math.max(0, Math.round(total * 10_000)),
+    grade: grade(total),
+    pct: field ? percentile(field, index) : undefined,
+  };
 }

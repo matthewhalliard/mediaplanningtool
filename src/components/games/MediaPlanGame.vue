@@ -1,5 +1,15 @@
 <template>
   <div ref="root" class="arcade scroll-mt-24">
+    <!-- step bar for the planning stages -->
+    <nav v-if="stepIndex >= 0" class="steps" aria-label="Planning steps">
+      <button
+        v-for="(s, i) in STEPS" :key="s.key" type="button"
+        class="px step-btn" :class="{ on: i === stepIndex, done: i < stepIndex }"
+        :disabled="i > maxStep" :aria-current="i === stepIndex ? 'step' : undefined"
+        @click="stage = s.key"
+      ><span class="step-n">{{ i + 1 }}</span><span class="hidden sm:inline">{{ s.label }}</span></button>
+    </nav>
+
     <!-- ============================================================ TITLE -->
     <section v-if="stage === 'title'" class="screen title-screen">
       <p class="px brief-tag">{{ mode === 'daily' ? `Daily brief #${dayNumber}` : 'Practice mode' }}</p>
@@ -16,13 +26,13 @@
       </div>
 
       <ol class="how">
-        <li><span class="px step">1</span> Read the briefing</li>
-        <li><span class="px step">2</span> Build your flowchart</li>
-        <li><span class="px step">3</span> Survive the flight</li>
+        <li><span class="px step">1</span> Plan it like a pro</li>
+        <li><span class="px step">2</span> Watch it run</li>
+        <li><span class="px step">3</span> Optimize in flight</li>
       </ol>
 
       <div class="flex flex-wrap justify-center gap-3">
-        <button type="button" class="btn btn-gold blink-hover" @click="goBriefing()">▶ Press start</button>
+        <button type="button" class="btn btn-gold blink-hover" @click="go('briefing')">▶ Press start</button>
         <button v-if="mode === 'daily'" type="button" class="btn" @click="newPractice()">Practice brief</button>
         <template v-else>
           <button type="button" class="btn" @click="newPractice()">Shuffle brief</button>
@@ -30,19 +40,18 @@
         </template>
       </div>
       <p v-if="mode === 'daily' && todaysResult" class="px text-[12px] text-[var(--muted)] mt-5">
-        Today's best: {{ todaysResult.score }} pts · {{ todaysResult.grade }}
+        Today's high score: {{ todaysResult.points.toLocaleString('en-US') }} · {{ todaysResult.grade }}
       </p>
     </section>
 
-    <!-- ============================================================ BRIEFING -->
+    <!-- ============================================================ 1. BRIEFING -->
     <section v-else-if="stage === 'briefing'" class="screen">
       <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-        <h2 class="px screen-title">Mission briefing</h2>
-        <button type="button" class="btn btn-gold" @click="goBuild()">To the builder ▶</button>
+        <h2 class="px screen-title">Review the brief</h2>
+        <button type="button" class="btn btn-gold" @click="go('audience')">Pick the audience ▶</button>
       </div>
 
       <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        <!-- Client file -->
         <article class="panel lg:col-span-2">
           <h3 class="px panel-title">📁 Client file</h3>
           <div class="flex items-start gap-4 mb-4">
@@ -55,33 +64,18 @@
           <dl class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4">
             <div class="stat"><dt>Objective</dt><dd>{{ brief.objective === 'awareness' ? 'Awareness' : 'Sales' }}</dd></div>
             <div class="stat"><dt>Budget</dt><dd>{{ usd(brief.budget) }}</dd></div>
-            <div class="stat"><dt>Audience</dt><dd>{{ brief.audienceLabel }}</dd></div>
-            <div class="stat"><dt>People</dt><dd>{{ compact(brief.universe) }}</dd></div>
+            <div class="stat"><dt>Their audience</dt><dd>{{ brief.audiences[0].label }}</dd></div>
+            <div class="stat"><dt>Flight</dt><dd>8 weeks</dd></div>
           </dl>
-          <p class="mb-2"><span class="px text-[12px] text-[var(--gold)]">KPI ▸</span> {{ kpiLabel }}</p>
+          <p class="mb-2"><span class="px text-[12px] text-[var(--gold)]">How you score ▸</span> {{ scoringLine }}</p>
           <p class="mb-3"><span class="px text-[12px] text-[var(--gold)]">Timing ▸</span> {{ brief.moment }}</p>
           <div class="speech">
             <p class="px text-[12px] text-[var(--pink)] mb-1">{{ brief.stakeholder }} says</p>
             <p>{{ brief.ask.quote }}</p>
-            <p class="text-sm text-[var(--muted)] mt-1">Rule: {{ brief.ask.rule }}</p>
+            <p class="text-sm text-[var(--muted)] mt-1">Rule: {{ brief.ask.rule }} (+10% score)</p>
           </div>
         </article>
 
-        <!-- Audience intel -->
-        <article class="panel">
-          <h3 class="px panel-title">👥 Audience intel</h3>
-          <p class="mb-4">{{ AUDIENCE_NOTES[brief.audience] }}</p>
-          <p class="px text-[11px] text-[var(--muted)] mb-2">Share of {{ brief.audienceLabel.toLowerCase() }} each channel can reach</p>
-          <ul class="space-y-1.5">
-            <li v-for="ch in channelsByFit" :key="ch.key" class="grid grid-cols-[112px_1fr_36px] items-center gap-2 text-sm">
-              <span class="truncate"><span aria-hidden="true">{{ ch.emoji }}</span> {{ ch.name }}</span>
-              <span class="meter"><span :style="{ width: `${ch.fit[brief.audience] * 100}%`, background: color(ch.key) }"></span></span>
-              <span class="text-right tabular-nums">{{ Math.round(ch.fit[brief.audience] * 100) }}%</span>
-            </li>
-          </ul>
-        </article>
-
-        <!-- Seasonality -->
         <article class="panel">
           <h3 class="px panel-title">📅 Seasonality</h3>
           <p class="mb-4">{{ brief.moment }}</p>
@@ -98,7 +92,6 @@
           <p class="sr-only">Demand by week: {{ brief.demand.map((d, i) => `week ${i + 1} ${d.toFixed(1)}x`).join(', ') }}.</p>
         </article>
 
-        <!-- Last year -->
         <article class="panel">
           <h3 class="px panel-title">🗂️ Last year's plan</h3>
           <dl class="space-y-3">
@@ -108,8 +101,7 @@
           </dl>
         </article>
 
-        <!-- Planner's notes -->
-        <article class="panel">
+        <article class="panel lg:col-span-2">
           <h3 class="px panel-title">📝 Planner's notes</h3>
           <ul class="space-y-2">
             <li v-for="(n, i) in brief.notes" :key="i" class="flex gap-2"><span class="text-[var(--gold)]" aria-hidden="true">▸</span><span>{{ n }}</span></li>
@@ -117,7 +109,6 @@
           </ul>
         </article>
 
-        <!-- Rate card -->
         <article class="panel lg:col-span-2">
           <h3 class="px panel-title">💾 Rate card</h3>
           <div class="overflow-x-auto -mx-1 px-1">
@@ -129,6 +120,7 @@
                   <th class="py-2 pr-2 font-normal">Min / week</th>
                   <th class="py-2 pr-2 font-normal" title="Awareness built per dollar">Brand</th>
                   <th class="py-2 pr-2 font-normal" title="Direct response per dollar">Response</th>
+                  <th class="py-2 pr-2 font-normal" title="Social chatter it creates">Buzz</th>
                   <th class="py-2 font-normal" title="How long before the audience tires of it">Stamina</th>
                 </tr>
               </thead>
@@ -139,6 +131,7 @@
                   <td class="py-2 pr-2 tabular-nums">{{ usd(ch.minWeekly) }}</td>
                   <td class="py-2 pr-2"><Pips :n="ratings[ch.key].brand" :label="`Brand ${ratings[ch.key].brand} of 5`" /></td>
                   <td class="py-2 pr-2"><Pips :n="ratings[ch.key].response" :label="`Response ${ratings[ch.key].response} of 5`" /></td>
+                  <td class="py-2 pr-2"><Pips :n="buzzPips(ch.buzz)" :label="`Buzz ${buzzPips(ch.buzz)} of 5`" /></td>
                   <td class="py-2"><Pips :n="ratings[ch.key].stamina" :label="`Stamina ${ratings[ch.key].stamina} of 5`" /></td>
                 </tr>
               </tbody>
@@ -149,14 +142,150 @@
       </div>
 
       <div class="flex flex-wrap gap-3 mt-6">
-        <button type="button" class="btn btn-gold" @click="goBuild()">To the builder ▶</button>
-        <button type="button" class="btn" @click="stage = 'title'">◀ Back</button>
+        <button type="button" class="btn btn-gold" @click="go('audience')">Pick the audience ▶</button>
       </div>
     </section>
 
-    <!-- ============================================================ BUILD -->
-    <section v-else-if="stage === 'build'" class="screen !p-0">
-      <!-- HUD -->
+    <!-- ============================================================ 2. AUDIENCE -->
+    <section v-else-if="stage === 'audience'" class="screen">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+        <h2 class="px screen-title">Select the audience</h2>
+        <button type="button" class="btn btn-gold" @click="go('strategy')">Set the strategy ▶</button>
+      </div>
+      <p class="text-[var(--muted)] mb-5">Who you buy against. Bigger audiences are cheaper to reach and harder to convert. Smaller ones cost more per person and wear out faster.</p>
+
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-3" role="radiogroup" aria-label="Audience">
+        <button
+          v-for="a in brief.audiences" :key="a.id" type="button" role="radio" :aria-checked="audienceId === a.id"
+          class="aud-card" :class="{ on: audienceId === a.id }" @click="audienceId = a.id"
+        >
+          <span class="px text-[11px]" :class="a.id === brief.audiences[0].id ? 'text-[var(--cyan)]' : 'text-[var(--muted)]'">{{ a.id === brief.audiences[0].id ? 'From the brief' : 'Alternative' }}</span>
+          <span class="block text-lg font-semibold mt-1">{{ a.label }}</span>
+          <span class="block text-sm text-[var(--muted)] mt-1 mb-3">{{ a.note }}</span>
+          <span class="grid grid-cols-2 gap-1.5 text-left">
+            <span class="stat"><span class="dt">People</span><span class="dd">{{ compact(a.universe) }}</span></span>
+            <span class="stat"><span class="dt">$ / person</span><span class="dd">${{ (brief.budget / a.universe).toFixed(2) }}</span></span>
+            <span class="stat"><span class="dt">Buy rate</span><span class="dd">{{ a.propensity.toFixed(1) }}×</span></span>
+            <span class="stat"><span class="dt">Core coverage</span><span class="dd">{{ Math.round(a.relevance * 100) }}%</span></span>
+            <span class="stat col-span-2"><span class="dt">Targeting cost</span><span class="dd">{{ a.cpm === 1 ? 'Standard CPMs' : a.cpm > 1 ? `+${Math.round((a.cpm - 1) * 100)}% CPMs` : `${Math.round((a.cpm - 1) * 100)}% CPMs` }}</span></span>
+          </span>
+          <span class="block text-[11px] text-[var(--muted)] mt-3">{{ AUDIENCE_NOTES[a.key] }}</span>
+        </button>
+      </div>
+      <p class="text-sm text-[var(--muted)] mt-4">
+        <strong class="text-[var(--ink)]">Buy rate</strong> is how likely they are to buy compared with the client's audience.
+        <strong class="text-[var(--ink)]">Core coverage</strong> is how much of the client's market they include, which is how much of the awareness you build counts toward the KPI.
+      </p>
+    </section>
+
+    <!-- ============================================================ 3. STRATEGY -->
+    <section v-else-if="stage === 'strategy'" class="screen">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+        <h2 class="px screen-title">Decide the strategy</h2>
+        <button type="button" class="btn btn-gold" :disabled="!rows.length" @click="go('tactics')">Set the tactics ▶</button>
+      </div>
+      <p class="text-[var(--muted)] mb-5">Drag channels into the funnel to give each one a job (or tap a channel to drop it into its best role). Up to six. Tags show what each channel is naturally good at.</p>
+
+      <p class="px text-[11px] text-[var(--muted)] mb-2">Channels</p>
+      <div class="shelf shelf-wide mb-5">
+        <button
+          v-for="ch in CHANNELS" :key="ch.key" type="button" class="cart"
+          :class="{ used: rows.includes(ch.key) }" :style="{ '--c': color(ch.key) }"
+          :disabled="rows.includes(ch.key) || rows.length >= 6"
+          :aria-label="`Add ${ch.name} as ${ROLE_BY_KEY[ch.goodRoles[0]].name}`"
+          @pointerdown="startCartDrag($event, ch.key)"
+          @keydown.enter.prevent="addChannel(ch.key)"
+          @keydown.space.prevent="addChannel(ch.key)"
+        >
+          <span class="cart-label"><span aria-hidden="true">{{ ch.emoji }}</span> {{ ch.name }}</span>
+          <span class="cart-meta">Reach {{ Math.round(ch.fit[audience.key] * 100) }}% · ${{ ch.cpm }}</span>
+          <span class="flex gap-1 mt-1"><span v-for="r in ch.goodRoles" :key="r" class="role-tag px" :class="`r-${r}`">{{ ROLE_SHORT[r] }}</span></span>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 gap-3 md:grid-cols-3">
+        <div
+          v-for="r in ROLES" :key="r.key" class="lane" :class="[`r-${r.key}`, { hot: ghost && overLane === r.key }]" :data-lane="r.key"
+        >
+          <p class="px lane-title">{{ r.name }}</p>
+          <p class="text-xs text-[var(--muted)] mb-3">{{ r.blurb }}</p>
+          <div class="space-y-2 min-h-[64px]">
+            <div v-for="k in lanes[r.key]" :key="k" class="lane-chip" :style="{ '--c': color(k) }">
+              <span class="truncate"><span aria-hidden="true">{{ CHANNEL_BY_KEY[k].emoji }}</span> {{ CHANNEL_BY_KEY[k].name }}</span>
+              <span v-if="!CHANNEL_BY_KEY[k].goodRoles.includes(r.key)" class="text-[10px] text-[var(--orange)] px whitespace-nowrap" title="Not this channel's strength: 20% less effective">Off-role</span>
+              <span class="flex gap-0.5 ml-auto shrink-0">
+                <button type="button" class="chip-btn" :disabled="r.key === 'awareness'" :aria-label="`Move ${CHANNEL_BY_KEY[k].name} up the funnel`" @click="moveLane(k, -1)">◀</button>
+                <button type="button" class="chip-btn" :disabled="r.key === 'conversion'" :aria-label="`Move ${CHANNEL_BY_KEY[k].name} down the funnel`" @click="moveLane(k, 1)">▶</button>
+                <button type="button" class="chip-btn" :aria-label="`Remove ${CHANNEL_BY_KEY[k].name}`" @click="removeChannel(k)">✕</button>
+              </span>
+            </div>
+            <p v-if="!lanes[r.key].length" class="text-xs text-[var(--muted)] italic text-center py-4 border-2 border-dashed border-[var(--line-soft)]">Drop channels here</p>
+          </div>
+        </div>
+      </div>
+      <p v-if="funnelHint" class="text-sm text-[var(--orange)] mt-4">⚠ {{ funnelHint }}</p>
+    </section>
+
+    <!-- ============================================================ 4. TACTICS -->
+    <section v-else-if="stage === 'tactics'" class="screen">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+        <h2 class="px screen-title">Set the tactics</h2>
+        <button type="button" class="btn btn-gold" @click="go('budget')">Budgets & flights ▶</button>
+      </div>
+      <p class="text-[var(--muted)] mb-2">For each channel, choose where it runs, when it runs, and what it says.</p>
+      <p class="text-sm mb-5" :class="distinctMessages <= 2 ? 'text-[var(--green)]' : distinctMessages >= 4 ? 'text-[var(--orange)]' : 'text-[var(--muted)]'">
+        {{ distinctMessages }} creative message{{ distinctMessages === 1 ? '' : 's' }} across the plan.
+        {{ distinctMessages <= 2 ? 'Integrated campaign: +10% brand effect.' : distinctMessages >= 4 ? 'Fragmented: −10% brand effect. Fewer messages reinforce each other.' : 'Two or fewer messages would reinforce each other.' }}
+      </p>
+
+      <div class="space-y-4">
+        <article v-for="k in rows" :key="k" class="panel tactic-card" :style="{ '--c': color(k) }">
+          <header class="flex flex-wrap items-center gap-2 mb-3">
+            <span class="text-lg font-semibold"><span aria-hidden="true">{{ CHANNEL_BY_KEY[k].emoji }}</span> {{ CHANNEL_BY_KEY[k].name }}</span>
+            <span class="role-tag px" :class="`r-${tactics[k]!.role}`">{{ ROLE_BY_KEY[tactics[k]!.role].name }}</span>
+          </header>
+
+          <p class="px text-[11px] text-[var(--muted)] mb-1.5">Property</p>
+          <div class="opts mb-3" role="radiogroup" :aria-label="`${CHANNEL_BY_KEY[k].name} property`">
+            <button v-for="p in PROPERTIES[k]" :key="p.id" type="button" role="radio" :aria-checked="tactics[k]!.property === p.id" class="opt" :class="{ on: tactics[k]!.property === p.id }" @click="tactics[k]!.property = p.id">
+              <span class="font-semibold block text-sm">{{ p.name }}</span>
+              <span class="block text-xs text-[var(--muted)]">{{ p.blurb }}</span>
+              <span class="flex flex-wrap gap-1 mt-1.5"><span v-for="t in effectTags(p, k)" :key="t.label" class="eff" :class="t.cls">{{ t.label }}</span></span>
+            </button>
+          </div>
+
+          <template v-if="DAYPART_CHANNELS.includes(k)">
+            <p class="px text-[11px] text-[var(--muted)] mb-1.5">Daypart mix</p>
+            <div class="opts mb-3" role="radiogroup" :aria-label="`${CHANNEL_BY_KEY[k].name} daypart`">
+              <button v-for="d in DAYPARTS" :key="d.key" type="button" role="radio" :aria-checked="tactics[k]!.daypart === d.key" class="opt" :class="{ on: tactics[k]!.daypart === d.key }" @click="tactics[k]!.daypart = d.key">
+                <span class="font-semibold block text-sm">{{ d.name }}</span>
+                <span class="block text-xs text-[var(--muted)]">{{ d.blurb }}</span>
+                <span v-if="d.bestFor.includes(audience.key)" class="eff up mt-1.5 inline-block">Great for this audience</span>
+              </button>
+            </div>
+          </template>
+
+          <p class="px text-[11px] text-[var(--muted)] mb-1.5">Creative message</p>
+          <div class="opts opts-5" role="radiogroup" :aria-label="`${CHANNEL_BY_KEY[k].name} creative message`">
+            <button v-for="m in MESSAGES" :key="m.key" type="button" role="radio" :aria-checked="tactics[k]!.message === m.key" class="opt" :class="{ on: tactics[k]!.message === m.key }" @click="tactics[k]!.message = m.key">
+              <span class="font-semibold block text-sm">{{ m.name }}</span>
+              <span class="block text-xs text-[var(--muted)]">{{ m.blurb }}</span>
+              <span class="flex flex-wrap gap-1 mt-1.5">
+                <span v-if="m.bestChannels.includes(k)" class="eff up">Suits {{ CHANNEL_BY_KEY[k].name }}</span>
+                <span v-if="m.bestRole === tactics[k]!.role" class="eff up">Fits the role</span>
+              </span>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="flex flex-wrap gap-3 mt-6">
+        <button type="button" class="btn btn-gold" @click="go('budget')">Budgets & flights ▶</button>
+      </div>
+    </section>
+
+    <!-- ============================================================ 5. BUDGET -->
+    <section v-else-if="stage === 'budget'" class="screen !p-0">
       <div class="hud">
         <div class="flex items-center gap-3 shrink-0">
           <div class="bank" :class="{ empty: bank === 0 }" :aria-label="`${bank} budget blocks left`">
@@ -171,108 +300,75 @@
           <span class="hidden sm:block w-px h-6 bg-[var(--line-soft)] mx-1"></span>
           <button v-for="b in [1, 2, 5]" :key="b" type="button" class="tool tool-sm" :class="{ on: brush === b }" :aria-pressed="brush === b" :aria-label="`Brush size ${b}`" @click="brush = b">×{{ b }}</button>
         </div>
-        <button type="button" class="btn btn-gold btn-sm shrink-0 whitespace-nowrap" :disabled="!canLaunch" aria-label="Launch campaign" @click="launch()"><span class="sm:hidden">Go ▶</span><span class="hidden sm:inline">Launch ▶</span></button>
+        <button type="button" class="btn btn-gold btn-sm shrink-0 whitespace-nowrap" :disabled="!canLaunch" aria-label="Launch campaign" @click="goLive()"><span class="sm:hidden">Go ▶</span><span class="hidden sm:inline">Launch ▶</span></button>
       </div>
 
       <div class="p-3 sm:p-5">
-        <div class="grid grid-cols-1 gap-4 lg:grid-cols-[230px_minmax(0,1fr)]">
-          <!-- Shelf -->
-          <div class="min-w-0">
-            <p class="px text-[11px] text-[var(--muted)] mb-2">Channels · drag onto the board</p>
-            <div class="shelf">
-              <button
-                v-for="ch in CHANNELS"
-                :key="ch.key"
-                type="button"
-                class="cart"
-                :class="{ used: rows.includes(ch.key) }"
-                :style="{ '--c': color(ch.key) }"
-                :disabled="rows.includes(ch.key) || rows.length >= 6"
-                :aria-label="`Add ${ch.name} to the board`"
-                @pointerdown="startCartDrag($event, ch.key)"
-                @keydown.enter.prevent="addRow(ch.key)"
-                @keydown.space.prevent="addRow(ch.key)"
-              >
-                <span class="cart-label"><span aria-hidden="true">{{ ch.emoji }}</span> {{ ch.name }}</span>
-                <span class="cart-meta">${{ ch.cpm }} · reach {{ Math.round(ch.fit[brief.audience] * 100) }}%</span>
-              </button>
+        <div class="board">
+          <div class="board-row board-head">
+            <div class="row-label px text-[10px] text-[var(--muted)]">Week</div>
+            <div class="cells">
+              <div v-for="(d, w) in brief.demand" :key="w" class="head-cell" :title="brief.weekLabels[w] ? `${brief.weekLabels[w]} · demand ×${d.toFixed(1)}` : `Demand ×${d.toFixed(1)}`">
+                <span class="px text-[10px]" :class="d >= 1.3 ? 'text-[var(--gold)]' : 'text-[var(--muted)]'">{{ d >= 1.3 ? '★' : '' }}W{{ w + 1 }}</span>
+                <span class="demand" :class="{ hot: d >= 1.3 }" :style="{ height: `${(d / maxDemand) * 14}px` }"></span>
+              </div>
             </div>
-            <button type="button" class="link-btn mt-3" @click="stage = 'briefing'">◀ Re-read the briefing</button>
           </div>
 
-          <!-- Board -->
-          <div class="min-w-0">
-            <div ref="boardEl" class="board" :class="{ 'drop-ready': ghost && overBoard }">
-              <!-- header -->
-              <div class="board-row board-head">
-                <div class="row-label px text-[10px] text-[var(--muted)]">Week</div>
-                <div class="cells">
-                  <div v-for="(d, w) in brief.demand" :key="w" class="head-cell" :title="brief.weekLabels[w] ? `${brief.weekLabels[w]} · demand ×${d.toFixed(1)}` : `Demand ×${d.toFixed(1)}`">
-                    <span class="px text-[10px]" :class="d >= 1.3 ? 'text-[var(--gold)]' : 'text-[var(--muted)]'">{{ d >= 1.3 ? '★' : '' }}W{{ w + 1 }}</span>
-                    <span class="demand" :class="{ hot: d >= 1.3 }" :style="{ height: `${(d / maxDemand) * 14}px` }"></span>
-                  </div>
-                </div>
-              </div>
-
-              <div v-if="!rows.length" class="empty-board">
-                <p class="px text-sm mb-1">Drop a channel here</p>
-                <p class="text-sm text-[var(--muted)]">Drag a cartridge from the shelf (or tap it). Then paint budget blocks into the weeks.</p>
-              </div>
-
-              <div v-for="k in rows" :key="k" class="board-row" :style="{ '--c': color(k) }">
-                <div class="row-label">
-                  <span class="truncate text-[13px]"><span aria-hidden="true">{{ CHANNEL_BY_KEY[k].emoji }}</span> {{ CHANNEL_BY_KEY[k].name }}</span>
-                  <span class="text-[11px] text-[var(--muted)] tabular-nums">{{ usd(rowDollars(k)) }} · {{ Math.round(rowShare(k) * 100) }}%</span>
-                  <button type="button" class="row-x" :aria-label="`Remove ${CHANNEL_BY_KEY[k].name}`" @click="removeRow(k)">✕</button>
-                </div>
-                <div class="cells">
-                  <button
-                    v-for="(n, w) in blocks[k]"
-                    :key="w"
-                    type="button"
-                    class="cell"
-                    :class="{ filled: n > 0, weak: n > 0 && n * blockValue < CHANNEL_BY_KEY[k].minWeekly }"
-                    data-cell
-                    :data-k="k"
-                    :data-w="w"
-                    :aria-label="`${CHANNEL_BY_KEY[k].name} week ${w + 1}: ${n} blocks. Press to ${tool === 'place' ? 'add' : 'remove'} ${brush}.`"
-                    @pointerdown="startPaint($event, k, w)"
-                    @keydown.enter.prevent="paintOnce(k, w)"
-                    @keydown.space.prevent="paintOnce(k, w)"
-                  >
-                    <span class="stack" :style="{ height: `${Math.min(100, (n / cellScale) * 100)}%` }"></span>
-                    <span v-if="n" class="cell-n tabular-nums">{{ kShort(n * blockValue) }}</span>
-                  </button>
-                </div>
-              </div>
+          <div v-for="k in rows" :key="k" class="board-row" :style="{ '--c': color(k) }">
+            <div class="row-label">
+              <span class="truncate text-[13px]"><span aria-hidden="true">{{ CHANNEL_BY_KEY[k].emoji }}</span> {{ CHANNEL_BY_KEY[k].name }}</span>
+              <span class="text-[11px] text-[var(--muted)] tabular-nums">{{ usd(rowDollars(k)) }} · {{ Math.round(rowShare(k) * 100) }}%</span>
             </div>
-
-            <!-- Status -->
-            <div class="grid gap-3 md:grid-cols-[1fr_auto] mt-4 items-start">
-              <div class="space-y-2">
-                <p v-if="weakRows.length" class="warn">⚠ {{ weakRows.join(', ') }}: orange weeks are below the channel's minimum. You'll get half the impressions there.</p>
-                <p v-if="searchOverCap" class="warn">⚠ Search is above the ~{{ usd(searchCapDollars) }}/week of searches that exist before brand work kicks in.</p>
-                <p v-if="bank > 0 && rows.length" class="text-sm text-[var(--muted)]">
-                  Place all {{ TOTAL_BLOCKS }} blocks to launch.
-                  <button type="button" class="link-btn" @click="spreadLeftovers()">Spread the {{ bank }} left across your blocks</button>
-                </p>
-                <p class="text-xs text-[var(--muted)]">Tip: hold and drag across weeks to paint. Switch to Erase to take blocks back.</p>
-              </div>
-              <div class="readout">
-                <div><span>Reach</span><strong>{{ (projection?.reachPct ?? 0).toFixed(0) }}%</strong></div>
-                <div><span>Freq</span><strong>{{ (projection?.frequency ?? 0).toFixed(1) }}</strong></div>
-                <div><span>3+ reach</span><strong>{{ (projection?.effReachPct ?? 0).toFixed(0) }}%</strong></div>
-                <div><span>CPM</span><strong>${{ blendedCpm(plan).toFixed(2) }}</strong></div>
-                <div class="col-span-2 ask" :class="{ ok: askMet }"><span aria-hidden="true">{{ askMet ? '✔' : '✖' }}</span> {{ brief.ask.rule }}</div>
-              </div>
+            <div class="cells">
+              <button
+                v-for="(n, w) in blocks[k]" :key="w" type="button" class="cell"
+                :class="{ filled: n > 0, weak: n > 0 && n * blockValue < CHANNEL_BY_KEY[k].minWeekly }"
+                data-cell :data-k="k" :data-w="w"
+                :aria-label="`${CHANNEL_BY_KEY[k].name} week ${w + 1}: ${n} blocks. Press to ${tool === 'place' ? 'add' : 'remove'} ${brush}.`"
+                @pointerdown="startPaint($event, k, w)"
+                @keydown.enter.prevent="applyTool(k, w)"
+                @keydown.space.prevent="applyTool(k, w)"
+              >
+                <span class="stack" :style="{ height: `${Math.min(100, (n / cellScale) * 100)}%` }"></span>
+                <span v-if="n" class="cell-n tabular-nums">{{ kShort(n * blockValue) }}</span>
+              </button>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- drag ghost -->
-      <div v-if="ghost" class="ghost" :style="{ left: `${ghost.x}px`, top: `${ghost.y}px`, '--c': color(ghost.key) }" aria-hidden="true">
-        {{ CHANNEL_BY_KEY[ghost.key].emoji }} {{ CHANNEL_BY_KEY[ghost.key].name }}
+        <div class="grid gap-3 md:grid-cols-[1fr_auto] mt-4 items-start">
+          <div class="space-y-2">
+            <p v-if="emptyRows.length" class="warn">⚠ {{ emptyRows.join(', ') }} {{ emptyRows.length === 1 ? 'has' : 'have' }} no budget and won't run.</p>
+            <p v-if="weakRows.length" class="warn">⚠ {{ weakRows.join(', ') }}: orange weeks are below the channel's minimum. You'll get half the impressions there.</p>
+            <p v-if="searchOverCap" class="warn">⚠ Search is above the ~{{ usd(searchCapDollars) }}/week of searches that exist before brand work kicks in.</p>
+            <p v-if="bank > 0" class="text-sm text-[var(--muted)]">
+              Place all {{ TOTAL_BLOCKS }} blocks to launch.
+              <button type="button" class="link-btn" @click="spreadLeftovers()">Spread the {{ bank }} left across your blocks</button>
+            </p>
+            <p class="text-xs text-[var(--muted)]">Tip: hold and drag across weeks to paint. Switch to Erase to take blocks back.</p>
+          </div>
+          <div class="readout">
+            <div><span>Reach</span><strong>{{ (projection?.reachPct ?? 0).toFixed(0) }}%</strong></div>
+            <div><span>Freq</span><strong>{{ (projection?.frequency ?? 0).toFixed(1) }}</strong></div>
+            <div><span>3+ reach</span><strong>{{ (projection?.effReachPct ?? 0).toFixed(0) }}%</strong></div>
+            <div><span>CPM</span><strong>${{ blendedCpm(plan).toFixed(2) }}</strong></div>
+            <div class="col-span-2 ask" :class="{ ok: askMet }"><span aria-hidden="true">{{ askMet ? '✔' : '✖' }}</span> {{ brief.ask.rule }}</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ GO LIVE -->
+    <section v-else-if="stage === 'golive'" class="screen py-14">
+      <div class="max-w-md mx-auto">
+        <p class="px text-[var(--cyan)] text-sm mb-4">Trafficking the campaign…</p>
+        <ul class="space-y-2 font-mono">
+          <li v-for="(l, i) in GOLIVE_LINES" :key="i" :class="i < goLiveStep ? 'opacity-100' : 'opacity-0'" class="transition-opacity">
+            <span class="text-[var(--green)]">✔</span> {{ l }}
+          </li>
+        </ul>
+        <p v-if="countdown > 0" class="px text-center text-7xl text-[var(--gold)] mt-8 countdown" aria-live="polite">{{ countdown }}</p>
       </div>
     </section>
 
@@ -283,36 +379,94 @@
           <p class="px text-[11px] text-[var(--green)] truncate">● On air · {{ brief.client }}</p>
           <h3 class="px text-3xl sm:text-4xl mt-1">Week {{ Math.min(run.week + (run.week < WEEKS ? 1 : 0), WEEKS) }}/{{ WEEKS }}</h3>
         </div>
-        <button type="button" class="btn btn-sm shrink-0" :disabled="!!pendingEvent" @click="skipToEnd()">Skip ⏭</button>
-      </div>
-
-      <div class="progress mb-6"><span :style="{ width: `${(run.week / WEEKS) * 100}%` }"></span></div>
-
-      <p class="px text-[11px] text-[var(--muted)] mb-2">Platform dashboard · last-click</p>
-      <div class="grid grid-cols-3 md:grid-cols-5 gap-2 mb-6">
-        <div class="tile"><span>Spend</span><strong>{{ usd(liveTotals.spend) }}</strong></div>
-        <div class="tile"><span>Impressions</span><strong>{{ compact(liveTotals.impressions) }}</strong></div>
-        <div class="tile"><span>Reach</span><strong>{{ liveTotals.reachPct.toFixed(0) }}%</strong></div>
-        <div class="tile"><span>Frequency</span><strong>{{ liveTotals.frequency.toFixed(1) }}</strong></div>
-        <div class="tile col-span-2 md:col-span-1"><span>{{ capitalize(brief.unit) }}</span><strong>{{ int(liveTotals.dashConv) }}</strong></div>
-      </div>
-
-      <div class="grid grid-cols-8 gap-1.5 sm:gap-2 items-end h-28 sm:h-40 mb-1" aria-hidden="true">
-        <div v-for="w in WEEKS" :key="w" class="h-full flex flex-col justify-end">
-          <span class="run-bar" :class="{ live: w - 1 < run.week }" :style="{ height: `${w - 1 < run.week ? Math.max(4, ((runResult?.weeks[w - 1]?.dashConv ?? 0) / chartMax) * 100) : 4}%` }"></span>
+        <div class="text-right shrink-0">
+          <p class="px text-[10px] text-[var(--muted)]">Score</p>
+          <p class="px text-2xl sm:text-3xl text-[var(--gold)] tabular-nums">{{ livePoints.toLocaleString('en-US') }}</p>
         </div>
       </div>
-      <div class="grid grid-cols-8 gap-1.5 sm:gap-2 mb-2">
+
+      <div class="flex items-center gap-2 mb-5">
+        <div class="progress flex-1"><span :style="{ width: `${(run.week / WEEKS) * 100}%` }"></span></div>
+        <button type="button" class="tool" :class="{ on: fast }" :aria-pressed="fast" @click="fast = !fast">⏩ Fast</button>
+      </div>
+
+      <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        <div>
+          <p class="px text-[11px] text-[var(--muted)] mb-2">Delivery</p>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="tile"><span>Spend</span><strong>{{ usd(live.spend) }} <small class="text-[var(--muted)] font-normal">/ {{ usd(brief.budget) }}</small></strong></div>
+            <div class="tile"><span>Impressions</span><strong>{{ compact(live.impressions) }}</strong></div>
+            <div class="tile"><span>Reach</span><strong>{{ live.reachPct.toFixed(0) }}%</strong></div>
+            <div class="tile"><span>Frequency</span><strong>{{ live.frequency.toFixed(1) }}</strong></div>
+          </div>
+          <p class="px text-[11px] text-[var(--muted)] mt-4 mb-2">Platforms report (last-click)</p>
+          <div class="tile"><span>{{ capitalize(brief.unit) }}</span><strong>{{ int(live.dashConv) }}</strong></div>
+        </div>
+        <div>
+          <p class="px text-[11px] text-[var(--muted)] mb-2">Real world</p>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="tile col-span-2"><span>{{ capitalize(brief.unit) }} · client's own data</span><strong>{{ int(live.pos) }}</strong><em class="text-[11px] text-[var(--muted)] not-italic">Includes sales you'd have had anyway</em></div>
+            <div class="tile"><span>Brand tracker</span><strong>{{ live.tracker === null ? '—' : `+${live.tracker.toFixed(1)} pts` }}</strong><em class="text-[11px] text-[var(--muted)] not-italic">Survey every 2 weeks</em></div>
+            <div class="tile"><span>Buzz</span><strong>{{ compact(live.mentions) }}</strong><em class="text-[11px] text-[var(--muted)] not-italic">Mentions so far</em></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-8 gap-1.5 sm:gap-2 items-end h-24 sm:h-32 mt-5 mb-1" aria-hidden="true">
+        <div v-for="w in WEEKS" :key="w" class="h-full flex flex-col justify-end">
+          <span class="run-bar" :class="{ live: w - 1 < run.week }" :style="{ height: `${w - 1 < run.week ? Math.max(4, (posWeek(w - 1) / posMax) * 100) : 4}%` }"></span>
+        </div>
+      </div>
+      <div class="grid grid-cols-8 gap-1.5 sm:gap-2 mb-1">
         <span v-for="w in WEEKS" :key="w" class="px text-[10px] text-center text-[var(--muted)]">W{{ w }}</span>
       </div>
-      <p class="text-xs text-[var(--muted)]">{{ capitalize(brief.unit) }} credited by the dashboard each week.</p>
+      <p class="text-xs text-[var(--muted)]">{{ capitalize(brief.unit) }} by week, from the client's own data.</p>
 
       <ul v-if="run.log.length" class="mt-5 space-y-1.5 text-sm">
         <li v-for="(l, i) in run.log" :key="i" class="flex gap-2"><span class="px text-[11px] text-[var(--muted)] pt-0.5">W{{ l.week + 1 }}</span><span>{{ l.text }}</span></li>
       </ul>
 
+      <!-- Optimization review -->
+      <div v-if="review" class="fixed inset-0 z-50 overflow-y-auto bg-black/70 flex items-start sm:items-center justify-center p-3 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="rv-title">
+        <div class="dialog dialog-wide">
+          <p class="px text-[11px] text-[var(--cyan)] mb-1">Optimization review · after week {{ run.week }}</p>
+          <h4 id="rv-title" class="text-xl font-semibold mb-1">How's it going?</h4>
+          <p class="text-sm text-[var(--muted)] mb-4">Re-weight what's left of the budget, swap creative or properties, or pause a channel. Changes apply from week {{ run.week + 1 }}. Remember: the platform numbers are last-click.</p>
+
+          <div class="space-y-3">
+            <div v-for="k in reviewRows" :key="k" class="review-row" :style="{ '--c': color(k) }">
+              <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-2">
+                <span class="font-semibold"><span aria-hidden="true">{{ CHANNEL_BY_KEY[k].emoji }}</span> {{ CHANNEL_BY_KEY[k].name }}</span>
+                <span class="text-xs text-[var(--muted)] tabular-nums">
+                  {{ usd(runSoFar(k).spend) }} spent · platform {{ int(runSoFar(k).dash) }} {{ brief.unit.split(' ')[0] }} ·
+                  <span :class="runSoFar(k).freq > 6 ? 'text-[var(--orange)]' : ''">freq {{ runSoFar(k).freq.toFixed(1) }}{{ runSoFar(k).freq > 6 ? ' ⚠ wearing out' : '' }}</span> ·
+                  {{ compact(runSoFar(k).mentions) }} mentions
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-[1fr_auto_auto] gap-2 items-center">
+                <label class="flex items-center gap-2 text-xs">
+                  <span class="px text-[10px] text-[var(--muted)] w-16 shrink-0">Budget left</span>
+                  <input v-model.number="reviewWeights[k]" type="range" min="0" max="100" step="5" class="flex-1 accent-[var(--gold)]" :aria-label="`${CHANNEL_BY_KEY[k].name} share of remaining budget`" />
+                  <span class="tabular-nums w-14 text-right">{{ reviewWeights[k] === 0 ? 'Paused' : usd(reviewDollars(k)) }}</span>
+                </label>
+                <select v-model="reviewTactics[k]!.message" class="sel" :aria-label="`${CHANNEL_BY_KEY[k].name} creative`">
+                  <option v-for="m in MESSAGES" :key="m.key" :value="m.key">{{ m.name }}</option>
+                </select>
+                <select v-model="reviewTactics[k]!.property" class="sel" :aria-label="`${CHANNEL_BY_KEY[k].name} property`">
+                  <option v-for="p in PROPERTIES[k]" :key="p.id" :value="p.id">{{ p.name }}</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-2 mt-5">
+            <button type="button" class="btn btn-gold" @click="applyReview()">Apply & continue ▶</button>
+            <button type="button" class="btn" @click="skipReview()">No changes</button>
+          </div>
+        </div>
+      </div>
+
       <!-- Event dialog -->
-      <div v-if="pendingEvent" class="fixed inset-0 z-50 overflow-y-auto bg-black/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="ev-title">
+      <div v-if="pendingEvent && !review" class="fixed inset-0 z-50 overflow-y-auto bg-black/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="ev-title">
         <div class="dialog">
           <p class="px text-[11px] text-[var(--pink)] mb-2">! Week {{ pendingEvent.week + 1 }} · Incoming</p>
           <h4 id="ev-title" class="text-xl font-semibold mb-2"><span aria-hidden="true">{{ pendingEvent.emoji }}</span> {{ pendingEvent.title }}</h4>
@@ -330,26 +484,36 @@
     <!-- ============================================================ CRUNCH -->
     <section v-else-if="stage === 'crunch'" class="screen text-center py-16">
       <p class="px text-xl blink">Loading wrap report…</p>
-      <p class="text-sm text-[var(--muted)] mt-3">Running your plan against 1,200 others.</p>
+      <p class="text-sm text-[var(--muted)] mt-3">Comparing your plan with 800 other planners'.</p>
     </section>
 
     <!-- ============================================================ REPORT -->
     <section v-else-if="stage === 'report' && report" class="screen space-y-5">
       <div class="panel text-center">
         <p class="px text-[11px] text-[var(--muted)] mb-3">Wrap report · {{ brief.emoji }} {{ brief.client }}</p>
-        <p class="px score">{{ report.score.score }}</p>
-        <p class="px text-[var(--muted)] text-sm -mt-1 mb-3">/ 100</p>
+        <p class="px score">{{ report.score.points.toLocaleString('en-US') }}</p>
+        <p class="px text-[var(--muted)] text-sm mt-1 mb-3">points · par is 10,000</p>
         <p class="px grade inline-block">{{ report.score.grade }}</p>
         <p class="mt-3 text-lg">{{ verdict }}</p>
-        <dl class="grid grid-cols-3 gap-2 mt-5 text-left">
-          <div class="stat"><dt>{{ brief.objective === 'awareness' ? 'Avg lift' : 'Incremental' }}</dt><dd>{{ brief.objective === 'awareness' ? `+${report.result.avgLiftPts.toFixed(1)} pts` : int(report.result.trueConv) }}</dd></div>
-          <div class="stat"><dt>Beat plans</dt><dd>{{ Math.round(report.score.pct * 100) }}%</dd></div>
-          <div class="stat"><dt>Vs. best</dt><dd>{{ Math.round(report.score.vsBest * 100) }}%</dd></div>
-        </dl>
-        <p class="text-sm text-[var(--muted)] mt-4">
-          KPI {{ report.score.kpiPts }}/80 · Client {{ report.score.clientPts }}/20 ·
-          {{ report.score.askMet ? `${brief.stakeholder} got what they asked for.` : `${brief.stakeholder} wanted: ${brief.ask.rule.toLowerCase()}.` }}
-        </p>
+        <p v-if="report.score.pct !== undefined" class="text-sm text-[var(--muted)] mt-1">Better than {{ Math.round(report.score.pct * 100) }}% of planners on this brief.</p>
+        <p v-if="newHigh" class="px text-[var(--green)] text-sm mt-2 blink">New high score!</p>
+      </div>
+
+      <div class="panel">
+        <h3 class="px panel-title">🏆 Where the points came from</h3>
+        <div class="space-y-3">
+          <div v-for="o in outcomeRows" :key="o.key">
+            <div class="flex items-baseline justify-between text-sm mb-1">
+              <span class="font-semibold">{{ o.label }} <span class="text-[var(--muted)] font-normal">· {{ o.value }}</span></span>
+              <span class="tabular-nums">{{ o.ratio.toFixed(2) }}× par · <span class="text-[var(--gold)]">{{ o.points.toLocaleString('en-US') }} pts</span></span>
+            </div>
+            <div class="par-track"><span class="par-bar" :style="{ width: `${Math.min(100, (o.ratio / outcomeMax) * 100)}%`, background: o.color }"></span><span class="par-line" :style="{ left: `${(1 / outcomeMax) * 100}%` }"></span></div>
+          </div>
+          <p class="text-sm text-[var(--muted)]">
+            Client: {{ report.score.askMet ? `${brief.stakeholder} got what they asked for (+10%).` : `${brief.stakeholder} wanted: ${brief.ask.rule.toLowerCase()}.` }}
+            <template v-if="mood !== 0"> In-flight calls: {{ mood > 0 ? '+' : '' }}{{ mood * 3 }}%.</template>
+          </p>
+        </div>
       </div>
 
       <div class="panel">
@@ -365,7 +529,7 @@
       <div class="panel">
         <h3 class="px panel-title">🕵️ Plot twist: the dashboard lied</h3>
         <p class="mb-5 text-[var(--muted)]">
-          The dashboard counted {{ int(report.result.dashConv) }} {{ brief.unit }} with last-click attribution.
+          Platforms claimed {{ int(report.result.dashConv) }} {{ brief.unit }} with last-click attribution.
           The incrementality read (what wouldn't have happened without the ads) says {{ int(report.result.trueConv) }}.
           Search and retail take credit for sales other channels created.
         </p>
@@ -381,18 +545,22 @@
         </div>
       </div>
 
-      <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
-        <div v-for="fc in flowcharts" :key="fc.title" class="panel">
-          <h3 class="px panel-title">{{ fc.title }}</h3>
-          <p class="text-xs text-[var(--muted)] mb-3">{{ fc.sub }}</p>
-          <div class="space-y-1.5">
-            <div v-for="row in fc.rows" :key="row.key" class="grid grid-cols-[96px_1fr_36px] items-center gap-2 text-xs">
-              <span class="truncate"><span aria-hidden="true">{{ CHANNEL_BY_KEY[row.key].emoji }}</span> {{ CHANNEL_BY_KEY[row.key].name }}</span>
-              <span class="grid grid-cols-8 gap-0.5">
-                <span v-for="(v, w) in row.weeks" :key="w" class="h-5" :style="v ? { background: color(row.key), opacity: 0.3 + 0.7 * (v / fc.max) } : { background: 'var(--cell)' }"></span>
-              </span>
-              <span class="text-right tabular-nums">{{ Math.round(row.share * 100) }}%</span>
-            </div>
+      <div class="panel">
+        <h3 class="px panel-title">🗺️ Your plan</h3>
+        <p class="mb-3"><span class="px text-[11px] text-[var(--muted)]">Audience ▸</span> {{ audience.label }} ({{ compact(audience.universe) }})</p>
+        <div class="space-y-2 mb-4">
+          <div v-for="row in planSummary" :key="row.key" class="grid grid-cols-[110px_1fr] sm:grid-cols-[150px_1fr] gap-2 text-sm items-start">
+            <span class="truncate font-semibold"><span aria-hidden="true">{{ CHANNEL_BY_KEY[row.key].emoji }}</span> {{ CHANNEL_BY_KEY[row.key].name }}</span>
+            <span class="text-[var(--muted)]">{{ row.text }}</span>
+          </div>
+        </div>
+        <div class="space-y-1.5">
+          <div v-for="row in flowRows(report.finalPlan)" :key="row.key" class="grid grid-cols-[96px_1fr_36px] items-center gap-2 text-xs">
+            <span class="truncate"><span aria-hidden="true">{{ CHANNEL_BY_KEY[row.key].emoji }}</span> {{ CHANNEL_BY_KEY[row.key].name }}</span>
+            <span class="grid grid-cols-8 gap-0.5">
+              <span v-for="(v, w) in row.weeks" :key="w" class="h-5" :style="v ? { background: color(row.key), opacity: 0.3 + 0.7 * (v / flowMax) } : { background: 'var(--cell)' }"></span>
+            </span>
+            <span class="text-right tabular-nums">{{ Math.round(row.share * 100) }}%</span>
           </div>
         </div>
       </div>
@@ -418,17 +586,23 @@
         <button v-if="mode === 'practice'" type="button" class="btn" @click="backToDaily()">Today's brief</button>
       </div>
     </section>
+
+    <!-- drag ghost (strategy) -->
+    <div v-if="ghost" class="ghost" :style="{ left: `${ghost.x}px`, top: `${ghost.y}px`, '--c': color(ghost.key) }" aria-hidden="true">
+      {{ CHANNEL_BY_KEY[ghost.key].emoji }} {{ CHANNEL_BY_KEY[ghost.key].name }}
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
 import { computed, defineComponent, h, nextTick, onBeforeUnmount, reactive, ref, shallowRef, watch } from 'vue';
 import {
-  AUDIENCE_NOTES, BRIEFS, CHANNELS, CHANNEL_BY_KEY, WEEKS,
-  bestPlan, blendedCpm, calibrate, channelRatings, clonePlan, comparisonField, drawEvents, emptyMods,
-  hashString, kpiValue, planKeys, planTotal, scoreRun, searchCapacity, simulate, sum,
+  AUDIENCE_NOTES, BRIEFS, CHANNELS, CHANNEL_BY_KEY, DAYPARTS, DAYPART_BY_KEY, DAYPART_CHANNELS, MESSAGES, MESSAGE_BY_KEY,
+  PROPERTIES, ROLES, ROLE_BY_KEY, WEEKS, WEIGHTS,
+  blendedCpm, calibrate, channelRatings, clonePlan, comparisonField, defaultTactic, drawEvents, emptyMods,
+  hashString, parResult, planKeys, planTotal, scoreRun, searchCapacity, simulate, sum,
 } from './mediaPlanModel';
-import type { ChannelKey, EventChoice, GameEvent, Modifiers, Plan, SimResult } from './mediaPlanModel';
+import type { ChannelKey, EventChoice, GameEvent, Modifiers, Plan, Property, Role, Setup, SimResult, Tactic, Tactics } from './mediaPlanModel';
 
 // ---------------------------------------------------------------- small pieces
 const Pips = defineComponent({
@@ -444,6 +618,8 @@ const COLORS: Record<ChannelKey, string> = {
 };
 const color = (k: ChannelKey) => COLORS[k];
 const ratings = Object.fromEntries(CHANNELS.map((c) => [c.key, channelRatings(c)])) as Record<ChannelKey, ReturnType<typeof channelRatings>>;
+const buzzPips = (b: number) => 1 + Math.min(4, Math.floor(b / 0.2));
+const ROLE_SHORT: Record<Role, string> = { awareness: 'Aware', consideration: 'Consider', conversion: 'Convert' };
 
 // ---------------------------------------------------------------- formatting
 const usd = (n: number) => {
@@ -473,71 +649,177 @@ const briefIndex = ref(dailyIndex);
 const seed = ref(hashString(`events:${dateKey}`));
 const brief = computed(() => BRIEFS[briefIndex.value]);
 const maxDemand = computed(() => Math.max(...brief.value.demand));
-const channelsByFit = computed(() => [...CHANNELS].sort((a, b) => b.fit[brief.value.audience] - a.fit[brief.value.audience]));
+const cal = computed(() => calibrate(brief.value));
+const par = computed(() => parResult(brief.value));
 
-function readToday(): { score: number; grade: string } | null {
-  try { const v = localStorage.getItem(`mpg:daily:${dateKey}`); return v ? JSON.parse(v) : null; } catch { return null; }
+interface DailyBest { points: number; grade: string }
+function readToday(): DailyBest | null {
+  try {
+    const v = JSON.parse(localStorage.getItem(`mpg:daily:${dateKey}`) ?? 'null');
+    return v && typeof v.points === 'number' ? v : null;
+  } catch { return null; }
 }
 const todaysResult = ref(readToday());
 
-const kpiLabel = computed(() => brief.value.objective === 'awareness'
-  ? 'Awareness lift, averaged across the flight and weighted toward the weeks that matter.'
-  : `Incremental ${brief.value.unit}: what actually happened, not what the dashboard says.`);
+const scoringLine = computed(() => {
+  const w = WEIGHTS[brief.value.objective];
+  const pct = (x: number) => `${Math.round(x * 100)}%`;
+  return `Points for every incremental ${brief.value.unit.replace(/s(\s|$)/, '$1')} (${pct(w.sales)}), every point of awareness (${pct(w.aware)}) and every bit of buzz (${pct(w.buzz)}). Matching an average plan scores 10,000. There's no cap.`;
+});
 
-type Stage = 'title' | 'briefing' | 'build' | 'run' | 'crunch' | 'report';
+// ---------------------------------------------------------------- stages
+type Stage = 'title' | 'briefing' | 'audience' | 'strategy' | 'tactics' | 'budget' | 'golive' | 'run' | 'crunch' | 'report';
+const STEPS: { key: Stage; label: string }[] = [
+  { key: 'briefing', label: 'Brief' },
+  { key: 'audience', label: 'Audience' },
+  { key: 'strategy', label: 'Strategy' },
+  { key: 'tactics', label: 'Tactics' },
+  { key: 'budget', label: 'Budget' },
+];
 const stage = ref<Stage>('title');
+const maxStep = ref(0);
+const stepIndex = computed(() => STEPS.findIndex((s) => s.key === stage.value));
 const root = ref<HTMLElement | null>(null);
-watch(stage, () => nextTick(() => {
-  const el = root.value;
-  if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-}));
+watch(stage, (s) => {
+  const i = STEPS.findIndex((x) => x.key === s);
+  if (i > maxStep.value) maxStep.value = i;
+  nextTick(() => {
+    const el = root.value;
+    if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+function go(s: Stage) {
+  if (s === 'briefing' && stage.value === 'title') track('game_started');
+  stage.value = s;
+}
 
+function resetPlan() {
+  audienceId.value = brief.value.audiences[0].id;
+  for (const r of ROLES) lanes[r.key] = [];
+  for (const k of Object.keys(tactics) as ChannelKey[]) delete tactics[k];
+  for (const k of Object.keys(blocks) as ChannelKey[]) delete blocks[k];
+  maxStep.value = 0;
+}
 function newPractice() {
-  stopTimer();
+  stopTimers();
   let i = Math.floor(Math.random() * BRIEFS.length);
   if (i === briefIndex.value) i = (i + 1) % BRIEFS.length;
   mode.value = 'practice';
   briefIndex.value = i;
   seed.value = Math.floor(Math.random() * 2 ** 31);
-  resetBoard();
+  resetPlan();
   stage.value = 'title';
 }
 function backToDaily() {
-  stopTimer();
+  stopTimers();
   mode.value = 'daily';
   briefIndex.value = dailyIndex;
   seed.value = hashString(`events:${dateKey}`);
-  resetBoard();
+  resetPlan();
   stage.value = 'title';
 }
-function goBriefing() { stage.value = 'briefing'; track('game_started'); }
-function goBuild() { stage.value = 'build'; track('game_briefing_done'); }
 
-// ---------------------------------------------------------------- board
+// ---------------------------------------------------------------- 2. audience
+const audienceId = ref(BRIEFS[dailyIndex].audiences[0].id);
+const audience = computed(() => brief.value.audiences.find((a) => a.id === audienceId.value) ?? brief.value.audiences[0]);
+
+// ---------------------------------------------------------------- 3. strategy
+const lanes = reactive<Record<Role, ChannelKey[]>>({ awareness: [], consideration: [], conversion: [] });
+const tactics = reactive<Tactics>({});
+const rows = computed<ChannelKey[]>(() => [...lanes.awareness, ...lanes.consideration, ...lanes.conversion]);
+
+function addChannel(k: ChannelKey, role?: Role) {
+  if (rows.value.includes(k) || rows.value.length >= 6) return;
+  const r = role ?? CHANNEL_BY_KEY[k].goodRoles[0];
+  lanes[r].push(k);
+  tactics[k] = defaultTactic(k, r);
+  blocks[k] = Array(WEEKS).fill(0);
+}
+function removeChannel(k: ChannelKey) {
+  for (const r of ROLES) lanes[r.key] = lanes[r.key].filter((x) => x !== k);
+  delete tactics[k];
+  delete blocks[k];
+}
+function moveLane(k: ChannelKey, dir: -1 | 1) {
+  const from = ROLES.findIndex((r) => lanes[r.key].includes(k));
+  const to = from + dir;
+  if (from < 0 || to < 0 || to >= ROLES.length) return;
+  lanes[ROLES[from].key] = lanes[ROLES[from].key].filter((x) => x !== k);
+  lanes[ROLES[to].key].push(k);
+  const t = tactics[k]!;
+  const wasDefault = t.message === defaultTactic(k, t.role).message;
+  t.role = ROLES[to].key;
+  if (wasDefault) t.message = defaultTactic(k, t.role).message;
+}
+const funnelHint = computed(() => {
+  if (!rows.value.length) return '';
+  if (brief.value.objective === 'sales' && !lanes.conversion.length) return 'Nothing in Conversion. Who turns all that attention into sales?';
+  if (brief.value.objective === 'awareness' && !lanes.awareness.length) return 'Nothing in Awareness on an awareness brief.';
+  if (!lanes.awareness.length && !lanes.consideration.length) return 'All conversion, no brand building. Search and retail can only capture demand that already exists.';
+  return '';
+});
+
+// Cartridge drag into funnel lanes. A press without much movement counts as a tap.
+const ghost = ref<{ key: ChannelKey; x: number; y: number } | null>(null);
+const overLane = ref<Role | null>(null);
+let dragStart: { key: ChannelKey; x: number; y: number; moved: boolean } | null = null;
+function startCartDrag(e: PointerEvent, k: ChannelKey) {
+  if (e.button > 0 || rows.value.includes(k) || rows.value.length >= 6) return;
+  dragStart = { key: k, x: e.clientX, y: e.clientY, moved: false };
+  window.addEventListener('pointermove', cartMove);
+  window.addEventListener('pointerup', cartUp, { once: true });
+  window.addEventListener('pointercancel', cartCancel, { once: true });
+}
+function cartMove(e: PointerEvent) {
+  if (!dragStart) return;
+  if (!dragStart.moved && Math.hypot(e.clientX - dragStart.x, e.clientY - dragStart.y) < 8) return;
+  dragStart.moved = true;
+  ghost.value = { key: dragStart.key, x: e.clientX, y: e.clientY };
+  const el = (document.elementFromPoint(e.clientX, e.clientY) as HTMLElement | null)?.closest<HTMLElement>('[data-lane]');
+  overLane.value = (el?.dataset.lane as Role | undefined) ?? null;
+}
+function cartUp() {
+  if (dragStart) {
+    if (!dragStart.moved) addChannel(dragStart.key);
+    else if (overLane.value) addChannel(dragStart.key, overLane.value);
+  }
+  cartCancel();
+}
+function cartCancel() {
+  dragStart = null;
+  ghost.value = null;
+  overLane.value = null;
+  window.removeEventListener('pointermove', cartMove);
+}
+
+// ---------------------------------------------------------------- 4. tactics
+const distinctMessages = computed(() => new Set(rows.value.map((k) => tactics[k]?.message)).size);
+function effectTags(p: Property, k: ChannelKey) {
+  const tags: { label: string; cls: string }[] = [];
+  const updown = (v: number, hi: number, lo: number, up: string, down: string, upGood = true) => {
+    if (v >= hi) tags.push({ label: up, cls: upGood ? 'up' : 'down' });
+    else if (v <= lo) tags.push({ label: down, cls: upGood ? 'down' : 'up' });
+  };
+  updown(p.cpm, 1.15, 0.85, 'Pricier', 'Cheaper', false);
+  updown(p.aw, 1.1, 0.9, 'Brand ▲', 'Brand ▼');
+  updown(p.cv, 1.1, 0.9, 'Response ▲', 'Response ▼');
+  if (p.buzz >= 1.4) tags.push({ label: 'Buzz ▲', cls: 'up' });
+  if (p.incr !== undefined) updown(p.incr, 1.1, 0.9, 'Incremental ▲', 'Incremental ▼');
+  const f = p.fit?.[audience.value.key];
+  if (f !== undefined) updown(f, 1.1, 0.9, 'Reaches them ▲', 'Reaches them ▼');
+  void k;
+  return tags;
+}
+
+// ---------------------------------------------------------------- 5. budget board
 const TOTAL_BLOCKS = 40;
 const blockValue = computed(() => brief.value.budget / TOTAL_BLOCKS);
-const rows = ref<ChannelKey[]>([]);
 const blocks = reactive<Partial<Record<ChannelKey, number[]>>>({});
 const tool = ref<'place' | 'erase'>('place');
 const brush = ref(1);
-
 const placed = computed(() => rows.value.reduce((s, k) => s + sum(blocks[k] ?? []), 0));
 const bank = computed(() => TOTAL_BLOCKS - placed.value);
 const cellScale = computed(() => Math.max(6, ...rows.value.flatMap((k) => blocks[k] ?? [])));
-
-function resetBoard() {
-  rows.value = [];
-  for (const k of Object.keys(blocks) as ChannelKey[]) delete blocks[k];
-}
-function addRow(k: ChannelKey) {
-  if (rows.value.includes(k) || rows.value.length >= 6) return;
-  rows.value.push(k);
-  blocks[k] = Array(WEEKS).fill(0);
-}
-function removeRow(k: ChannelKey) {
-  rows.value = rows.value.filter((x) => x !== k);
-  delete blocks[k];
-}
 const rowDollars = (k: ChannelKey) => sum(blocks[k] ?? []) * blockValue.value;
 const rowShare = (k: ChannelKey) => sum(blocks[k] ?? []) / TOTAL_BLOCKS;
 
@@ -547,9 +829,6 @@ function applyTool(k: ChannelKey, w: number) {
   if (tool.value === 'place') row[w] += Math.min(brush.value, bank.value);
   else row[w] -= Math.min(brush.value, row[w]);
 }
-function paintOnce(k: ChannelKey, w: number) { applyTool(k, w); }
-
-// Paint strokes: press on a cell and drag across others. Each cell is hit once per stroke.
 let painted: Set<string> | null = null;
 function startPaint(e: PointerEvent, k: ChannelKey, w: number) {
   if (e.button > 0) return;
@@ -575,39 +854,6 @@ function endPaint() {
   painted = null;
   window.removeEventListener('pointermove', paintMove);
 }
-
-// Cartridge drag from the shelf. A press without much movement counts as a tap.
-const boardEl = ref<HTMLElement | null>(null);
-const ghost = ref<{ key: ChannelKey; x: number; y: number } | null>(null);
-const overBoard = ref(false);
-let dragStart: { key: ChannelKey; x: number; y: number; moved: boolean } | null = null;
-function startCartDrag(e: PointerEvent, k: ChannelKey) {
-  if (e.button > 0 || rows.value.includes(k) || rows.value.length >= 6) return;
-  dragStart = { key: k, x: e.clientX, y: e.clientY, moved: false };
-  window.addEventListener('pointermove', cartMove);
-  window.addEventListener('pointerup', cartUp, { once: true });
-  window.addEventListener('pointercancel', cartCancel, { once: true });
-}
-function cartMove(e: PointerEvent) {
-  if (!dragStart) return;
-  if (!dragStart.moved && Math.hypot(e.clientX - dragStart.x, e.clientY - dragStart.y) < 8) return;
-  dragStart.moved = true;
-  ghost.value = { key: dragStart.key, x: e.clientX, y: e.clientY };
-  const r = boardEl.value?.getBoundingClientRect();
-  overBoard.value = !!r && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
-}
-function cartUp() {
-  if (dragStart && (!dragStart.moved || overBoard.value)) addRow(dragStart.key);
-  cartCancel();
-}
-function cartCancel() {
-  dragStart = null;
-  ghost.value = null;
-  overBoard.value = false;
-  window.removeEventListener('pointermove', cartMove);
-}
-onBeforeUnmount(() => { endPaint(); cartCancel(); });
-
 function spreadLeftovers() {
   let left = bank.value;
   const cells: [ChannelKey, number][] = [];
@@ -625,135 +871,255 @@ const plan = computed<Plan>(() => {
   }
   return p;
 });
+const setup = computed<Setup>(() => {
+  const t: Tactics = {};
+  for (const k of rows.value) t[k] = { ...tactics[k]! };
+  return { audience: audience.value, tactics: Array.from({ length: WEEKS }, () => ({ ...t })) };
+});
+const emptyRows = computed(() => rows.value.filter((k) => sum(blocks[k] ?? []) === 0).map((k) => CHANNEL_BY_KEY[k].name));
 const weakRows = computed(() => rows.value.filter((k) => (blocks[k] ?? []).some((n) => n > 0 && n * blockValue.value < CHANNEL_BY_KEY[k].minWeekly)).map((k) => CHANNEL_BY_KEY[k].name));
 const searchCapDollars = computed(() => (searchCapacity(brief.value, 0, 0) / 1000) * CHANNEL_BY_KEY.search.cpm);
 const searchOverCap = computed(() => (plan.value.search ?? []).some((s, w) => s > (searchCapacity(brief.value, 0, w) / 1000) * CHANNEL_BY_KEY.search.cpm * 1.5));
-const projection = computed<SimResult | null>(() => (planKeys(plan.value).length ? simulate(brief.value, plan.value, emptyMods(), calibrate(brief.value)) : null));
+const projection = computed<SimResult | null>(() => (planKeys(plan.value).length ? simulate(brief.value, plan.value, emptyMods(), cal.value, setup.value) : null));
 const askMet = computed(() => planKeys(plan.value).length > 0 && brief.value.ask.check(plan.value));
 const canLaunch = computed(() => bank.value === 0 && planKeys(plan.value).length > 0);
+
+// ---------------------------------------------------------------- go live
+const GOLIVE_LINES = ['Insertion orders signed', 'Creative approved and trafficked', 'Pixels and tracking firing', 'Pacing set for 8 weeks'];
+const goLiveStep = ref(0);
+const countdown = ref(0);
+const timers: ReturnType<typeof setTimeout>[] = [];
+function later(fn: () => void, ms: number) { timers.push(setTimeout(fn, ms)); }
+function stopTimers() { while (timers.length) clearTimeout(timers.pop()); }
+onBeforeUnmount(() => { stopTimers(); endPaint(); cartCancel(); });
+
+function goLive() {
+  stage.value = 'golive';
+  goLiveStep.value = 0;
+  countdown.value = 0;
+  GOLIVE_LINES.forEach((_, i) => later(() => (goLiveStep.value = i + 1), 350 * (i + 1)));
+  const t0 = 350 * (GOLIVE_LINES.length + 1);
+  [3, 2, 1].forEach((n, i) => later(() => (countdown.value = n), t0 + i * 550));
+  later(launch, t0 + 3 * 550);
+}
 
 // ---------------------------------------------------------------- run
 const run = reactive({ week: 0, log: [] as { week: number; text: string }[] });
 const runPlan = shallowRef<Plan>({});
+const runSetup = shallowRef<Setup>({ audience: BRIEFS[0].audiences[0], tactics: [] });
 let runMods: Modifiers = emptyMods();
-let mood = 0;
+const mood = ref(0);
 let events: GameEvent[] = [];
 const resolved = new Set<string>();
+const reviewed = new Set<number>();
 const pendingEvent = shallowRef<GameEvent | null>(null);
 const runVersion = ref(0);
-let timer: ReturnType<typeof setTimeout> | undefined;
-let skipping = false;
+const fast = ref(false);
 
 const runResult = computed(() => {
   void runVersion.value;
   return ['run', 'crunch', 'report'].includes(stage.value)
-    ? simulate(brief.value, runPlan.value, runMods, calibrate(brief.value))
+    ? simulate(brief.value, runPlan.value, runMods, cal.value, runSetup.value)
     : null;
 });
-const liveTotals = computed(() => {
+
+const baseline = (w: number) => (par.value.trueConv / WEEKS) * brief.value.demand[w] * 1.5;
+const posWeek = (i: number) => baseline(i) + (runResult.value?.weeks[i]?.trueConv ?? 0);
+const posMax = computed(() => Math.max(1, ...Array.from({ length: WEEKS }, (_, i) => posWeek(i))));
+
+const live = computed(() => {
   const r = runResult.value;
   const n = run.week;
-  if (!r || n === 0) return { spend: 0, impressions: 0, reachPct: 0, frequency: 0, dashConv: 0 };
+  const zero = { spend: 0, impressions: 0, reachPct: 0, frequency: 0, dashConv: 0, pos: 0, tracker: null as number | null, mentions: 0, index: 0 };
+  if (!r || n === 0) return zero;
   const ws = r.weeks.slice(0, n);
+  const w = WEIGHTS[brief.value.objective];
+  const p = par.value;
+  const rel = runSetup.value.audience.relevance;
+  const awareSoFar = (sum(ws.map((x, i) => x.liftPts * brief.value.demand[i])) / sum(brief.value.demand)) * rel;
+  const trackerWeek = n >= 2 ? Math.floor(n / 2) * 2 - 1 : -1;
   return {
     spend: sum(ws.map((x) => x.spend)),
     impressions: sum(ws.map((x) => x.impressions)),
     reachPct: ws[n - 1].reachPct,
     frequency: ws[n - 1].frequency,
     dashConv: sum(ws.map((x) => x.dashConv)),
+    pos: sum(ws.map((x, i) => x.trueConv + baseline(i))),
+    tracker: trackerWeek >= 0 ? r.weeks[trackerWeek].liftPts * rel : null,
+    mentions: sum(ws.map((x) => x.mentions)),
+    index: w.sales * (sum(ws.map((x) => x.trueConv)) / p.trueConv) + w.aware * (awareSoFar / p.coreLiftPts) + w.buzz * (sum(ws.map((x) => x.mentions)) / p.mentions),
   };
 });
-const chartMax = computed(() => Math.max(1, ...(runResult.value?.weeks.map((w) => w.dashConv) ?? [1])));
-
-function stopTimer() { if (timer) clearTimeout(timer); timer = undefined; }
-onBeforeUnmount(stopTimer);
+const livePoints = computed(() => Math.round(live.value.index * 10_000));
 
 function launch() {
   runPlan.value = clonePlan(plan.value);
+  runSetup.value = { audience: audience.value, tactics: setup.value.tactics.map((t) => JSON.parse(JSON.stringify(t)) as Tactics) };
   runMods = emptyMods();
-  mood = 0;
+  mood.value = 0;
   events = drawEvents(brief.value, runPlan.value, seed.value);
   resolved.clear();
+  reviewed.clear();
   pendingEvent.value = null;
+  review.value = false;
   run.week = 0;
   run.log = [];
-  skipping = false;
+  fast.value = false;
   runVersion.value++;
   stage.value = 'run';
-  track('game_launched', { channels: planKeys(plan.value).join(',') });
-  timer = setTimeout(step, 500);
+  track('game_launched', { channels: planKeys(plan.value).join(','), audience: audience.value.id });
+  later(step, 400);
 }
 
 function step() {
-  timer = undefined;
+  if (stage.value !== 'run') return;
   if (run.week >= WEEKS) { finish(); return; }
+  if ([2, 4, 6].includes(run.week) && !reviewed.has(run.week)) { openReview(); return; }
   const ev = events.find((e) => e.week === run.week && !resolved.has(e.id));
   if (ev) { pendingEvent.value = ev; return; }
   run.week++;
-  timer = setTimeout(step, skipping ? 60 : 750);
+  later(step, fast.value ? 150 : 800);
 }
 
 function choose(c: EventChoice) {
   const ev = pendingEvent.value;
   if (!ev) return;
   const p = clonePlan(runPlan.value);
-  mood += c.apply(p, runMods);
+  mood.value += c.apply(p, runMods);
   runPlan.value = p;
   resolved.add(ev.id);
   run.log.push({ week: ev.week, text: `${ev.emoji} ${ev.title}. You chose: ${c.label}.` });
   pendingEvent.value = null;
   runVersion.value++;
   track('game_event_choice', { event: ev.id, choice: c.label });
-  timer = setTimeout(step, skipping ? 60 : 400);
+  later(step, fast.value ? 150 : 400);
 }
 
-function skipToEnd() {
-  skipping = true;
-  stopTimer();
-  step();
+// Optimization reviews after weeks 2, 4 and 6.
+const review = ref(false);
+const reviewWeights = reactive<Partial<Record<ChannelKey, number>>>({});
+const reviewTactics = reactive<Tactics>({});
+const reviewStats = shallowRef<SimResult | null>(null);
+const reviewRows = computed(() => planKeys(runPlan.value).filter((k) => sum(runPlan.value[k]!.slice(run.week)) > 0 || sum(runPlan.value[k]!.slice(0, run.week)) > 0));
+const remainingOf = (k: ChannelKey) => sum((runPlan.value[k] ?? []).slice(run.week));
+const remainingTotal = computed(() => planKeys(runPlan.value).reduce((s, k) => s + remainingOf(k), 0));
+
+function openReview() {
+  const W = run.week;
+  const sofar: Plan = {};
+  for (const k of planKeys(runPlan.value)) sofar[k] = runPlan.value[k]!.map((v, w) => (w < W ? v : 0));
+  reviewStats.value = simulate(brief.value, sofar, runMods, cal.value, runSetup.value);
+  const total = remainingTotal.value || 1;
+  for (const k of Object.keys(reviewWeights) as ChannelKey[]) delete reviewWeights[k];
+  for (const k of Object.keys(reviewTactics) as ChannelKey[]) delete reviewTactics[k];
+  for (const k of reviewRows.value) {
+    reviewWeights[k] = Math.round((remainingOf(k) / total) * 100 / 5) * 5;
+    reviewTactics[k] = { ...(runSetup.value.tactics[W]?.[k] ?? defaultTactic(k)) };
+  }
+  review.value = true;
+}
+function runSoFar(k: ChannelKey) {
+  const c = reviewStats.value?.byChannel[k];
+  return { spend: c?.spend ?? 0, dash: c?.dashConv ?? 0, freq: c?.frequency ?? 0, mentions: c?.mentions ?? 0 };
+}
+const reviewWeightTotal = computed(() => reviewRows.value.reduce((s, k) => s + (reviewWeights[k] ?? 0), 0));
+const reviewDollars = (k: ChannelKey) => (reviewWeightTotal.value ? (remainingTotal.value * (reviewWeights[k] ?? 0)) / reviewWeightTotal.value : 0);
+
+function applyReview() {
+  const W = run.week;
+  const changes: string[] = [];
+  if (reviewWeightTotal.value > 0) {
+    const p = clonePlan(runPlan.value);
+    let moved = 0;
+    for (const k of reviewRows.value) {
+      const target = reviewDollars(k);
+      const row = p[k] ?? Array(WEEKS).fill(0);
+      const cur = sum(row.slice(W));
+      moved += Math.abs(target - cur);
+      if (cur > 0) for (let w = W; w < WEEKS; w++) row[w] *= target / cur;
+      else for (let w = W; w < WEEKS; w++) row[w] = target / (WEEKS - W);
+      p[k] = row;
+      if (target === 0 && cur > 0) changes.push(`paused ${CHANNEL_BY_KEY[k].name}`);
+    }
+    if (moved / 2 > remainingTotal.value * 0.05) changes.push(`moved ${usd(moved / 2)} between channels`);
+    runPlan.value = p;
+  }
+  const t = runSetup.value.tactics.map((x) => ({ ...x }));
+  for (const k of reviewRows.value) {
+    const before = t[W]?.[k] ?? defaultTactic(k);
+    const after = reviewTactics[k]!;
+    if (after.message !== before.message) changes.push(`${CHANNEL_BY_KEY[k].name} creative → ${MESSAGE_BY_KEY[after.message].name}`);
+    if (after.property !== before.property) changes.push(`${CHANNEL_BY_KEY[k].name} → ${PROPERTIES[k].find((p) => p.id === after.property)?.name}`);
+    for (let w = W; w < WEEKS; w++) t[w] = { ...t[w], [k]: { ...after } };
+  }
+  runSetup.value = { ...runSetup.value, tactics: t };
+  run.log.push({ week: W - 1, text: changes.length ? `🔧 Optimization: ${changes.join('; ')}.` : '🔧 Optimization review: no changes.' });
+  track('game_review', { week: W, changes: changes.length });
+  closeReview();
+}
+function skipReview() {
+  run.log.push({ week: run.week - 1, text: '🔧 Optimization review: no changes.' });
+  closeReview();
+}
+function closeReview() {
+  reviewed.add(run.week);
+  review.value = false;
+  runVersion.value++;
+  later(step, fast.value ? 150 : 400);
 }
 
 // ---------------------------------------------------------------- report
-interface Report {
-  result: SimResult;
-  finalPlan: Plan;
-  best: { plan: Plan; kpi: number };
-  score: ReturnType<typeof scoreRun>;
-}
+interface Report { result: SimResult; finalPlan: Plan; score: ReturnType<typeof scoreRun> }
 const report = shallowRef<Report | null>(null);
+const newHigh = ref(false);
 
 function finish() {
   stage.value = 'crunch';
-  setTimeout(() => {
+  later(() => {
     const b = brief.value;
-    const cal = calibrate(b);
-    const result = simulate(b, runPlan.value, runMods, cal);
+    const result = simulate(b, runPlan.value, runMods, cal.value, runSetup.value);
     const field = comparisonField(b, events);
-    const best = bestPlan(b, field, events);
-    const bestKpi = Math.max(best.kpi, kpiValue(b, result));
-    const score = scoreRun(b, runPlan.value, result, field, bestKpi, mood);
-    report.value = { result, finalPlan: runPlan.value, best, score };
-    stage.value = 'report';
+    const score = scoreRun(b, runPlan.value, result, mood.value, field);
+    report.value = { result, finalPlan: runPlan.value, score };
+    newHigh.value = false;
     if (mode.value === 'daily') {
       try {
         const prev = readToday();
-        if (!prev || score.score > prev.score) localStorage.setItem(`mpg:daily:${dateKey}`, JSON.stringify({ score: score.score, grade: score.grade }));
+        if (!prev || score.points > prev.points) {
+          localStorage.setItem(`mpg:daily:${dateKey}`, JSON.stringify({ points: score.points, grade: score.grade }));
+          newHigh.value = !!prev;
+        }
       } catch {}
-      todaysResult.value = readToday() ?? { score: score.score, grade: score.grade };
+      todaysResult.value = readToday() ?? { points: score.points, grade: score.grade };
     }
-    track('game_finished', { score: score.score, grade: score.grade, percentile: Math.round(score.pct * 100) });
-  }, 50);
+    stage.value = 'report';
+    track('game_finished', { points: score.points, grade: score.grade, percentile: Math.round((score.pct ?? 0) * 100) });
+  }, 60);
 }
 
 const verdict = computed(() => {
-  const s = report.value?.score.score ?? 0;
-  if (s >= 90) return 'High score! Promote this planner.';
-  if (s >= 80) return 'The client is renewing.';
-  if (s >= 70) return 'Solid. A few things to tighten.';
-  if (s >= 60) return 'The client has "questions."';
-  if (s >= 50) return 'The account is under review.';
+  const p = report.value?.score.points ?? 0;
+  if (p >= 22_000) return 'Legendary. Frame this flowchart.';
+  if (p >= 16_500) return 'High score! Promote this planner.';
+  if (p >= 13_000) return 'The client is renewing.';
+  if (p >= 10_000) return 'Beat par. A few things to tighten.';
+  if (p >= 8_000) return 'The client has "questions."';
+  if (p >= 6_500) return 'The account is under review.';
   return 'Game over. The client is going to pitch.';
 });
+
+const outcomeRows = computed(() => {
+  const r = report.value;
+  if (!r) return [];
+  const w = WEIGHTS[brief.value.objective];
+  const x = r.score.ratios;
+  return [
+    { key: 'sales', label: `Incremental ${brief.value.unit}`, value: int(r.result.trueConv), ratio: x.sales, points: Math.round(w.sales * x.sales * 10_000), color: 'var(--green)' },
+    { key: 'aware', label: 'Awareness', value: `+${r.result.coreLiftPts.toFixed(1)} pts among ${brief.value.audiences[0].label.toLowerCase()}`, ratio: x.aware, points: Math.round(w.aware * x.aware * 10_000), color: 'var(--cyan)' },
+    { key: 'buzz', label: 'Buzz', value: `${compact(r.result.mentions)} mentions`, ratio: x.buzz, points: Math.round(w.buzz * x.buzz * 10_000), color: 'var(--pink)' },
+  ];
+});
+const outcomeMax = computed(() => Math.max(2, ...outcomeRows.value.map((o) => o.ratio)) * 1.05);
 
 const attributionRows = computed(() => {
   const r = report.value?.result;
@@ -771,18 +1137,15 @@ function flowRows(p: Plan) {
     .sort((a, b) => sum(p[b]!) - sum(p[a]!))
     .map((k) => ({ key: k, weeks: p[k]!, share: sum(p[k]!) / total }));
 }
-const flowcharts = computed(() => {
-  const r = report.value;
-  if (!r) return [];
-  const mk = (title: string, sub: string, p: Plan) => {
-    const rows = flowRows(p);
-    return { title, sub, rows, max: Math.max(1, ...rows.flatMap((x) => x.weeks)) };
-  };
-  const bestVal = brief.value.objective === 'awareness' ? `+${r.best.kpi.toFixed(1)} pts avg lift` : `${int(r.best.kpi)} incremental ${brief.value.unit}`;
-  return [
-    mk('Your flowchart', 'As it ran, after in-flight changes. Brighter = more spend.', r.finalPlan),
-    mk('Best plan found', `${bestVal}, same events, no in-flight changes.`, r.best.plan),
-  ];
+const flowMax = computed(() => Math.max(1, ...flowRows(report.value?.finalPlan ?? {}).flatMap((x) => x.weeks)));
+const planSummary = computed(() => {
+  const final = runSetup.value.tactics[WEEKS - 1] ?? {};
+  return flowRows(report.value?.finalPlan ?? {}).map(({ key }) => {
+    const t: Tactic = final[key] ?? defaultTactic(key);
+    const prop = PROPERTIES[key].find((p) => p.id === t.property)?.name ?? '';
+    const dp = DAYPART_CHANNELS.includes(key) ? ` · ${DAYPART_BY_KEY[t.daypart].name}` : '';
+    return { key, text: `${ROLE_BY_KEY[t.role].name} · ${prop}${dp} · "${MESSAGE_BY_KEY[t.message].name}"` };
+  });
 });
 
 const toolLinks = computed(() => {
@@ -790,7 +1153,7 @@ const toolLinks = computed(() => {
   const seen = new Set<string>();
   const out: { name: string; href: string }[] = [];
   for (const k of keys) for (const t of CHANNEL_BY_KEY[k].tools) if (!seen.has(t.href)) { seen.add(t.href); out.push(t); }
-  for (const t of [{ name: 'Measured', href: '/measured' }, { name: 'Recast', href: '/recast' }, { name: 'Google Meridian', href: '/google-meridian' }, { name: 'All tools', href: '/' }]) {
+  for (const t of [{ name: 'Halliard', href: '/halliard' }, { name: 'Measured', href: '/measured' }, { name: 'Recast', href: '/recast' }, { name: 'All tools', href: '/' }]) {
     if (!seen.has(t.href)) { seen.add(t.href); out.push(t); }
   }
   return out;
@@ -807,7 +1170,7 @@ const shareText = computed(() => {
     .map((row) => `${CHANNEL_BY_KEY[row.key].emoji} ${row.weeks.map((v) => (v > 0 ? SHARE_SQUARES[row.key] : '⬛')).join('')}`)
     .join('\n');
   const head = mode.value === 'daily' ? `Daily brief #${dayNumber}` : 'Practice brief';
-  return `MEDIA PLAN: THE GAME 🕹️\n${head} · ${brief.value.client} ${brief.value.emoji}\nScore ${r.score.score}/100 (${r.score.grade})\n\n${grid}\n\n${PAGE_URL}`;
+  return `MEDIA PLAN: THE GAME 🕹️\n${head} · ${brief.value.client} ${brief.value.emoji}\n${r.score.points.toLocaleString('en-US')} pts (${r.score.grade})\n\n${grid}\n\n${PAGE_URL}`;
 });
 const linkedinUrl = computed(() => `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(PAGE_URL)}`);
 const xUrl = computed(() => `https://x.com/intent/post?text=${encodeURIComponent(shareText.value)}`);
@@ -817,14 +1180,14 @@ async function copyShare() {
   try {
     await navigator.clipboard.writeText(shareText.value);
     copied.value = true;
-    setTimeout(() => (copied.value = false), 2000);
+    later(() => (copied.value = false), 2000);
     track('game_shared', { network: 'copy' });
   } catch {}
 }
 
 function retry() {
-  stopTimer();
-  stage.value = 'build';
+  stopTimers();
+  stage.value = 'budget';
 }
 </script>
 
@@ -1037,4 +1400,60 @@ function retry() {
 .track { display: block; }
 .attr .bar { display: block; height: 12px; background: var(--muted); min-width: 2px; }
 .attr .bar.dash { background: #5b5591; }
+
+/* step bar */
+.steps { display: flex; gap: 3px; padding: 0.5rem; background: #0e0c24; border-bottom: 3px solid var(--line); overflow-x: auto; }
+.step-btn { flex: 1 1 0; display: flex; align-items: center; justify-content: center; gap: 0.4rem; font-size: 11px; padding: 0.45rem 0.4rem; color: var(--muted); background: var(--panel); border: 2px solid var(--line); white-space: nowrap; }
+.step-btn.done { color: var(--ink); }
+.step-btn.on { background: var(--gold); color: var(--line); }
+.step-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.step-n { display: inline-grid; place-items: center; width: 1.2rem; height: 1.2rem; background: rgb(0 0 0 / 0.25); font-size: 10px; }
+
+/* audience */
+.aud-card { text-align: left; padding: 1rem; background: var(--panel); border: 3px solid var(--line); box-shadow: 4px 4px 0 var(--line); min-width: 0; }
+.aud-card:hover { background: var(--panel2); }
+.aud-card.on { border-color: var(--gold); box-shadow: 4px 4px 0 var(--gold); }
+.stat .dt { display: block; font-family: 'Silkscreen', monospace; text-transform: uppercase; font-size: 10px; color: var(--muted); }
+.stat .dd { display: block; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* strategy */
+.shelf-wide { flex-wrap: wrap; overflow: visible; }
+@media (max-width: 1023px) { .shelf-wide { flex-wrap: nowrap; overflow-x: auto; } }
+@media (min-width: 1024px) { .shelf-wide { flex-direction: row; } .shelf-wide .cart { width: 180px; } }
+.role-tag { font-size: 9px; padding: 1px 4px; color: var(--line); background: var(--muted); }
+.r-awareness.role-tag, .lane.r-awareness .lane-title { background: var(--pink); }
+.r-consideration.role-tag, .lane.r-consideration .lane-title { background: var(--cyan); }
+.r-conversion.role-tag, .lane.r-conversion .lane-title { background: var(--green); }
+.lane { background: var(--panel); border: 3px solid var(--line); box-shadow: 4px 4px 0 var(--line); padding: 0.75rem; min-width: 0; transition: outline-color 0.1s; outline: 3px dashed transparent; outline-offset: 2px; }
+.lane.hot { outline-color: var(--gold); }
+.lane-title { display: inline-block; font-size: 13px; color: var(--line); padding: 0.15rem 0.5rem; margin-bottom: 0.5rem; }
+.lane-chip { display: flex; align-items: center; gap: 0.4rem; background: var(--panel2); border: 2px solid var(--line); border-left: 6px solid var(--c); padding: 0.35rem 0.4rem; font-size: 13px; font-weight: 600; min-width: 0; }
+.chip-btn { width: 1.5rem; height: 1.5rem; display: inline-grid; place-items: center; font-size: 10px; color: var(--muted); border: 2px solid var(--line-soft); }
+.chip-btn:hover:not(:disabled) { color: var(--gold); border-color: var(--gold); }
+.chip-btn:disabled { opacity: 0.3; }
+
+/* tactics */
+.tactic-card { border-left: 8px solid var(--c); }
+.opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.4rem; }
+.opts-5 { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.opt { text-align: left; padding: 0.5rem 0.6rem; background: var(--panel2); border: 2px solid var(--line); min-width: 0; }
+.opt:hover { border-color: var(--muted); }
+.opt.on { border-color: var(--gold); background: #3a3270; box-shadow: inset 0 0 0 1px var(--gold); }
+.eff { font-size: 10px; padding: 1px 5px; border: 1px solid currentColor; }
+.eff.up { color: var(--green); }
+.eff.down { color: var(--orange); }
+
+/* go live */
+.countdown { animation: pop 0.55s steps(4) infinite; }
+@keyframes pop { 0% { transform: scale(1.4); opacity: 0.4; } 100% { transform: scale(1); opacity: 1; } }
+
+/* review */
+.dialog-wide { max-width: 46rem; }
+.review-row { background: var(--panel); border: 2px solid var(--line); border-left: 6px solid var(--c); padding: 0.6rem 0.75rem; }
+.sel { background: var(--panel2); color: var(--ink); border: 2px solid var(--line-soft); padding: 0.35rem 0.4rem; font-size: 12px; font-family: inherit; max-width: 100%; }
+
+/* report */
+.par-track { position: relative; height: 14px; background: var(--cell); border: 2px solid var(--line); }
+.par-bar { position: absolute; left: 0; top: 0; bottom: 0; }
+.par-line { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); }
 </style>
