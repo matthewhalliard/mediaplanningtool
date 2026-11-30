@@ -131,6 +131,7 @@ Yes. Equativ offers retail media solutions for both retailers looking to monetiz
 
 ## Recent Updates (2025–2026)
 
+- **June 2025**: Equativ completed its integration with Sharethrough, the native-specialist SSP it merged with in June 2024, and Sharethrough now operates under the Equativ brand ([Equativ press release, June 9, 2025](https://www.equativ.com/press/equativ-and-sharethrough-will-now-operate-under-equativ-brand-solidifying-global-position-as-leading-end-to-end-media-platform)).
 - **December 2025**: Global launch of AI Media Planning Agent — the first agentic AI co-planner embedded in a curation platform; cuts planning time by 40%
 - **January 2025**: Maestro by Equativ launched (upgrade of Equativ Buyer Connect) with Advanced Data Capabilities, Meta Deals, Campaign Activation, GreenPMPs™, and Creative Enhancements
 - **Q1 2026**: Expanding AI Agent suite to include optimization, troubleshooting, and reporting agents

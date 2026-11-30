@@ -13,7 +13,7 @@ tags:
   - in-house-teams
   - media-planners
   - marketing-directors
-link: https://www.bluhorn.com/
+link: https://simpli.fi/software/media-planning
 heroImage: ./images/bluhorn.png
 featured: false
 targetUsers:
@@ -175,6 +175,7 @@ No representative user quotes are available from verified review platforms. User
 
 ## Recent Updates (2025–2026)
 
+- **Ownership**: BluHorn is part of Simpli.fi, which lists BluHorn among its media-management software acquisitions alongside Advantage Software and CoreMedia Systems (Simpli.fi, September 2023). bluhorn.com no longer loads (checked November 2026); the product is now marketed through Simpli.fi's media planning software. See also [Advantage (now Simpli.fi)](/advantage).
 - **April 2025**: Launched integration with ApproveThis, enabling automated multi-step approval workflows for media buy authorizations directly inside BluHorn
 - **2025**: Continued expansion of API connectivity for custom integrations with agency tech stacks
 - **2025**: Ongoing improvements to post-buy reconciliation reporting and discrepancy management tools

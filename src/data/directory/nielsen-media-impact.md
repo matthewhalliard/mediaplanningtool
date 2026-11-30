@@ -100,6 +100,9 @@ Nielsen Media Impact is typically purchased by enterprise agencies and large adv
 
 ## Recent Updates
 
+- **2026-07** — The Media Rating Council's Q2 2026 accreditation update reported that Nielsen One withdrew from the MRC accreditation process (VideoAmp withdrew at the same time).  
+  https://www.mediaratingcouncil.org/sites/default/files/News/MRC%20Accreditation%20Status%20Quarterly%20Update_Q2%2026%207.14.26.pdf
+- **2025-08** — Nielsen sold its marketing mix modeling business to Circana, which completed the acquisition in August 2025. Nielsen Media Impact remains Nielsen's cross-media planning tool; for MMM see [Circana Marketing Mix](/circana-marketing-mix).
 - **2026-03-12** — Nielsen launched its 2026 upfront planning research series, including “The 2026 Upfront Planning Guide” and new demographic breakouts for FAST and AVOD, plus updated insights on ad-supported TV viewing and sports.  
   https://www.nielsen.com/news-center/2026/nielsen-launches-2026-upfront-planning-series-with-new-datato-help-marketers-and-agencies-unlock-growth-innovation-opportunities/
 - **2026-02-25** — Nielsen introduced **200+ new advanced audience segments** sourced from Scarborough and made them available via Nielsen ONE (cross-media planning and measurement).  

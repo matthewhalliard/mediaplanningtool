@@ -209,6 +209,7 @@ For brand strategy and persona development, Resonate may feel more marketer-frie
 
 ## Recent Updates (2025–2026)
 
+- **September 22, 2026:** The U.S. Joint Industry Committee re-certified Comscore, along with iSpot and [VideoAmp](/videoamp), as a national TV currency for the 2026–2028 term ([Advanced Television](https://www.advanced-television.com/2026/09/22/us-joint-industry-committee-recertifies-comscore-ispot-videoamp/)).
 - **January 2026:** Proximic by Comscore released the 2026 State of Programmatic report, based on more than 200 media buyer respondents, with 58% expecting programmatic investment to increase in 2026 and 82% saying AI-powered optimization is essential.
 - **January 2026:** Comscore announced audio targeting and measurement capabilities with The Trade Desk, including content-level contextual targeting across streaming audio and millions of podcasts.
 - **January 2026:** Comscore announced that ESPN would use Comscore Content Measurement to unify audience measurement across linear, streaming, digital, and social properties.
