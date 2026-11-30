@@ -1,9 +1,9 @@
 ---
 id: optimine
 title: OptiMine
-seoTitle: "OptiMine: Pricing, Reviews & Features 2026"
-h1: "OptiMine: Pricing, Reviews & Features 2026"
-description: Privacy-safe marketing mix modeling and attribution platform. AI/ML measurement across digital and traditional channels. Acquired by Uptempo in Aug 2025.
+seoTitle: "OptiMine Review: MMM Platform Now Part of Uptempo"
+h1: "OptiMine Review: MMM Platform Now Part of Uptempo"
+description: "OptiMine is a marketing mix modeling platform acquired by Uptempo in August 2025. Custom pricing. Ad-level measurement of digital and traditional media without cookies or PII."
 tags:
   - media-planning
   - multi-channel
@@ -23,166 +23,152 @@ targetUsers:
 functionality:
   - Marketing Mix Modeling (MMM)
   - Cross-Channel Attribution
-  - AI/ML Model Automation
   - Scenario Planning
   - Budget Optimization
   - Privacy-Safe Measurement
 pricing: Enterprise
 category: Marketing Mix Modeling & Attribution
+atAGlance:
+  price: "Not published; demo only. Uptempo Marketing Analytics tiers priced by model granularity, no amounts (optimine.com and uptempo.io, Nov 2026)"
+  bestFor: "Enterprise advertisers that need MMM covering both digital and traditional media at ad and campaign level."
+  strengths:
+    - "Measures digital and traditional channels down to individual ads and campaigns"
+    - "Works without PII, cookies or identity data"
+    - "Named a Leader in the 2024 Gartner Magic Quadrant for MMM Solutions"
+    - "Backed by Uptempo's planning and budgeting platform since 2025"
+  drawbacks:
+    - "No public pricing"
+    - "Now sold alongside Uptempo, so product direction depends on the parent company"
+    - "Very few public user reviews to judge it by"
+  alternatives:
+    - "recast"
+    - "measured"
+    - "circana-marketing-mix"
+    - "google-meridian"
+lastChecked: 2026-11-30
 ---
 
-**Privacy-safe marketing mix modeling and cross-channel attribution platform for enterprise advertisers**
+**OptiMine is an enterprise marketing mix modeling (MMM) and attribution platform that measures digital and traditional media down to individual ads and campaigns. Uptempo acquired it in August 2025.**
 
-OptiMine is an enterprise measurement platform specializing in marketing mix modeling (MMM) and cross-channel attribution. It provides granular, ad-level and campaign-level measurement across digital and traditional media without using personal identifiable information or cookies — making it a compliant solution as the industry navigates a privacy-first measurement environment. In August 2025, OptiMine was acquired by Uptempo to strengthen Uptempo's marketing performance solution.
+OptiMine says its software "delivers attribution without using PII, cookies, tracking or identity data," and that it is the only provider measuring both digital and traditional channels at ad and campaign level. Uptempo, an enterprise platform for marketing planning, budgeting and performance, announced the acquisition on August 28, 2025; terms were not disclosed. On July 22, 2026 Uptempo launched Uptempo Marketing Analytics, Powered by OptiMine, a channel-level entry tier of MMM built on the OptiMine platform. Existing OptiMine customers stay on the OptiMine platform with their granular models. The optimine.com site is still live and carries an OptiMine-Uptempo logo.
 
 ## Key Features
 
-### 📊 **Granular Cross-Channel Measurement**
-- Ad-level and campaign-level attribution across digital and traditional channels
-- Covers search, social, display, video, TV, radio, print, and OOH
-- Unified view of contribution across all media investments
-- No reliance on PII or cookies — fully privacy-safe methodology
+OptiMine's site groups its software into three products plus services:
 
-### 🤖 **AI/ML Model Automation**
-- Automated model building and updating reduces manual analyst time
-- Machine learning adapts models to changing market conditions
-- AI-driven scenario planning for budget allocation recommendations
-- Continuous learning from new campaign data as it arrives
+### Insight
+- Measurement "from campaign level to individual ads across all media"
+- Covers both digital and traditional channels in one model
+- No reliance on PII, cookies, tracking or identity data
 
-### 🎯 **Scenario Planning & Budget Optimization**
-- Model-driven scenario analysis across channel mix alternatives
-- Budget optimization recommendations to maximize ROAS
-- Forward-looking spend planning based on historical response curves
-- What-if analysis for budget reallocation decisions
+### Inspire
+- Shows yields, saturation levels and diminishing returns by channel
+- Runs scenarios in real time to test budget changes
 
-### ⚡ **Fast Implementation**
-- Faster time-to-insight compared to traditional MMM approaches
-- Streamlined onboarding with pre-built model frameworks
-- Lower implementation complexity than legacy measurement platforms
-- Reference customers report high satisfaction with implementation ease
+### Intent
+- Budget and media planning for future periods
+- Model-based evidence to justify and defend marketing budgets
 
-### 🔒 **Privacy-Safe Architecture**
-- No PII collection or processing
-- No reliance on third-party cookies or device IDs
-- Compliant with GDPR, CCPA, and evolving privacy regulations
-- Future-proof measurement approach as tracking restrictions tighten
+### Expert Services
+- Consulting and analytics support alongside the software
+
+OptiMine also claims "the fastest implementation in the market." That is a vendor claim we have not seen independently tested.
 
 ## Business Impact
 
-- **Actionable Attribution**: Understand true contribution of each channel, including hard-to-measure traditional media
-- **Budget Efficiency**: Reallocate spend toward highest-performing channels with model-backed confidence
-- **Compliance Confidence**: Privacy-safe methodology reduces legal and regulatory exposure
-- **Analyst Efficiency**: AI/ML automation reduces the time required to build and maintain measurement models
-
-## Enterprise Features
-
-### 🏢 **Enterprise Capabilities**
-- Multi-brand and multi-market measurement configurations
-- Custom model specifications for complex advertiser structures
-- Integration with existing data infrastructure and BI tools
-- Dedicated implementation and customer success support
-
-### 🔗 **Data Integration**
-- Ingests data from digital platforms, ad servers, and traditional media
-- Connects to first-party sales and conversion data
-- Flexible data pipeline for diverse enterprise tech stacks
-- Compatible with major cloud data warehouse environments
-
-### 🛡️ **Security & Compliance**
-- Privacy-first architecture as foundational design principle
-- Enterprise data security standards
-- Compliance support for regulated industries
-- Audit-ready data handling and model documentation
+- **Traditional media in the model**: TV, radio, print and out-of-home can be measured alongside digital, which digital-only attribution tools cannot do
+- **Budget decisions**: saturation and diminishing-return outputs show where extra spend is likely to earn less
+- **Privacy**: because the method does not use user-level identifiers, it is not affected by cookie loss or tracking limits
 
 ## Getting Started
 
-### 📋 **Implementation**
-- OptiMine is an enterprise platform with a consultative sales and implementation process
-- Onboarding includes model setup, data integration, and team training
-- Timeline varies based on data complexity and channel scope
+### Implementation
+- OptiMine is sold through a demo and consultative sales process
+- Onboarding covers data integration and model setup; timing depends on data complexity and channel scope
 
-### 💰 **Pricing**
-- **Enterprise / Custom Only**: OptiMine pricing is not publicly available
-- Contact OptiMine (now part of Uptempo) for pricing and implementation scoping
-- Enterprise SaaS model — annual contracts are standard
+### Pricing
+- **Not published**: optimine.com offers only a demo request
+- Uptempo says Uptempo Marketing Analytics uses tiered pricing that scales with model granularity, without published amounts
+- Contact OptiMine or Uptempo for a quote
 
 ## Perfect For
 
-- **Enterprise Marketers**: Large advertisers needing robust, privacy-compliant measurement across full media mix
-- **Media Agencies**: Analytics teams building measurement frameworks for major clients
-- **Performance Marketing Teams**: Groups seeking granular attribution to validate and optimize channel investment
-- **Analytics Teams**: Data and insights functions that need automated MMM without heavy manual modeling
-- **CMOs and Marketing Directors**: Leaders who need defensible, model-based evidence for budget decisions
+- **Enterprise Marketers**: large advertisers measuring a full media mix that includes offline channels
+- **Media Agencies**: analytics teams building measurement for major clients
+- **Analytics Teams**: groups that want MMM software rather than a one-off consulting study
+- **CMOs and Marketing Directors**: leaders who need model-based evidence for budget decisions
+- **Uptempo customers**: teams already using Uptempo for marketing planning and budgets
 
 ## Why Choose OptiMine?
 
-✅ **Privacy-Safe by Design**: No PII or cookies — built for the post-cookie measurement world  
-✅ **Granular Attribution**: Ad-level and campaign-level measurement, not just aggregate channel views  
-✅ **AI Automation**: Model automation reduces the analyst burden of traditional MMM  
-✅ **Fast Implementation**: Faster time-to-insight than legacy measurement approaches  
-✅ **ANA Partnership**: Named Strategic Thought Leader Partner by the Association of National Advertisers (March 2025)  
+- **Privacy-safe by design**: no PII, cookies or identity data
+- **Granular**: ad-level and campaign-level measurement, not only channel totals
+- **Digital and traditional media together**: one model across online and offline channels
+- **Analyst recognition**: named a Leader in the 2024 Gartner Magic Quadrant for Marketing Mix Modeling Solutions, per OptiMine's March 2025 announcement
+- **ANA partnership**: joined the Association of National Advertisers as a Thought Leader Partner in 2025
 
 ## Frequently Asked Questions
 
 **How much does OptiMine cost?**
-OptiMine pricing is not publicly listed — it operates on an enterprise SaaS model with custom contracts. Contact OptiMine or its parent company Uptempo for pricing information.
+OptiMine does not publish pricing. Its site offers a demo request only. Contact OptiMine or its parent company, Uptempo, for a quote.
 
 **Was OptiMine acquired?**
-Yes. OptiMine was acquired by Uptempo in August 2025 to enhance Uptempo's marketing performance solution. The platform continues to operate and develop under Uptempo's ownership.
+Yes. Uptempo announced on August 28, 2025 that it had acquired OptiMine Software. Terms were not disclosed. Uptempo's CEO said the deal adds OptiMine's MMM capabilities and analytics to Uptempo's platform.
 
-**What is the difference between OptiMine and traditional marketing mix modeling?**
-Traditional MMM typically requires months of analyst work to build models and is updated infrequently. OptiMine's AI/ML automation accelerates model building, enables more frequent updates, and delivers granular ad-level insights that older MMM methodologies cannot match.
+**What is Uptempo Marketing Analytics?**
+It is an MMM tier Uptempo launched on July 22, 2026, built on the OptiMine platform. It models incremental revenue by channel across digital and traditional media using data a marketer already has, with what-if scenarios and a built-in testing tool. Teams can move to OptiMine's full granular models later. Uptempo says pricing is tiered by model granularity but has not published amounts.
 
 **Is OptiMine cookie-free?**
-Yes. OptiMine's measurement approach does not rely on cookies, device IDs, or personal identifiable information. This makes it compatible with privacy regulations and future-proof as third-party tracking continues to erode.
-
-**How does OptiMine compare to Measured?**
-[Measured](/measured) focuses on incrementality testing and media incrementality measurement. OptiMine specializes in marketing mix modeling and cross-channel attribution. The two approaches are complementary — MMM for strategic budget decisions, incrementality testing for in-flight optimization.
+OptiMine says it delivers attribution without using PII, cookies, tracking or identity data.
 
 **Does OptiMine cover traditional media channels?**
-Yes. OptiMine measures both digital and traditional channels including TV, radio, print, and OOH — giving it an advantage over digital-only attribution platforms when brands have significant traditional media investment.
+Yes. OptiMine says it measures both digital and traditional marketing channels down to individual ads and campaigns.
 
-**What is the Forrester Wave recognition?**
-OptiMine was included in the Forrester Wave for Marketing Measurement and Optimization (Q1 2026), placing it among the recognized vendors in the enterprise marketing measurement category.
+**How does OptiMine compare to Measured?**
+[Measured](/measured) is built around incrementality experiments, such as geo holdout tests, which it uses to calibrate its MMM. OptiMine is model-led MMM software. Many teams use experiments to check the assumptions in a model.
 
 ## User Reviews & Social Proof
 
-OptiMine has limited publicly available reviews on G2 and Capterra, with fewer than 10 publicly attributed reviews. Available feedback highlights ease of use and analytical depth:
-
-> "One of the things I like most about OptiMine is its simple and friendly interface. Navigation is intuitive..." — G2 reviewer
-
-> "OptiMine is a tool that can make a difference in the performance of advertising campaigns. Its advanced analysis capabilities allow opportunities for improvement to be identified in real time..." — G2 reviewer
-
-> "Reference customers gave OptiMine high marks for its ease of implementation, reasonable pricing, and quality of insights." — Referenced via OptiMine site and Gartner
+OptiMine has very few public user reviews, so we do not quote a rating. Its homepage shows logos for Deloitte, NYU, Domino's, Amazon and Truist under "Trusted by the World's Leading Brands." In March 2025 OptiMine said it had been named a Leader in the 2024 Gartner Magic Quadrant for Marketing Mix Modeling Solutions.
 
 ## OptiMine vs Alternatives
 
 ### OptiMine vs Measured
-[Measured](/measured) is an incrementality-first measurement platform that uses controlled experiments to isolate media contribution. OptiMine uses marketing mix modeling for broader strategic measurement. They address different but complementary measurement needs — MMM for portfolio-level decisions, incrementality for channel-level validation.
+[Measured](/measured) is an incrementality-first platform that runs controlled experiments and calibrates its MMM with the results. OptiMine is MMM software that does not depend on running tests. The two approaches can work together: MMM for portfolio decisions, experiments to check channel-level assumptions.
 
 ### OptiMine vs Northbeam
-[Northbeam](/northbeam) is a multi-touch attribution platform primarily for direct-to-consumer digital advertisers. OptiMine covers a wider channel scope including traditional media, making it a better fit for advertisers with significant offline media spend.
+[Northbeam](/northbeam) is a multi-touch attribution platform aimed mainly at ecommerce and DTC advertisers. OptiMine covers a wider channel scope including traditional media, which suits advertisers with significant offline spend.
 
-### OptiMine vs Analytic Partners
-Analytic Partners is a global measurement consultancy offering MMM services with a strong enterprise client base. OptiMine differentiates with its software-led approach and AI automation — providing faster, more frequent model updates compared to traditional consulting-based MMM.
+### OptiMine vs Recast
+[Recast](/recast) is a Bayesian MMM platform with its own geo-testing product, GeoLift. Both offer MMM with scenario planning; Recast publishes much of its methodology, while OptiMine is now sold as part of Uptempo.
 
 ### OptiMine vs Halliard
 [Halliard](/halliard) is a media planning and performance tracking platform for teams managing active campaigns. OptiMine operates at the measurement and attribution layer — providing the analytical evidence that informs how teams allocate budgets in tools like Halliard. The two serve different functions in a media team's workflow.
 
 ## Recent Updates (2025–2026)
 
-- **August 2025**: Acquired by Uptempo to enhance Uptempo's industry-leading marketing performance solution, expanding OptiMine's reach within enterprise marketing organizations
-- **March 2025**: Named Strategic Thought Leader Partner by the Association of National Advertisers (ANA), recognizing OptiMine's expertise in marketing measurement
-- **February 2026**: Sponsored the IAB State of Data 2026 report, reinforcing its position in the privacy-first measurement ecosystem
-- **2025–2026**: Included in the Forrester Wave for Marketing Measurement and Optimization (Q1 2026) and Gartner Magic Quadrant for Marketing Mix Modeling (2024)
+- **July 22, 2026**: Uptempo launched Uptempo Marketing Analytics, Powered by OptiMine, a channel-level MMM tier with what-if scenarios and a built-in testing tool; Uptempo said tiered pricing will scale with model granularity. ([source](https://www.uptempo.io/news/uptempo-extends-power-of-mmm/))
+- **August 28, 2025**: Uptempo acquired OptiMine; terms not disclosed. ([source](https://www.uptempo.io/news/optimine-acquired-by-uptempo/))
+- **March 13, 2025**: OptiMine announced a strategic partnership with the Association of National Advertisers (ANA), joining as a Thought Leader Partner. ([source](https://www.prnewswire.com/news-releases/optimine-announces-strategic-partnership-with-the-association-of-national-advertisers-ana-302400478.html))
+
+## Sources
+
+- OptiMine homepage: https://optimine.com (accessed Nov 2026)
+- Uptempo, "OptiMine Acquired by Uptempo to Enhance Industry-Leading Marketing Performance Solution" (Aug 28, 2025): https://www.uptempo.io/news/optimine-acquired-by-uptempo/ (accessed Nov 2026)
+- Uptempo, "Uptempo Extends the Power of MMM to Support Marketers at Every Level of Data-Readiness" (July 22, 2026): https://www.uptempo.io/news/uptempo-extends-power-of-mmm/ (accessed Nov 2026)
+- MRWeb, "Uptempo acquires OptiMine" (Sept 1, 2025): https://www.mrweb.com/drno/news38732.htm (accessed Nov 2026)
+- MRWeb, Uptempo Marketing Analytics launch (July 23, 2026): https://www.mrweb.com/drno/news40114.htm (accessed Nov 2026)
+- PR Newswire, "OptiMine Announces Strategic Partnership with the Association of National Advertisers (ANA)" (March 13, 2025): https://www.prnewswire.com/news-releases/optimine-announces-strategic-partnership-with-the-association-of-national-advertisers-ana-302400478.html (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
 - **[Halliard](/halliard)** — The OS for modern media teams: unified planning, approvals, and real-time performance tracking
-- **[Measured](/measured)** — Incrementality testing and media measurement platform for performance marketers
-- **[Northbeam](/northbeam)** — Multi-touch attribution for DTC and digital-first advertisers
-- **[Recast](/recast)** — Bayesian marketing mix modeling with transparent, privacy-safe methodology
-- **[Keen](/keen)** — Predictive marketing investment optimization and scenario planning
+- **[Measured](/measured)** — Incrementality testing and test-calibrated MMM
+- **[Northbeam](/northbeam)** — Multi-touch attribution for DTC and ecommerce advertisers
+- **[Recast](/recast)** — Bayesian marketing mix modeling with GeoLift geo testing
+- **[Keen](/keen)** — Marketing mix modeling and scenario planning
+- **[Circana Marketing Mix Modeling](/circana-marketing-mix)** — MMM from Circana
+- **[Google Meridian](/google-meridian)** — Google's open-source MMM framework
 - **[Nielsen Media Impact](/nielsen-media-impact)** — Cross-media reach and frequency planning with Nielsen audience data
 - **[Basis](/basis)** — Integrated digital media planning, buying, and analytics platform
 

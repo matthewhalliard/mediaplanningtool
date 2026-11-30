@@ -1,9 +1,9 @@
 ---
 id: mediaocean
 title: Mediaocean
-seoTitle: "Mediaocean Prisma Pricing 2026: Enterprise Ad Platform"
-h1: "Mediaocean Prisma Pricing 2026: Enterprise Ad Platform"
-description: "Mediaocean (Prisma) is an enterprise omnichannel ad platform with custom pricing. No free trial. Compare vs. Strata, Bionic, and Camphouse for agencies."
+seoTitle: "Mediaocean Review: Prisma, Innovid, Pricing and Alternatives"
+h1: "Mediaocean Review: Prisma, Innovid, Pricing and Alternatives"
+description: "Mediaocean runs Prisma for media buying and finance, Innovid for ad serving and Protected for verification. Enterprise pricing by quote. Compare with Basis and Strata."
 tags:
   - media-planning
   - media-buying
@@ -32,126 +32,145 @@ functionality:
   - Media Buying Automation
 pricing: Enterprise
 category: Enterprise Media Platform
+atAGlance:
+  price: "Not published; enterprise contracts by quote (mediaocean.com, Nov 2026)"
+  bestFor: "Holding companies, large agencies and enterprise brands that need one system of record for buying, trafficking, billing and reconciliation."
+  strengths:
+    - "Prisma is a system of record for media orders, invoices and reconciliation"
+    - "Innovid adds ad serving, measurement and AI agents (NIVO AI)"
+    - "Prisma Direct automates direct deals with Disney and, since Nov 2026, Microsoft Advertising"
+    - "Integration partnership with Basis announced January 2026"
+  drawbacks:
+    - "No published pricing, free tier or self-serve option"
+    - "Built for large organisations; heavy for small agencies"
+    - "Planning tool Lumina was sold to Guideline in 2023, so front-end planning relies on partners"
+  alternatives:
+    - "basis"
+    - "guideline"
+    - "strata"
+    - "advantage"
+lastChecked: 2026-11-30
 ---
 
-**The foundational platform for omnichannel advertising infrastructure**
+**Software for buying, trafficking, ad serving, verification and media finance at enterprise scale**
 
-Mediaocean powers the advertising ecosystem with AI automation and omnichannel orchestration across channels, formats, and devices. As a foundational platform used by holding companies, agencies, and enterprise brands, Mediaocean consolidates ad infrastructure and ad tech to give teams full control over global media and creative operations. Its Prisma platform handles media buying and campaign management, while Innovid (acquired by Mediaocean) powers ad serving and personalization.
+Mediaocean describes itself as "the foundational software and AI partner for omnichannel advertising." It owns and operates three platforms: Prisma, which it calls a system of record for media management and finance; Innovid, an ad tech platform for creative, delivery, measurement and optimization (merged with Flashtalking in 2025); and Protected by Mediaocean, for ad verification and brand safety. Mediaocean says more than $200 billion in annualized ad spend runs through its platforms and that it supports 100,000 users worldwide.
+
+Mediaocean no longer sells its own media planning front end. It sold the Lumina planning tool to PC Dreamscape, which rebranded as [Guideline](/guideline), in June 2023, and Guideline describes itself as Mediaocean's exclusive media planning partner.
 
 ## Key Features
 
-### Ad Infrastructure (Prisma)
-- AI-driven media buying and omnichannel campaign management
-- Automated campaign execution with real-time bidding and programmatic optimization
-- Enterprise-grade workflow automation for planning, activation, and reconciliation
-- AI assistant "Moe" for in-platform guidance and task automation
-- Global planning and real-time reporting across all media types
+### Prisma (buying and finance)
+- System of record for media orders, approvals, invoices and reconciliation across channels
+- Workflow for ordering, trafficking, actualization, financial approval and payment
+- Prisma Direct (launched March 2026): automated direct deals with media companies covering ordering, trafficking, campaign analytics, billing and reconciliation. Disney was the first media company integration; Microsoft Advertising was added for search in November 2026
+- Two-way sync with Basis for contracted versus delivered spend (announced January 2026)
 
-### Ad Tech Platform (Innovid)
-- Ad serving and dynamic creative optimization
-- Activation across digital, social, and Connected TV
-- AI Agents for automated campaign operations (launched November 2025)
-- Cross-platform campaign delivery and measurement
+### Innovid (ad serving and AI agents)
+- Ad serving, creative personalization, measurement and optimization across CTV, digital, linear and social
+- Innovid Orchestrator and a suite of AI agents for creative, delivery, measurement and optimization (launched November 2025)
+- NIVO AI (launched June 2026), a natural-language layer over Innovid's agents; Mediaocean reports up to 90% faster campaign setup in pilots with five brands and agencies
+- Meta Ads MCP integration for NIVO (announced September 2026)
+
+### Protected (verification)
+- Brand safety, invalid traffic (SIVT), viewability and attention verification
 
 ### Partner Integrations
-- Direct, in-platform access to trusted advertising technology providers
-- January 2026 partnership with Basis Technologies to automate the full media lifecycle
-- Streamlined vendor management and supply chain optimization
-- Extensive ecosystem of integrated ad tech partners
-
-### Omnichannel Orchestration
-- Unified campaign management across all media types and channels
-- Cross-channel attribution and consolidated reporting
-- Seamless workflow integration across teams and markets
-- Global multi-market campaign management capabilities
+- Basis integration connecting Basis planning and activation to Prisma, Innovid and Protected
+- Direct publisher and platform integrations through Prisma Direct
+- [Guideline](/guideline) as the planning partner following the Lumina sale
 
 ## Business Impact
 
-Mediaocean is used by the world's largest advertisers and agencies to manage billions in media spend. Its value centers on workflow efficiency, consolidated infrastructure, and AI-powered automation that reduces manual processes across large, complex operations.
+Mediaocean's value centers on running orders, delivery data and invoices through one system so that finance and buying teams reconcile less by hand. Its own materials pitch lower operational costs, fewer intermediaries and more accurate billing for Prisma Direct, but the company has not published independent measurements of those outcomes.
 
-- **Operational Efficiency**: AI automation reduces manual steps across the campaign lifecycle
-- **Enterprise Scale**: Handles the most complex, high-volume advertising operations globally
-- **Unified Infrastructure**: Single platform across planning, buying, creative, and measurement
-- **Global Reach**: Manages campaigns across multiple markets, currencies, and media types
+- **Operational efficiency**: orders, delivery data and invoices flow into one system instead of being rekeyed
+- **Enterprise scale**: Mediaocean reports $200B+ in annualized ad spend and 100,000 users on its platforms
+- **Connected stack**: Prisma, Innovid and Protected cover buying, serving, measurement and verification
+- **Global use**: designed for multi-market, multi-currency agency operations
 
 ## Enterprise Features
 
-### Advanced Workflow Management
-- Multi-client workspace capabilities with sophisticated approval workflows
-- Team collaboration tools with centralized communication
-- Enterprise-grade security, data protection, and compliance controls
-- Audit trails and monitoring for governance and accountability
+### Workflow and Finance Controls
+- Multi-client workspaces with approval workflows
+- Invoice management and reconciliation inside Prisma
+- Audit-ready financial and media data, a stated goal of the Basis integration
 
 ### AI-Powered Automation
-- Machine learning optimization and automated bid management
-- Moe AI assistant for in-platform task automation
-- Innovid AI Agents for campaign execution (November 2025)
-- Intelligent budget allocation and predictive performance modeling
+- Innovid agents for trafficking, QA, reporting, creative scoring and optimization
+- NIVO AI for natural-language campaign setup and questions, with plans to extend it to Prisma and Protected
+- Mediaocean AI Ventures, launched September 2026 to back AI start-ups in advertising
 
 ## Pricing
 
-Mediaocean does not publish pricing. It operates on an **Enterprise** model with custom pricing based on scale, markets, and product scope. The platform is widely reported as carrying significant investment, with multi-year contracts typical for large agency and brand deployments. Contact Mediaocean's sales team for a custom quote.
+Mediaocean does not publish pricing. It sells on an enterprise basis with custom contracts based on scale, markets and products. There is no free tier or self-serve sign-up. Contact Mediaocean for a quote.
 
 ## Frequently Asked Questions
 
 **How much does Mediaocean cost?**
-Mediaocean does not publish pricing. It uses an enterprise, contact-sales model with custom quotes based on organization size, volume, and product scope. The platform is positioned for large agencies, holding companies, and enterprise brands — not small businesses or startups.
+Mediaocean does not publish pricing. It uses a contact-sales model with custom quotes. The platforms are aimed at large agencies, holding companies and enterprise brands.
 
 **Is Mediaocean free?**
-No. Mediaocean is a premium enterprise platform. There is no free tier, trial, or self-serve option. Access requires a sales engagement and contract.
+No. There is no free tier or self-serve option on Mediaocean's site; access requires a sales engagement and contract.
 
 **What is Prisma in Mediaocean?**
-Prisma is Mediaocean's core media buying and campaign management platform. It handles planning, buying, billing, and reconciliation for omnichannel campaigns. Users frequently cite Prisma's ability to flag errors and manage invoices as key workflow advantages.
+Prisma is Mediaocean's platform for media buying, trafficking, invoicing and reconciliation. Mediaocean calls it a system of record for media management and finance. Prisma Direct, launched in 2026, extends it to automated direct deals with media companies and search platforms.
+
+**Does Mediaocean still offer Lumina for media planning?**
+No. Mediaocean sold Lumina to PC Dreamscape, which rebranded as [Guideline](/guideline), in June 2023. Guideline now describes itself as Mediaocean's exclusive media planning partner.
 
 **How does Mediaocean compare to Basis?**
-[Basis](/basis) is a digital advertising automation platform focused on agencies running programmatic, search, social, and CTV campaigns. Mediaocean is a broader infrastructure platform used by holding companies and enterprise brands to manage all media — including traditional. Basis has stronger DSP capabilities; Mediaocean has deeper financial workflow and global scale.
+[Basis](/basis) is an advertising automation platform for planning, operations and reporting across programmatic, direct, search and social. Mediaocean's Prisma handles ordering, finance and reconciliation across all media. The two announced an integration partnership in January 2026, so many agencies use them together rather than as substitutes.
 
 **How does Mediaocean compare to Adobe Advertising Cloud?**
-[Adobe Advertising Cloud](/adobe-advertising-cloud) offers programmatic buying and cross-channel campaign management within Adobe's marketing stack. Mediaocean is a broader operational infrastructure platform covering the full planning-to-reconciliation lifecycle. Adobe is a better fit for teams deeply embedded in the Adobe ecosystem; Mediaocean for large multi-agency or holding company operations.
+[Adobe Advertising Cloud](/adobe-advertising-cloud) offers programmatic buying and cross-channel campaign management within Adobe's marketing stack. Mediaocean covers buying workflow, ad serving, verification and media finance. Adobe suits teams embedded in Adobe; Mediaocean suits large multi-market agency operations.
 
 **Does Mediaocean have AI features?**
-Yes. Mediaocean has invested significantly in AI, including the Moe AI assistant within Prisma, and AI Agents through Innovid (launched November 2025). The company published a 2026 Advertising Outlook Report in February 2026 focused on AI's rise in media operations.
+Yes. Innovid launched AI agents and Innovid Orchestrator in November 2025 and NIVO AI in June 2026. Mediaocean also publishes twice-yearly advertising outlook research focused on AI adoption.
 
 **What size organization is Mediaocean best suited for?**
-Mediaocean is designed for large agencies, holding companies, and enterprise brands. Smaller agencies or independent shops often find lighter tools like [Basis](/basis), [Bionic](/bionic), or [Camphouse](/camphouse) more practical and cost-effective.
-
-## User Reviews & Social Proof
-
-Mediaocean holds a **4.1/5 rating on G2** based on **815 reviews** — one of the largest review footprints among enterprise media platforms.
-
-> "Essential for Campaign Billing... update all campaigns, budgets, invoices to reconcile." — Gaurav K., verified G2 reviewer
-
-> "All-in-one... intuitive... AI assistant Moe amazing!" — Vishv T., verified G2 reviewer
-
-> "Intuitive design... flags errors to catch mistakes." — Eric Q., verified G2 reviewer
-
-Common themes in reviews include Mediaocean's breadth of functionality, strong account support, and the Prisma platform's ability to manage complex billing and reconciliation workflows. Critics point to a steep learning curve and pricing as barriers for smaller organizations.
+Mediaocean is designed for large agencies, holding companies and enterprise brands. Smaller agencies often find lighter tools such as [Bionic](/bionic) or [Camphouse](/camphouse) more practical.
 
 ## Mediaocean vs Alternatives
 
 ### Mediaocean vs Basis
-[Basis](/basis) by Basis Technologies is an enterprise advertising automation platform emphasizing programmatic DSP capabilities, omnichannel planning, and workflow automation. Basis is often seen as more agency-focused and easier to implement than Mediaocean. The two companies announced a foundational partnership in January 2026 to automate the end-to-end media lifecycle — suggesting many organizations use both.
+[Basis](/basis) is an advertising automation platform for planning, operations and reporting across programmatic, direct, search and social. It is more focused on planning and activation; Mediaocean is stronger on order management, finance and reconciliation. The two announced an integration partnership in January 2026.
 
 ### Mediaocean vs Adobe Advertising Cloud
-[Adobe Advertising Cloud](/adobe-advertising-cloud) provides programmatic buying, search, and social management as part of Adobe's broader enterprise marketing suite. It's a strong fit for organizations already using Adobe Experience Cloud. Mediaocean has a larger footprint in traditional media planning and holding company workflows.
+[Adobe Advertising Cloud](/adobe-advertising-cloud) provides programmatic buying and campaign management as part of Adobe's enterprise marketing suite. Mediaocean has a larger footprint in agency buying and finance workflows.
 
 ### Mediaocean vs The Trade Desk
-[The Trade Desk](/the-trade-desk) is a demand-side platform (DSP) focused on programmatic buying and data-driven targeting. Mediaocean is an infrastructure platform — the two are often used together, with Mediaocean handling planning/workflow and The Trade Desk handling programmatic execution.
+[The Trade Desk](/the-trade-desk) is a demand-side platform (DSP) for programmatic buying. Mediaocean is not a DSP; the two are complementary, with Prisma handling orders and finance and a DSP handling programmatic execution.
 
 ### Mediaocean vs Amazon DSP
-[Amazon DSP](/amazon-dsp) focuses on programmatic access to Amazon's inventory and first-party shopping data. Mediaocean is an omnichannel infrastructure platform that can connect to Amazon DSP and other programmatic channels as part of a unified workflow.
+[Amazon DSP](/amazon-dsp) gives programmatic access to Amazon inventory and shopping data. Mediaocean is a workflow and ad tech platform that sits around execution channels such as DSPs.
 
 ### Mediaocean vs Bionic
-[Bionic](/bionic) is a media planning and flowchart tool designed for agency planners. It's significantly more accessible and affordable than Mediaocean. Bionic is better suited for independent agencies focused on planning and reporting; Mediaocean covers the full operational lifecycle at enterprise scale.
+[Bionic](/bionic) is media planning and order management software for agencies of many sizes, with published pricing. It is far lighter and more accessible than Mediaocean, which covers buying, ad serving, verification and finance at enterprise scale.
 
 ## Recent Updates (2025–2026)
 
-- **February 2026**: Published the 2026 Advertising Outlook Report, highlighting AI's growing role in media operations and agency workflows.
-- **January 2026**: Named to Ad Age Best Places to Work for the fourth consecutive year.
-- **January 2026**: Announced foundational partnership with Basis Technologies to automate the entire media lifecycle from planning to reconciliation.
-- **December 2025**: Michael Kassan (former MediaLink CEO) joined the Mediaocean board.
-- **November 2025**: Launched Innovid AI Agents, enabling automated campaign execution within the Innovid ad serving platform.
-- **February 2026**: Zvika Netter named Chief Innovation Officer, signaling continued focus on AI product development.
+- **2026-11-04**: Expanded Prisma Direct to search with a Microsoft Advertising integration covering orders, performance data and electronic invoices. ([source](https://www.exchangewire.com/blog/2026/11/05/mediaocean-expands-prisma-direct-to-search-with-microsoft-advertising-integration/))
+- **2026-06-11**: Launched NIVO AI with Innovid agents, citing up to 90% faster campaign setup in pilots. ([source](https://www.businesswire.com/news/home/20260611943071/en/Mediaocean-Introduces-NIVO-AI-with-Innovid-Agents-Driving-90-Improvement-in-Speed-to-Campaign-Launch))
+- **2026-03-31**: Launched Prisma Direct with Disney as the first media company integration. ([source](https://www.mediaocean.com/press-releases/03/31/2026/prisma-direct-launch))
+- **2026-03-25**: Appointed Guy Kuperman Chief Strategy Officer. ([source](https://www.mediaocean.com/press-releases/03/25/2026/guy-kuperman-chief-strategy-officer-appointment))
+- **2026-02-03**: Innovid CEO Zvika Netter also named Mediaocean Chief Innovation Officer. ([source](https://www.mediaocean.com/press-releases/02/03/2026/zvika-netter-chief-innovation-officer-appointment))
+- **2026-01-06**: Announced an integration partnership with Basis connecting Basis to Prisma, Innovid and Protected. ([source](https://www.globenewswire.com/news-release/2026/01/06/3213661/0/en/basis-partners-with-mediaocean-to-automate-the-entire-media-lifecycle-across-planning-activation-ordering-trafficking-execution-quality-measurement-and-finance.html))
+- **2025-11-11**: Innovid launched AI agents and Innovid Orchestrator. ([source](https://www.businesswire.com/news/home/20251111987716/en/Innovid-Launches-AI-Agents-Innovid-Orchestrator-A-Transformational-Leap-for-the-Agentic-AI-Era-of-Advertising))
+
+## Sources
+
+- https://www.mediaocean.com/newsroom (accessed Nov 2026)
+- https://www.mediaocean.com/press-releases/03/25/2026/guy-kuperman-chief-strategy-officer-appointment (accessed Nov 2026)
+- https://www.mediaocean.com/press-releases/03/31/2026/prisma-direct-launch (accessed Nov 2026)
+- https://www.mediaocean.com/press-releases/02/03/2026/zvika-netter-chief-innovation-officer-appointment (accessed Nov 2026)
+- https://www.exchangewire.com/blog/2026/11/05/mediaocean-expands-prisma-direct-to-search-with-microsoft-advertising-integration/ (accessed Nov 2026)
+- https://about.ads.microsoft.com/en/blog/post/november-2026/prisma-integration-expanded-for-the-microsoft-advertising-platform (accessed Nov 2026)
+- https://www.businesswire.com/news/home/20260611943071/en/Mediaocean-Introduces-NIVO-AI-with-Innovid-Agents-Driving-90-Improvement-in-Speed-to-Campaign-Launch (accessed Nov 2026)
+- https://www.businesswire.com/news/home/20251111987716/en/Innovid-Launches-AI-Agents-Innovid-Orchestrator-A-Transformational-Leap-for-the-Agentic-AI-Era-of-Advertising (accessed Nov 2026)
+- https://www.globenewswire.com/news-release/2026/01/06/3213661/0/en/basis-partners-with-mediaocean-to-automate-the-entire-media-lifecycle-across-planning-activation-ordering-trafficking-execution-quality-measurement-and-finance.html (accessed Nov 2026)
+- https://www.mediaocean.com/pc-dreamscape-enters-into-agreement-with-mediaocean-for-lumina-global-media-planning-tool (accessed Nov 2026)
+- https://www.guideline.ai/faq (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

@@ -1,9 +1,9 @@
 ---
 id: fifty5blue-advertising-intelligence
 title: Fifty5Blue Advertising Intelligence
-seoTitle: "Fifty5Blue Advertising Intelligence: Pricing, Features & Best Alternatives 2026"
-h1: "Fifty5Blue Advertising Intelligence: Pricing, Features & Best Alternatives 2026"
-description: Fifty5Blue (formerly Kantar Media) competitive ad spend and share-of-voice tracking across TV, digital, OOH, radio, print, and cinema.
+seoTitle: "Fifty5Blue Advertising Intelligence: Features, Pricing & Alternatives"
+h1: "Fifty5Blue Advertising Intelligence: Features, Pricing & Alternatives"
+description: "Fifty5Blue (formerly Kantar Media) tracks ad placement and spend across TV, digital, OOH, radio, print and cinema. Pricing is not public."
 tags:
   - audience-analytics
   - media-planning
@@ -24,139 +24,105 @@ functionality:
   - Competitive Ad Monitoring
   - Ad Spend Tracking
   - Share of Voice Analysis
-  - Creative Intelligence
+  - Creative Comparison
   - Flight Verification
-  - Cross-Media Reporting
 pricing: Enterprise
 category: Advertising Intelligence Platform
+atAGlance:
+  price: "Not published; the product page routes to a contact form (fifty5blue.com, checked Nov 2026)"
+  bestFor: "Agencies, brands and media owners that need to track competitors' ad placement and spend in markets where Fifty5Blue runs an ad monitoring service."
+  strengths:
+    - "Covers TV, digital, OOH, radio, print and cinema in one dashboard"
+    - "Flight execution can be checked with a delay of a few hours, according to Fifty5Blue"
+    - "Creative comparison by advertiser, brand, sector or category"
+    - "Local services such as AdFacts in Denmark go down to individual insertions"
+  drawbacks:
+    - "No public pricing or self-serve access"
+    - "Coverage and channels differ by country; the global page lists no markets"
+    - "Kantar's North American ad intelligence unit (Vivvix) was sold to MediaRadar in 2023, so this is not a U.S. product"
+  alternatives:
+    - "mediaradar"
+    - "pathmatics"
+    - "kantar-media"
+lastChecked: 2026-11-30
 ---
 
-**Unified competitive ad spend monitoring across every media channel in one dashboard**
+**Fifty5Blue Advertising Intelligence tracks where, when and how much brands advertise across TV, digital, out-of-home, radio, print and cinema.**
 
-Fifty5Blue Advertising Intelligence (formerly Kantar Media Ad Intelligence) provides a unified view of advertising placement and spend across all major media touchpoints — TV, digital, OOH, radio, print, and cinema. It's the competitive monitoring layer that agencies, brands, and media owners use to track where competitors are investing, verify flight execution, and identify market trends. Following Fifty5Blue's $1 billion spin-off from Kantar Group (acquired by H.I.G. Capital, August 2025), the Advertising Intelligence product continues to serve as one of the most comprehensive ad spend databases globally.
+Advertising Intelligence is the ad monitoring product of Fifty5Blue, the company that traded as Kantar Media until February 2026. Fifty5Blue says it gives a unified view of brand advertising placement and spend, showing when, where and how brands invest and which market trends are emerging. For background on the company, its sale to H.I.G. Capital and the rebrand, see our [Kantar Media (Fifty5Blue)](/kantar-media) profile.
 
-## Key Features
+## What it does
 
-### 📊 **Unified Ad Spend Tracking**
-- Single dashboard view of advertising placement and spend across TV, digital, OOH, radio, print, and cinema
-- Understand when, where, and how brands invest across media channels
-- Continuously updated data on industry share of voice
-- Maximum market coverage for better investment decisions
+Fifty5Blue's product page describes these uses:
 
-### 🔍 **Competitive Monitoring**
-- Track competitor moves in investments, placement, and messaging
-- Monitor all media touchpoints in the same dashboard
-- Identify where prospects and clients are investing
-- Refine strategies based on competitive activity in real time
+- **Competitive monitoring:** follow competitors' investment, placement and messaging across media touchpoints in one dashboard.
+- **Share of voice:** continuously updated share-of-voice data for an industry.
+- **Creative comparison:** compare creative by advertiser, brand, sector or category.
+- **Flight verification:** agencies and broadcasters can check that a media plan ran as booked, with what the company calls a "few hours delay."
+- **Sales support for media owners:** see where prospects and clients are investing.
+- **Custom interfaces:** user interfaces can be set up to focus on the data a team needs.
 
-### 🎨 **Creative Intelligence**
-- Access creative views at advertiser, brand, sector, or category levels
-- Review competitor creative executions across channels
-- Track messaging and creative strategy shifts over time
+Channels covered on the global product page are TV, digital, OOH, radio, print and cinema.
 
-### ⚡ **Flight Verification & Speed**
-- Verify media plan flight execution within hours of airing
-- Near real-time data updates for in-market monitoring
-- Assess media plan delivery against commitments
-- Make in-flight adjustments based on competitive landscape
+## Coverage varies by market
 
-### 📈 **Customizable Reporting**
-- Customizable user interfaces focused on the data that matters most
-- Share of voice trending and benchmarking
-- Sector, category, and brand-level reporting
-- Exportable data for integration with planning workflows
+The global page does not list which countries the service covers, and the details differ from market to market. Two examples from Fifty5Blue's own pages:
 
-## Business Impact
+- **Denmark:** Fifty5Blue AdFacts covers print, TV, cinema, radio, outdoor, display banners, online video, social media and paid search. It includes ad spend and goes down to the individual insertion, and users pull data through the Adfacts Explorer web application.
+- **Vietnam:** in September 2024 the company (then Kantar Media) expanded its Vietnamese service to cover online display and video ads, including YouTube, across "hundreds of channels and websites," with automatic reports, alerts and brand-safety alerts.
 
-- **6 media channels** monitored in a single dashboard (TV, digital, OOH, radio, print, cinema)
-- **Near real-time** flight verification — assess execution within hours
-- **Continuous updates** on share of voice for competitive benchmarking
-- Used by major broadcasters (BBC), banks (Bancolombia), and sports networks (Globosat) for advertising strategy
+In North America the picture is different. In November 2023 Kantar sold Vivvix, its North American advertising intelligence business, to MediaRadar. U.S. planners looking for ad spend data will usually look at [MediaRadar](/mediaradar) or [Pathmatics](/pathmatics) instead.
 
-## Enterprise Features
+## Pricing
 
-### 🏢 **Multi-Market Coverage**
-- Advertising data across Fifty5Blue's 80+ country footprint
-- Consistent methodology for cross-market competitive analysis
-- Market-level and global advertising spend views
+Fifty5Blue does not publish prices for Advertising Intelligence. The product page ends with a contact form (checked November 2026). We found no reliable public figures for contract sizes.
 
-### 🔗 **Integrations & Technical**
-- Works alongside TechEdge for audience analytics and planning
-- Connects with Campaign Audience Validation (CAV) for cross-media measurement
-- Customizable dashboards and user interfaces
-- Data feeds for integration with planning and buying tools
+## Who it suits
 
-## Getting Started
+- **Media agencies** tracking competitor activity for clients across channels.
+- **Brands and marketing directors** checking their share of voice against competitors.
+- **Media owners** looking for advertisers that are spending in their category.
+- **Agencies and broadcasters** checking that booked flights aired.
 
-### 📋 **Implementation**
-- Enterprise deployment with dashboard configuration
-- Customized to focus on relevant markets, sectors, and competitor sets
-- Integration with existing planning workflows
+## How it compares
 
-### 💰 **Investment Details**
-- **Pricing**: Enterprise — custom pricing based on markets, channels, and data scope
-- No public pricing available; contact Fifty5Blue for quotes
-- Pricing typically depends on market coverage, channel depth, and number of users
+- **[MediaRadar](/mediaradar)** bought Kantar's former North American ad intelligence unit, Vivvix, in 2023. It is the closer fit for U.S. ad spend and placement data.
+- **[Pathmatics](/pathmatics)** focuses on digital and social ad spend and creative.
+- **[SRDS](/srds-media-planning)** is a media rate and planning database. It helps you plan a buy; ad intelligence shows what competitors actually ran.
+- **[Comscore](/comscore)** measures audiences rather than competitors' ad spend, so it answers a different question.
 
-## Perfect For
+## Recent updates (2025–2026)
 
-- **Media agencies** who need to track competitive activity across all channels to inform client media strategies and identify market opportunities
-- **Marketing directors** monitoring where competitors are spending and how their own share of voice compares
-- **Media owners** identifying where prospects and clients are investing to sharpen sales and upsell strategies
-- **In-house media teams** needing a unified competitive view across channels to justify media investment decisions
-
-## Why Choose Fifty5Blue Advertising Intelligence?
-
-✅ **Most complete view**: Covers TV, digital, OOH, radio, print, and cinema in one dashboard — few competitors offer this breadth
-✅ **Near real-time**: Verify flight execution within hours, not days
-✅ **Global coverage**: Part of Fifty5Blue's 80+ country network
-✅ **Creative + spend**: Combines ad spend data with creative intelligence for competitive context
+- **August 4, 2025:** H.I.G. Capital completes its acquisition of Kantar Media, the business that includes Advertising Intelligence. ([source](https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/))
+- **February 25, 2026:** Kantar Media rebrands as Fifty5Blue. ([source](https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue))
 
 ## Frequently Asked Questions
 
 **What is Fifty5Blue Advertising Intelligence?**
-It's a competitive advertising monitoring platform that tracks ad placement, spend, and share of voice across TV, digital, OOH, radio, print, and cinema. Formerly Kantar Media Ad Intelligence.
+It is Fifty5Blue's ad monitoring product. It tracks ad placement and spend across TV, digital, OOH, radio, print and cinema, with share-of-voice and creative views.
 
-**How much does Fifty5Blue Advertising Intelligence cost?**
-Pricing is enterprise-only and not publicly available. Costs depend on markets covered, channels monitored, and user volume.
+**How much does it cost?**
+Fifty5Blue does not publish prices. Access is arranged through its sales team.
 
-**What media channels does it cover?**
-TV, digital, OOH (out-of-home), radio, print, and cinema — all viewable in a single unified dashboard.
+**How quickly is data available?**
+Fifty5Blue says agencies and broadcasters can verify flight execution with a delay of a few hours.
 
-**How quickly is data updated?**
-Flight verification data is available within hours of airing. Share of voice and competitive spend data is continuously updated.
+**Is this the same as Vivvix?**
+No. Vivvix was Kantar's North American ad intelligence business, sold to MediaRadar in November 2023. Advertising Intelligence is the ad monitoring that stayed with Kantar Media, now Fifty5Blue.
 
-**How is this different from Vivvix/MediaRadar?**
-Kantar previously sold its Vivvix ad intelligence unit to MediaRadar in 2023. Fifty5Blue Advertising Intelligence is the remaining global competitive monitoring product within Fifty5Blue's portfolio, with deeper coverage across non-US markets.
+## Sources
 
-## User Reviews & Social Proof
-
-> "Campaign Audience Validation tool allowed us to analyse our cross-media campaigns effectively, enabling us to learn and make adjustments while in flight to reach our desired results. Our partnership with Kantar Media has empowered us to achieve efficiency, high performance and flexibility." — Marcela Aguirre, Media Team Manager, Bancolombia
-
-> "We always need to innovate, and our partnership with Kantar Media provides us with reliable and deeper insights to improve the ROI of our regional content." — Ignacio Gómez, Head of Research, RTVE Spain
-
-## Fifty5Blue Advertising Intelligence vs Alternatives
-
-### vs Nielsen Ad Intel
-Nielsen Ad Intel is the dominant US ad spend database. Fifty5Blue Advertising Intelligence has stronger international coverage across 80+ countries. US agencies often use Nielsen domestically and Fifty5Blue globally.
-
-### vs MediaRadar/Vivvix
-MediaRadar acquired Vivvix (Kantar's former US ad intelligence unit) in 2023. Fifty5Blue Advertising Intelligence is the global product that remained within Fifty5Blue. MediaRadar is US-focused; Fifty5Blue covers more markets and media channels.
-
-### vs Comscore
-[Comscore](/comscore) focuses on audience measurement and Proximic activation. Fifty5Blue Advertising Intelligence focuses on competitive ad spend and placement. Different use cases — measurement vs. competitive monitoring.
-
-### vs SRDS
-[SRDS](/srds-media-planning) is a media rate and planning database. Fifty5Blue Advertising Intelligence tracks what competitors actually spent and where they placed ads. SRDS helps you plan; Fifty5Blue Ad Intel helps you benchmark and compete.
-
-## Recent Updates (2025–2026)
-
-- **Feb 2026**: Fifty5Blue officially rebranded from Kantar Media, with Advertising Intelligence remaining a core product. (Source: https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue)
-- **Aug 2025**: H.I.G. Capital completed acquisition of Kantar Media (including Advertising Intelligence) for $1 billion. (Source: https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/)
+- Fifty5Blue, Advertising Intelligence, https://www.fifty5blue.com/services/advertising-intelligence (accessed Nov 2026)
+- Fifty5Blue, AdFacts (Denmark), https://www.fifty5blue.com/danmark/adfacts (accessed Nov 2026)
+- Fifty5Blue, "Kantar Media expands Vietnam ad intelligence service," September 4, 2024, https://www.fifty5blue.com/news-and-resources/kantar-media-expands-vietnam-ad-intelligence-service (accessed Nov 2026)
+- Fifty5Blue, "MediaRadar acquires Vivvix, Kantar's North American ad intelligence business," November 2, 2023, https://www.fifty5blue.com/news-and-resources/mediaradar-acquires-vivvix-kantars-north-american-ad-intelligence-business (accessed Nov 2026)
+- Fifty5Blue, "Kantar Media rebrands as Fifty5Blue," February 25, 2026, https://www.fifty5blue.com/news-and-resources/kantar-media-rebrands-as-fifty5blue (accessed Nov 2026)
+- H.I.G. Capital, "H.I.G. Capital Completes Acquisition of Kantar Media," August 4, 2025, https://hig.com/news/h-i-g-capital-completes-acquisition-of-kantar-media/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
 - **[Halliard](/halliard)** — Modern media planning platform with built-in cross-channel reach & frequency analysis
+- **[Kantar Media (Fifty5Blue)](/kantar-media)** — Overview of the company and its products
 - **[TechEdge by Fifty5Blue](/techedge)** — Audience analytics and planning toolkit from the same Fifty5Blue portfolio
 - **[TGI by Fifty5Blue](/tgi-fifty5blue)** — Consumer profiling and targeting survey
 - **[Comscore](/comscore)** — Cross-platform measurement and Proximic activation

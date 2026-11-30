@@ -1,9 +1,9 @@
 ---
 id: equativ
 title: "Equativ (Maestro)"
-seoTitle: "Equativ Maestro: Pricing, Reviews & Features 2026"
-h1: "Equativ Maestro: Pricing, Reviews & Features 2026"
-description: Independent end-to-end media platform with AI planning agents. Equativ's Maestro turns briefs into programmatic deals, cutting planning time 40%.
+seoTitle: "Equativ Maestro: Features, Pricing, AI Agents & Alternatives"
+h1: "Equativ Maestro: Features, Pricing, AI Agents & Alternatives"
+description: "Maestro by Equativ is an independent curation and campaign platform with a Media Planning Agent that turns briefs into PMP deal plans. Pricing is by quote. Compare alternatives."
 tags:
   - media-buying
   - programmatic
@@ -24,130 +24,141 @@ targetUsers:
   - Enterprise Brands
 functionality:
   - AI Media Planning Agent
-  - Programmatic Campaign Management
+  - Programmatic Campaign Activation
   - Inventory Curation
   - First-Party Data Activation
-  - Deal Management
-  - Real-Time Reporting
+  - Deal Management (Meta Deals)
+  - GreenPMPs
 pricing: Enterprise
 category: Independent Programmatic Media Platform
+atAGlance:
+  price: "Not published; demo and quote from Equativ (equativ.com, Nov 2026)"
+  bestFor: "Programmatic teams that build curated PMP deals across the open web and CTV and want an independent, non-walled-garden platform."
+  strengths:
+    - "Media Planning Agent turns a brief into deal and activation recommendations"
+    - "Meta Deals bundle multiple deals into one PMP"
+    - "Connects to 70+ DSPs and 30+ data providers"
+    - "GreenPMPs filter out high-emission sites, measured by Scope3"
+  drawbacks:
+    - "No public pricing"
+    - "Built around PMP curation, not a full-service DSP for every channel"
+    - "Planning-time savings and outcome claims come from Equativ itself"
+  alternatives:
+    - "the-trade-desk"
+    - "google-dv360"
+    - "basis"
+    - "stackadapt"
+lastChecked: 2026-11-30
 ---
 
-**The independent end-to-end media platform with agentic AI that turns a brief into an activated programmatic campaign in minutes**
+**An independent end-to-end media platform whose Maestro curation product now includes AI agents for planning, optimization, reporting and troubleshooting**
 
-Equativ (formerly Smart AdServer) is a global independent ad tech company powering media buyers and publishers through its flagship platform, Maestro by Equativ. In December 2025, Equativ launched the Media Planning Agent — the first AI co-planner embedded directly into a curation platform — which transforms media briefs into actionable deal strategies, cutting planning time by up to 40%. Trusted by all six Big Six Advertising Agencies and used to create 30,000+ deals across 500K+ publishers and apps, Equativ is one of the few independent DSP/SSP platforms operating at global scale.
+Equativ (formerly Smart AdServer) is an independent ad tech company with both supply-side (SSP) and buyer-facing tools. Its buyer platform, Maestro by Equativ, replaced Equativ Buyer Connect in January 2025. In December 2025 Equativ launched the Media Planning Agent, an AI co-planner inside Maestro that turns media briefs into deal strategies. Equativ says it cuts planning time by up to 40%. Equativ merged with native-specialist SSP Sharethrough in 2024. Since June 2025 Sharethrough has operated under the Equativ brand. Equativ's boilerplate describes a team of more than 720 people across 19 countries.
 
 ## Key Features
 
 ### AI Media Planning Agent (Launched December 2025)
-- Share a campaign brief (brand, product, budget, objectives, audience, format) and the AI agent instantly creates a personalized activation plan
-- Automatically finds top audiences, activates Advanced Meta Deals, and bundles multiple tactics under one ID
-- Analyzes 400K+ sites and apps to prioritize premium supply, first-party data, and relevant audience segments
-- Cuts planning time by up to 40%, freeing media teams for strategy rather than spreadsheets
-- Every recommendation includes a clear explanation — teams stay in full control to review, refine, and approve
-- Rated by IPG Mediabrands, Omnicom Media Group, and Kinesso as a genuine step-change in planning workflow
+- Share a campaign brief and the agent returns targeting guidance, audience insights, deal packaging and activation recommendations
+- Analyzes 400K+ sites and apps to prioritize premium supply, first-party data and relevant audience segments, per Equativ
+- Bundles multiple deals into one PMP (Meta Deals) and, once approved, generates and activates the PMP configurations
+- Equativ says it can cut planning time by up to 40%
+- Equativ's AI page also lists Optimization, Reporting and Troubleshooting agents
 
 ### Maestro Curation Platform
-- Direct integration with 70+ DSPs and 30+ data providers (LiveRamp, Lotame, IAS, Audigent)
-- Meta Deals: unique capability to bundle multiple deals into one easy-to-activate PMP for greater insights and optimization
-- GreenPMPs™: toggle to reduce campaign emissions by removing climate-risk sites (measured by Scope3)
-- 30,000+ curated deals created by agencies and media buyers globally
-- 5/5 rating in Curation category of Forrester SSP Wave (Q4 2024)
+- Integrations with more than 70 DSPs and more than 30 data providers, including LiveRamp, Lotame, IAS and Audigent
+- Meta Deals: bundle multiple deals into one PMP for easier activation and optimization
+- GreenPMPs: a toggle that removes high-emission, climate-risk sites, as measured by Scope3
+- Equativ says Maestro has been used to create more than 30,000 deals
 
-### Campaign Planning & Activation
-- **Media Planning Module**: Discover supply from Equativ's publisher network and forecast ad opportunity availability; integrates with third-party DSPs via deal ID
-- **Activation Module**: Launch campaigns directly within Maestro without needing a separate DSP integration
-- **Troubleshooting**: Visual display of exactly where ad opportunities exit the auction process, with bid status statistics
-- **Instant Insights**: Real-time reporting on campaign performance
-
-### Supply & Data Access
-- 500K+ premium publishers, apps, and media channels in global marketplace
-- Omnichannel coverage: display, video, CTV, audio, and native formats
-- Cookieless solutions and alternative ID support for privacy-first targeting
-- First-party data activation with agnostic data provider support
-- Retail media solutions for both retailers and agencies
+### Campaign Activation and Data
+- Direct campaign activation using Equativ's premium direct inventory
+- First-party data, cookieless solutions and alternative ID support
+- Support for multiple data providers
+- Creative ad enhancements and retail media solutions (onsite and offsite)
 
 ## Business Impact
 
-- **Speed**: AI Media Planning Agent reduces campaign setup time by up to 40%
-- **Performance**: Clients report better CTR, increased views, and broader reach (Omnicom Media Group)
-- **Scale**: Access to 500K+ publishers and 70+ DSP integrations through a single platform
-- **Independence**: Operates as a non-walled-garden platform with full transparency on where budgets go
-- **Sustainability**: GreenPMPs™ enables carbon-reduced programmatic buying at campaign level
+- **Planning speed**: Equativ says the Media Planning Agent cuts planning time by up to 40%
+- **Fewer separate deals to manage**: Meta Deals put several deals under one PMP
+- **Independence**: an alternative to walled-garden buying for open-web and CTV inventory
+- **Sustainability**: GreenPMPs cut emissions by filtering out high-emission inventory. Equativ reports an average 25% carbon reduction from blocking about the top 10% of high-emission sites
 
 ## Pricing
 
-Equativ uses **custom enterprise pricing** — rates are not published. The platform primarily serves mid-to-large agencies and enterprise advertisers. Contact Equativ at equativ.com for a demo and custom quote.
+Equativ does not publish pricing for Maestro. The site offers demos on request, and pricing is agreed with the sales team.
 
 ## Frequently Asked Questions
 
 **What is Equativ Maestro?**
-Maestro by Equativ is an all-in-one curation and campaign management platform for media buyers. It connects buyers to premium programmatic inventory across 500K+ publishers, enables first-party data activation, manages deals, and — since December 2025 — includes an AI Media Planning Agent that converts campaign briefs directly into activated deals.
+Maestro by Equativ is Equativ's curation and campaign platform for media buyers. It replaced Equativ Buyer Connect in January 2025. It connects buyers to Equativ's inventory and to 70+ DSPs, supports first-party and third-party data, manages deals (including Meta Deals) and, since December 2025, includes the Media Planning Agent.
 
-**How does Equativ's AI Media Planning Agent work?**
-You share a campaign brief with brand, product, budget, objectives, audience, and format details. The AI agent interprets your KPIs, finds top audiences, packages Advanced Meta Deals, and presents a ready-to-activate plan — all within the Maestro interface. You review and approve before any spend is committed. The agent cuts planning time by up to 40%.
+**How does Equativ's Media Planning Agent work?**
+You share a campaign brief. The agent returns targeting guidance, audience insights, deal packaging and activation recommendations. After you approve, it generates and activates the PMP configurations. Equativ says traders stay in control while the agent does the heavy lifting.
 
 **Is Equativ independent from the major walled gardens?**
-Yes. Equativ operates as a fully independent media platform — it is not affiliated with Google, Meta, Amazon, or any walled-garden ecosystem. This gives buyers transparent access to premium open-web and CTV inventory without proprietary data conflicts.
+Yes. Equativ calls itself an independent media platform. It is not owned by Google, Meta or Amazon.
 
-**What is GreenPMPs™?**
-GreenPMPs™ is Equativ's sustainability feature within Maestro that removes climate-risk sites with unnecessarily high emissions (as measured by Scope3) from campaign targeting with a single toggle. Equativ has delivered 50B+ GreenPMP impressions to date.
+**What is GreenPMPs?**
+GreenPMPs are private marketplace deals that automatically filter out high-emission inventory, using Scope3 emissions measurement. Sharethrough launched them in 2022, and they came to Maestro in March 2025. Equativ's homepage reports more than 50 billion GreenPMP impressions delivered.
 
 **How does Equativ compare to The Trade Desk?**
-[The Trade Desk](/tools/the-trade-desk) is a pure-play DSP operating on the buy side only. Equativ bridges both supply and demand — its SSP infrastructure gives it direct publisher relationships that a pure DSP cannot replicate. Equativ's Meta Deals and curation-first approach give buyers a different kind of inventory access than Trade Desk's open marketplace.
+[The Trade Desk](/the-trade-desk) is a buy-side DSP. Equativ runs SSP infrastructure and builds curated deals that buyers can activate through many DSPs, including The Trade Desk. The two often work together rather than compete directly.
 
-**What agencies use Equativ?**
-All six Big Six Advertising Agencies use Equativ, along with IPG Mediabrands, Omnicom Media Group (including OMD, Kinesso), and hundreds of independent agencies across 19 countries.
-
-**Does Equativ support retail media?**
-Yes. Equativ offers retail media solutions for both retailers looking to monetize their audiences and agencies looking to access premium retail inventory and first-party purchase data at scale.
+**What happened to Sharethrough?**
+Equativ merged with Sharethrough in 2024. On June 9, 2025, Equativ announced that Sharethrough would operate under the Equativ brand.
 
 ## User Reviews & Social Proof
 
-> "Maestro helps us reach more users and utilize various ad formats, both domestically and internationally. The platform's testing options let us better allocate clients' budgets, and by comparing performance through our DSP, we choose platforms with the best ROI." — Piotr Wiktor, Head of Programmatic Trading & Partnerships, IPG Mediabrands
+Customer quotes published by Equativ and in launch coverage:
 
-> "We are grateful to Equativ for their support in curating inventory for our campaigns, leading to better CTR, increased views and broader reach." — Sebastián Orduvini, Product Specialist, Omnicom Media Group
+> "Maestro helps us reach more users and utilize various ad formats, both domestically and internationally." — Piotr Wiktor, Head of Programmatic Trading & Partnerships, IPG Mediabrands (equativ.com)
 
-> "Maestro's Meta Deals unlock an entirely new way of structuring programmatic buys. Instead of relying on siloed auctions, the AI agent automatically gathers different campaign deals for easy measurement. It empowers us to test more, learn faster, and refine strategies with far greater control." — Kristina Craig, Deputy Director of Investment & Accountability, Omnicom Group
+> "...leading to better CTR, increased views and broader reach." — Sebastián Orduvini, OMG (ExchangeWire, January 2025)
 
-> "I've had a chance to put the beta of Maestro's new AI Agent through its paces — it's exactly where Mar/AdTech is heading: smarter planning, faster ops, more automation today and, ultimately, sharper performance prediction." — Małgorzata Waśniewska, Head of Platform Solutions, Kinesso
+Recognition listed on equativ.com:
 
-- **Forrester SSP Wave (Q4 2024)**: 5/5 in Curation category
-- **Digiday Media Awards**: Best Use of Video (Dynamic Video Captions)
+- **Forrester SSP Wave (2024)**: 5 out of 5 for Curation, Audience Extension and Inventory Quality
+- **AdExchanger Awards (2024)**: Best Sustainability Initiative, for GreenPMPs
 
 ## Equativ vs Alternatives
 
 ### Equativ vs The Trade Desk
-[The Trade Desk](/tools/the-trade-desk) is a pure-play DSP with Kokai AI for open marketplace buying. Equativ provides both supply and demand infrastructure, with its SSP giving curated direct access to publisher inventory. Equativ's Meta Deals and AI planning agent are differentiated for agencies that want structured PMP buying, while Trade Desk suits brands that prioritize open programmatic scale.
+[The Trade Desk](/the-trade-desk) is a DSP for open-marketplace buying. Equativ provides supply-side infrastructure and curated deals that buyers can run through their DSP of choice. Equativ's Meta Deals and Media Planning Agent suit agencies that want structured PMP buying.
 
 ### Equativ vs Google DV360
-[Google DV360](/tools/google-dv360) offers unmatched access to Google and YouTube inventory. Equativ cannot match that walled-garden access but provides greater independence and transparency for the open web, CTV, and premium publisher buying. For brands that want to avoid Google dependency, Equativ is a strong alternative.
+[Google DV360](/google-dv360) gives access to Google and YouTube inventory. Equativ can't match that, but it gives buyers an independent route to open-web, CTV and premium publisher inventory.
 
 ### Equativ vs Amazon DSP
-[Amazon DSP](/tools/amazon-dsp) is purpose-built around Amazon's shopper data. Equativ competes for premium open-web and CTV inventory without requiring Amazon's retail context.
+[Amazon DSP](/amazon-dsp) is built around Amazon's shopper data. Equativ competes for open-web and CTV inventory without Amazon's retail context.
 
 ### Equativ vs Basis
-[Basis](/tools/basis) is an integrated workflow platform for agencies covering DSP, search, social, and planning in one interface. Equativ focuses more specifically on programmatic curation, supply quality, and deal management — a more specialized tool for programmatic teams.
+[Basis](/basis) is an agency workflow platform that covers programmatic, search, social and planning. Equativ is more specialized in programmatic curation, supply quality and deal management.
 
-## Recent Updates (2025–2026)
+## Recent Updates
 
-- **June 2025**: Equativ completed its integration with Sharethrough, the native-specialist SSP it merged with in June 2024, and Sharethrough now operates under the Equativ brand ([Equativ press release, June 9, 2025](https://www.equativ.com/press/equativ-and-sharethrough-will-now-operate-under-equativ-brand-solidifying-global-position-as-leading-end-to-end-media-platform)).
-- **December 2025**: Global launch of AI Media Planning Agent — the first agentic AI co-planner embedded in a curation platform; cuts planning time by 40%
-- **January 2025**: Maestro by Equativ launched (upgrade of Equativ Buyer Connect) with Advanced Data Capabilities, Meta Deals, Campaign Activation, GreenPMPs™, and Creative Enhancements
-- **Q1 2026**: Expanding AI Agent suite to include optimization, troubleshooting, and reporting agents
-- **Q1 2026**: Opening Maestro to customer and partner AI agents via Ad Context Protocol (AdCP) and Agentic RTB Framework (ARTF)
-- **2025**: Reached 50B+ GreenPMPs™ impressions delivered via Scope3 integration
-- **2024**: Rated 5/5 in Curation category of Forrester SSP Wave (Q4 2024)
+- **December 9, 2025**: Launched the Media Planning Agent in Maestro, the first of a planned suite of AI agents for buyers. Equativ also said it would extend the suite to optimization, troubleshooting and reporting, and support customer and partner agents through the Ad Context Protocol (AdCP) and the Agentic RTB Framework (ARTF) ([Equativ](https://equativ.com/press/equativ-launches-media-planning-agent-to-enhance-buyer-efficiency-and-boost-campaign-outcomes)).
+- **June 9, 2025**: Equativ completed its integration with Sharethrough, the native-specialist SSP it merged with in June 2024, and Sharethrough now operates under the Equativ brand ([Equativ press release, June 9, 2025](https://www.equativ.com/press/equativ-and-sharethrough-will-now-operate-under-equativ-brand-solidifying-global-position-as-leading-end-to-end-media-platform)).
+- **March 20, 2025**: GreenPMPs added to Maestro ([ExchangeWire](https://www.exchangewire.com/blog/2025/03/20/equativ-launches-greenpmps-to-reduce-advertising-carbon-emissions/)).
+- **January 22, 2025**: Equativ Buyer Connect renamed and upgraded as Maestro by Equativ, with advanced data capabilities, Meta Deals and campaign activation ([ExchangeWire](https://www.exchangewire.com/blog/2025/01/22/equativ-unveils-maestro-by-equativ/)).
+
+## Sources
+
+- Equativ home page: https://www.equativ.com/ (accessed Nov 2026)
+- Equativ AI agents page: https://www.equativ.com/advertisers/curation/ai (accessed Nov 2026)
+- Equativ, "Equativ Launches Media Planning Agent..." (December 9, 2025): https://equativ.com/press/equativ-launches-media-planning-agent-to-enhance-buyer-efficiency-and-boost-campaign-outcomes (accessed Nov 2026)
+- Equativ, Sharethrough brand integration (June 9, 2025): https://www.equativ.com/press/equativ-and-sharethrough-will-now-operate-under-equativ-brand-solidifying-global-position-as-leading-end-to-end-media-platform (accessed Nov 2026)
+- ExchangeWire, "Equativ Unveils Maestro by Equativ" (January 22, 2025): https://www.exchangewire.com/blog/2025/01/22/equativ-unveils-maestro-by-equativ/ (accessed Nov 2026)
+- ExchangeWire, "Equativ Launches GreenPMPs..." (March 20, 2025): https://www.exchangewire.com/blog/2025/03/20/equativ-launches-greenpmps-to-reduce-advertising-carbon-emissions/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
-- **[The Trade Desk](/tools/the-trade-desk)** — Independent enterprise DSP with Kokai AI for open programmatic buying
-- **[Google DV360](/tools/google-dv360)** — Google's enterprise DSP with unmatched YouTube and Google inventory
-- **[Amazon DSP](/tools/amazon-dsp)** — Amazon's DSP powered by unique retail and streaming audience data
-- **[Basis](/tools/basis)** — Integrated agency media platform covering DSP, search, social, and planning
-- **[Quantcast](/tools/quantcast)** — AI-powered programmatic platform with proprietary audience graph
-- **[Criteo](/tools/criteo)** — Commerce media platform with strong retail data for performance campaigns
-- **[Halliard](/tools/halliard)** — Media planning and strategy tool built for modern planning workflows
+- **[The Trade Desk](/the-trade-desk)** — Independent enterprise DSP with Kokai AI for open programmatic buying
+- **[Google DV360](/google-dv360)** — Google's enterprise DSP with unmatched YouTube and Google inventory
+- **[Amazon DSP](/amazon-dsp)** — Amazon's DSP powered by unique retail and streaming audience data
+- **[Basis](/basis)** — Integrated agency media platform covering DSP, search, social, and planning
+- **[Quantcast](/quantcast)** — AI-powered programmatic platform with proprietary audience graph
+- **[Criteo](/criteo)** — Commerce media platform with strong retail data for performance campaigns
+- **[Halliard](/halliard)** — Media planning and strategy tool built for modern planning workflows
 
 
 ### 📚 Planning Resources

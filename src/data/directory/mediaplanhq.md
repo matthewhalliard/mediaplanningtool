@@ -1,9 +1,9 @@
 ---
 id: mediaplanhq
 title: MediaPlanHQ
-seoTitle: "MediaPlanHQ Pricing 2026: From $39/User/Mo"
-h1: "MediaPlanHQ Pricing 2026: From $39/User/Mo"
-description: "MediaPlanHQ starts at $39/user/month (annual) with a 30-day free trial and free observer seats. A budget-friendly alternative to Bionic and Camphouse."
+seoTitle: "MediaPlanHQ Pricing and Review: From $39/User/Month"
+h1: "MediaPlanHQ Pricing and Review: From $39/User/Month"
+description: "MediaPlanHQ costs $45/user/month, or $39 billed annually, with a 3-user minimum, a 30-day free trial and free observer seats. Compare with Bionic and Camphouse."
 tags:
   - media-planning
   - budget-planning
@@ -24,113 +24,121 @@ functionality:
   - Creative project management
 pricing: Subscription
 category: Media Planning & Operations Platform
+atAGlance:
+  price: "$45/user/month billed monthly or $39/user/month billed annually, 3-user minimum ($135/month or $1,404/year); free observers; collaborators $5/month (mediaplanhq.com/pricing.html, Nov 2026)"
+  bestFor: "Advertiser marketing teams and agencies that want plans, IOs, creative deliveries and invoice validation in one system without enterprise pricing."
+  strengths:
+    - "Published pricing and a 30-day trial with no credit card"
+    - "Free, unlimited observer seats for clients and stakeholders"
+    - "Invoice validation against insertion orders"
+    - "Managed media delivery workflow for traffic instructions and creatives (January 2026)"
+  drawbacks:
+    - "Few ad platform integrations; Google Ads actuals is the only one in the 2025 release notes"
+    - "No AI features listed in its 2025–2026 release notes"
+    - "Some delivery frequencies (weekly, monthly) were still marked coming soon"
+  alternatives:
+    - "bionic"
+    - "camphouse"
+    - "bluhorn"
+    - "mediaplan"
+lastChecked: 2026-11-30
 ---
 
-**End-to-end media planning and operations in one place**
+**Media planning and operations software that ties plans, insertion orders, creative deliveries and vendor invoices together**
 
-MediaPlanHQ is a media planning platform built for agencies and advertisers that need structured workflow from plan creation through to invoice reconciliation. Rather than managing media plans in spreadsheets and invoices in separate systems, MediaPlanHQ brings planning, client requests, creative management, and financial reconciliation into a single database — giving teams visibility, accountability, and peace of mind over their media spend.
+MediaPlanHQ, made by Genidox Inc. in Montreal, is media planning software for advertiser marketing teams and agencies. It replaces spreadsheet plans and email threads with one workflow: prepare a plan, get approval, send insertion orders to vendors, brief creative teams, deliver ad material, and validate vendor invoices against the IOs. It also includes a client request portal.
 
 ## Key Features
 
-### Unified Media Planning
-- Structured media plan creation with organized campaign workflows
-- End-to-end lifecycle from planning through to invoicing and reconciliation
-- Centralized database housing all media campaigns securely
-- Planning templates and reusable structures for faster plan builds
+### Media Planning and Approvals
+- Create media plans, share them for stakeholder approval and send insertion orders to vendors once approved
+- One-click charts and reports
+- Unlimited media plans, organizations and vendors on the standard licence
+- Gross-based cost mode that keeps vendor discount separate from client commission (May 2025)
+- Additional fees, such as production or delivery fees, on media insertions (May 2025)
 
-### Invoice Reconciliation
-- Invoice validation against insertion orders (IOs)
-- Automated matching of vendor invoices to media plan line items
-- Financial oversight with clear discrepancy flagging
-- Reduces manual invoice checking and billing errors
+### Invoice Validation
+- Find the matching insertion order for a vendor invoice by IO number or vendor
+- Validate that the invoiced ad and cost match the IO, adjust, and route for approval
+- Send approved invoices to accounts payable
 
-### Creative Project Management
-- Integrated creative request and trafficking workflows
-- Ad specification management for creative teams and vendors
-- Coordinates creative delivery alongside media plan execution
-- Keeps media and creative teams aligned on one platform
+### Creative Projects and Media Deliveries
+- Creative and e-commerce teams receive briefs tied to the media plan, assign work and approve material
+- Managed media delivery workflow (January 2026): traffic instructions PDFs, creative files, approvals, sending to vendors by email and status tracking
 
 ### Client Request Portal
-- Client-facing portal for submitting media requests
-- Streamlines brief intake and approval workflows
-- Reduces back-and-forth email chains with clients
-- Tracks request status through to plan delivery
+- Clients submit marketing requests through forms
+- Progress notifications at each milestone and downloadable deliverables
 
-### Google Ads Integration (2025)
-- Auto-fetch actuals from Google Ads campaigns
-- Reconcile digital actuals against planned budgets automatically
-- Gross-based mode with discount support
-- Additional fees management within plan tracking
+### Google Ads Actuals (May 2025)
+- Connect Google Ads and map media insertions to campaigns, ad groups or ads
+- Actuals fetched automatically and compared with planned costs, clicks and impressions, with a performance rating per KPI
 
 ## Business Impact
 
-MediaPlanHQ is designed for agencies and advertisers who need structured media operations without the complexity or cost of enterprise platforms. It addresses the operational gap between planning (often done in spreadsheets) and financial reconciliation (often done in separate accounting tools).
-
-> "With MediaPlanHQ we're able to enter and book our media plans, reconcile vendor invoices, and provide ad specifications to the creative team all in one place. Having our media campaigns safely housed in the MediaPlanHQ database gives us enormous peace of mind." — Site testimonial
+MediaPlanHQ is aimed at teams that need more structure than spreadsheets but not the cost or complexity of enterprise platforms. It closes the gap between planning, creative delivery and invoice checking, which are often handled in separate files and email threads.
 
 ## Pricing
 
-MediaPlanHQ publishes transparent subscription pricing — unusual among media planning platforms:
+MediaPlanHQ publishes its pricing in US dollars:
 
-- **Standard**: $45/user/month (billed monthly), or **$39/user/month** (billed annually)
-- **Minimum**: 3 paid users required
-- **Observers**: Free unlimited observer seats (clients or stakeholders who view but don't edit)
-- **Collaborators**: $5/collaborator/month for limited-access users
-- **Trial**: 30-day free trial available
-
-This pricing structure makes MediaPlanHQ one of the more accessible media planning platforms for small-to-mid-sized agencies, particularly compared to enterprise platforms that require sales negotiations.
+- **Standard users**: $45/user/month billed monthly, or $39/user/month billed annually ($468 per user per year)
+- **Minimum**: 3 standard users ($135/month or $1,404/year)
+- **Observers**: free and unlimited, read-only access for people outside the team
+- **Collaborators**: $5 per collaborator per month for external people who comment, manage files and change statuses
+- **Trial**: 30 days, all features, no credit card required
+- Quarterly subscriptions are also supported
 
 ## Frequently Asked Questions
 
 **How much does MediaPlanHQ cost?**
-MediaPlanHQ starts at $45/user/month (monthly billing) or $39/user/month (annual billing), with a minimum of 3 paid users. Observers are free and collaborators cost $5/month. A 30-day free trial is available.
+Standard users cost $45 per user per month billed monthly, or $39 per user per month billed annually, with a minimum of three users. Observers are free and collaborators cost $5 per month each.
 
 **Is MediaPlanHQ free?**
-MediaPlanHQ is not free, but it offers a 30-day free trial. The minimum monthly cost is $135/month (3 users at $45 each).
+No, but it offers a 30-day free trial with all features and no credit card. After a trial expires, the account stays readable for 90 days before data is deleted. The minimum paid cost is $135 per month.
 
 **What is the difference between a user, observer, and collaborator in MediaPlanHQ?**
-Paid users have full access to create and edit media plans. Observers are free and can view plans — useful for clients or stakeholders who need visibility without editing rights. Collaborators have limited access for $5/month, suitable for vendor contacts or occasional contributors.
+Standard users create and run media plans. Observers are free, read-only users outside the team, such as clients. Collaborators cost $5 per month and can comment, add or change files, transition statuses and use planning and production views, which suits people who approve insertions or creative.
 
 **How does MediaPlanHQ compare to Bionic?**
-[Bionic](/bionic) is a well-established media planning and flowchart tool with RFP management and vendor research features, used widely by independent agencies. Both are accessible alternatives to enterprise platforms, with overlapping planning and budget tracking features. Bionic has stronger RFP and vendor outreach tools; MediaPlanHQ has a deeper invoice reconciliation workflow. Pricing is comparable.
+[Bionic](/bionic) also publishes pricing, from $199 per user per month with a five-user minimum, and has 130+ ad platform integrations plus RFP and vendor bill reconciliation tools. MediaPlanHQ is cheaper to start and adds creative project and delivery workflows, but has far fewer integrations.
 
-**How does MediaPlanHQ compare to Mediatool?**
-[Camphouse](/camphouse) (now operating as Camphouse) is a media planning and campaign management platform with collaboration and reporting features. Camphouse has stronger cross-team collaboration tools; MediaPlanHQ has a more focused financial reconciliation workflow for agencies managing invoice matching.
+**How does MediaPlanHQ compare to Camphouse?**
+[Camphouse](/camphouse), formerly Mediatool, is a media operations platform for multi-market advertisers and agencies, with custom pricing and no per-seat fees. MediaPlanHQ is smaller in scope, with published per-user pricing and a stronger focus on IOs, deliveries and invoice validation.
 
 **Does MediaPlanHQ have AI features?**
-No AI features have been announced for MediaPlanHQ as of early 2026. The platform focuses on operational workflow — planning, invoicing, and reconciliation — rather than AI-driven analytics or optimization.
-
-**What size agency is MediaPlanHQ best for?**
-MediaPlanHQ is well-suited to small-to-mid-sized agencies (5–50 person teams) that need more structure than spreadsheets but don't require the scale or cost of enterprise platforms like Mediaocean. The minimum 3-user requirement and per-seat pricing make it accessible for smaller shops.
-
-## User Reviews & Social Proof
-
-MediaPlanHQ is not currently listed on G2 or Capterra with a public rating. The primary social proof available is from the company's own site testimonial.
-
-> "With MediaPlanHQ we're able to enter and book our media plans, reconcile vendor invoices, and provide ad specifications to the creative team all in one place. Having our media campaigns safely housed in the MediaPlanHQ database gives us enormous peace of mind." — Agency client, MediaPlanHQ website
-
-The tool appears in multiple independent media planning tool roundups, including HubSpot's media planning tools list, indicating recognition beyond the company's own marketing.
+MediaPlanHQ's 2025 and 2026 release notes do not list any AI features. Its updates have focused on costs, integrations and delivery workflow.
 
 ## MediaPlanHQ vs Alternatives
 
 ### MediaPlanHQ vs Bionic
-[Bionic](/bionic) is one of the most commonly recommended alternatives to spreadsheet-based media planning. It offers robust media plan creation, flowcharting, RFP management, and vendor research tools. MediaPlanHQ has deeper invoice reconciliation and integrated creative project management. Both target small-to-mid-sized agencies and publish accessible pricing.
+[Bionic](/bionic) offers plan creation, flowcharts, RFPs, pacing across 130+ integrations and vendor bill reconciliation, at a higher entry price. MediaPlanHQ adds creative project management and managed media deliveries at a lower price.
 
 ### MediaPlanHQ vs Camphouse
-[Camphouse](/camphouse) — now operating as Camphouse — provides media planning, campaign management, and cross-team collaboration tools. Camphouse has stronger collaboration and approval workflow features; MediaPlanHQ focuses more tightly on the planning-to-invoice workflow. Both are Subscription-tier tools appropriate for agency teams.
+[Camphouse](/camphouse) provides media planning, approvals and planned vs. actuals for larger multi-market teams. MediaPlanHQ focuses on the plan-to-invoice workflow with published pricing.
 
 ### MediaPlanHQ vs GaleForce Media
-[GaleForce Media](/galeforce-media) is a media planning and buying platform with a focus on local and regional advertising. It includes traffic and billing capabilities suited to broadcast and digital buying. MediaPlanHQ is media-agnostic and focuses more on plan management and reconciliation across any channel.
+[GaleForce Media](/galeforce-media) is a media planning and buying platform with a focus on local and regional advertising. MediaPlanHQ is channel-agnostic and focuses on plan management, deliveries and invoice validation.
 
 ### MediaPlanHQ vs Mediaocean
-[Mediaocean](/mediaocean) is an enterprise infrastructure platform used by holding companies and large agency groups. It covers every stage of the advertising lifecycle at scale. MediaPlanHQ is a far more accessible and affordable option for independent agencies that need structured planning and reconciliation without enterprise complexity.
+[Mediaocean](/mediaocean) sells enterprise buying, ad serving and finance platforms to large agencies and brands by quote. MediaPlanHQ is a far more accessible option for teams that need structured planning and invoice checking without enterprise contracts.
 
 ## Recent Updates (2025–2026)
 
-- **2025**: Launched Google Ads integration enabling automatic fetching of campaign actuals directly into media plans — reducing manual reconciliation for digital campaigns.
-- **2025**: Added gross-based billing mode with discount management, allowing agencies working on gross media budgets to track discounts and fees alongside plan data.
-- **2025**: Introduced additional fees management within plan tracking, improving accuracy for campaigns with platform fees, production costs, or commissions.
-- **Ongoing**: Regular product updates tracked through MediaPlanHQ's public release notes on their support portal.
+- **2026-01-09**: Media Deliveries with Managed Workflow for traffic instructions, creative files, approvals and sending to vendors. ([source](https://mediaplanhq.zendesk.com/hc/en-us/articles/43975069725332-New-Feature-Media-Deliveries-with-Managed-Workflow))
+- **2025-05-22**: Google Ads integration to fetch actuals automatically. ([source](https://mediaplanhq.zendesk.com/hc/en-us/articles/37700220507540-New-Feature-Google-Ads-Integration-To-Automatically-Fetch-Actuals))
+- **2025-05-13**: Additional fees on media insertions. ([source](https://mediaplanhq.zendesk.com/hc/en-us/articles/37040953781140-New-feature-Additional-fees))
+- **2025-05-02**: Gross-based cost mode with separate vendor discount. ([source](https://mediaplanhq.zendesk.com/hc/en-us/articles/37040927600788-New-Feature-Gross-based-mode-with-discount))
+
+## Sources
+
+- https://www.mediaplanhq.com/ (accessed Nov 2026)
+- https://www.mediaplanhq.com/pricing.html (accessed Nov 2026)
+- https://mediaplanhq.zendesk.com/hc/en-us/categories/201051016-Release-Notes (accessed Nov 2026)
+- https://mediaplanhq.zendesk.com/hc/en-us/articles/43975069725332-New-Feature-Media-Deliveries-with-Managed-Workflow (accessed Nov 2026)
+- https://mediaplanhq.zendesk.com/hc/en-us/articles/37700220507540-New-Feature-Google-Ads-Integration-To-Automatically-Fetch-Actuals (accessed Nov 2026)
+- https://mediaplanhq.zendesk.com/hc/en-us/articles/37040953781140-New-feature-Additional-fees (accessed Nov 2026)
+- https://mediaplanhq.zendesk.com/hc/en-us/articles/37040927600788-New-Feature-Gross-based-mode-with-discount (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

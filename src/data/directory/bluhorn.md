@@ -1,9 +1,9 @@
 ---
 id: bluhorn
-title: Bluhorn
-seoTitle: "Bluhorn Pricing 2026: Media Buying Platform From $198/mo"
-h1: "Bluhorn Pricing 2026: Media Buying Platform From $198/mo"
-description: Bluhorn media buying software starting at $198/mo. Nielsen/Comscore integration, invoice reconciliation, and post-buy analysis. Compare plans and alternatives.
+title: "BluHorn (now Simpli.fi)"
+seoTitle: "BluHorn Media Buying Software: Now Part of Simpli.fi (Pricing & Alternatives)"
+h1: "BluHorn Media Buying Software: Now Part of Simpli.fi"
+description: "BluHorn media buying software is now part of Simpli.fi and is no longer sold as a standalone product. See what Simpli.fi's media planning software offers and the alternatives."
 tags:
   - media-planning
   - media-buying
@@ -22,163 +22,113 @@ targetUsers:
   - Media Planners
   - Campaign Managers
   - Small to Medium Businesses
-  - Enterprise Organizations
 functionality:
   - Media Planning
-  - Media Buying
-  - Campaign Management
-  - Budget Tracking
+  - Broadcast Buying
+  - Electronic Ordering
+  - Makegoods & Post-Buy Reporting
   - Vendor Management
   - Cross-Channel Planning
-  - Invoice Reconciliation
-  - Post-Buy Analysis
-pricing: Subscription
+pricing: Enterprise
 category: Comprehensive Media Platform
+atAGlance:
+  price: "No longer sold standalone; it once started at $198/month. Simpli.fi pricing is by quote (Teamwork, updated Nov 2026; simpli.fi, Nov 2026)"
+  bestFor: "Former BluHorn users and local broadcast buyers looking at Simpli.fi's media planning software or a replacement."
+  strengths:
+    - "Broadcast tools: rate cards, ratings worksheets, makegoods and post-buy reports"
+    - "Electronic orders sent straight from the media plan"
+    - "Plans broadcast, digital, print and out-of-home in one place"
+    - "Vendors can approve placements without a platform login"
+  drawbacks:
+    - "BluHorn is no longer offered as its own product, and bluhorn.com no longer loads"
+    - "Simpli.fi does not publish software pricing"
+    - "Hard to tell which original BluHorn features carried over"
+  alternatives:
+    - "bionic"
+    - "galeforce-media"
+    - "strata"
+    - "advantage"
+lastChecked: 2026-11-30
 ---
 
-**Cloud-based media planning and buying platform designed to simplify multi-channel campaign management for agencies and advertisers**
+**BluHorn was web-based media buying software for agencies. It is now part of Simpli.fi, which sells media planning software under its own name.**
 
-BluHorn provides agencies and businesses with a unified platform for managing campaigns across multiple media channels. With native Nielsen and Comscore data integrations, built-in invoice reconciliation, and post-buy analysis tools, it positions itself as an end-to-end solution for media buying operations.
+BluHorn was media planning and buying software used mainly for broadcast and local media buying. Simpli.fi lists BluHorn among its acquisitions, alongside CoreMedia Systems, Advantage Software and Bidtellect (Simpli.fi press release, September 21, 2023). A Simpli.fi TV episode says a Simpli.fi product leader joined "as part of the BluHorn acquisition in 2021." bluhorn.com no longer loads (checked November 2026). A November 2026 Teamwork.com review says BluHorn no longer appears to be sold as a standalone product. The nearest current offer is Simpli.fi's media planning software, described below.
 
-## Key Features
+## Key Features (Simpli.fi Media Planning)
 
-### 📋 **Strategic Media Planning**
-- Comprehensive campaign planning across broadcast, digital, and print channels
-- Budget allocation and spend management tools
-- Campaign timeline and milestone tracking
-- Avails and proposals import tool for fast turnaround
-- Strategic planning workflows for team collaboration
+These features come from Simpli.fi's current media planning page. They describe Simpli.fi's software, not a confirmed one-to-one copy of the old BluHorn product.
 
-### 🛒 **Integrated Media Buying**
-- Streamlined media buying workflows and vendor management
-- Integration with ApproveThis for multi-step approval workflows
-- Automated purchase orders and workflow controls
-- Real-time budget tracking and spend monitoring
+### Media Planning
+- Plans with budgets, KPIs, flowcharts and client-ready reports
+- Broadcast, digital, print, radio and out-of-home campaigns managed in one platform
+- Preloaded templates
 
-### 📊 **Post-Buy Analysis**
-- Invoice reconciliation against planned media buys
-- Post-buy analysis for campaign performance review
-- Discrepancy reporting to manage vendor accountability
-- Nielsen and Comscore data integration for audience verification
+### Broadcast Management
+- Rate cards and ratings worksheets
+- Makegoods handling
+- Post-buy reporting
 
-### 🔄 **Financial & Accounting Tools**
-- QuickBooks integration for billing and invoicing
-- Cost-per-point and cost-per-thousand calculations
-- Budget reconciliation across campaigns and clients
-- Export tools for presentations and client reporting
+### Campaign Execution and Vendors
+- Electronic orders sent from the media plan
+- Vendors can approve placements without a platform login
 
-## Business Impact
+### Performance and Analytics
+- Blends ratings, airings, digital metrics and sales data
+- Share-of-voice tracking
+- Integrates with major ad servers and analytics platforms
 
-- **Streamlined Operations**: Unified platform reduces reliance on spreadsheets and disconnected tools
-- **Improved Accountability**: Invoice reconciliation surfaces billing discrepancies early
-- **Faster Approvals**: Integration with ApproveThis accelerates buy approvals
-- **Data-Backed Decisions**: Nielsen/Comscore integration brings audience data into the planning workflow
+## Pricing
 
-## Enterprise Features
-
-### 🏢 **Agency-Optimized Workflow**
-- Multi-client campaign management capabilities
-- Advanced user permissions and approval workflows
-- Team collaboration tools for distributed organizations
-- Custom branding options for client-facing materials
-
-### 🔗 **Platform Integrations**
-- Nielsen and Comscore data integrations for audience insights
-- QuickBooks for financial management and invoicing
-- ApproveThis integration for approval workflows (launched April 2025)
-- API access for custom workflow connections
-
-### 🛡️ **Security & Compliance**
-- Enterprise-grade security measures
-- User access controls and audit trails
-- Secure client data management
-- Data protection and privacy compliance
-
-## Getting Started
-
-### 📋 **Quick Implementation**
-- **Fast Setup**: Platform configuration tailored to your workflow needs
-- **Team Training**: Comprehensive onboarding for all user levels
-- **Campaign Migration**: Seamless transition from existing tools and spreadsheets
-- **Ongoing Support**: Dedicated assistance for platform optimization
-
-### 🎓 **Training & Support**
-- Email and phone support for all users
-- Platform training and best-practice guidance
-- Regular check-ins and optimization recommendations
-- Knowledge base and resource documentation
-
-### 💰 **Pricing**
-- **Subscription**: Starting at $198/month
-- **Scalable Plans**: Options for agencies of different sizes and volumes
-- **Custom Pricing**: Available for enterprise needs — contact BluHorn for a quote
-- **Demo Available**: Free platform demonstration and consultation
+Teamwork.com's November 2026 review says BluHorn "started at $198 per month," doesn't appear to be sold as a standalone product anymore, and that Simpli.fi does not disclose pricing. Simpli.fi's media planning page lists no prices and asks visitors to get in touch. Treat any $198/month figure as historical.
 
 ## Perfect For
 
-- **Media Agencies**: Manage multi-client campaigns with unified buying, reconciliation, and reporting in one place
-- **Marketing Teams**: Coordinate cross-channel campaigns with real-time budget visibility and performance tracking
-- **Media Planners**: Manage campaign timelines, budgets, and vendor relationships without juggling spreadsheets
-- **Campaign Managers**: Oversee execution with automated workflows and post-buy verification tools
-- **Business Leaders**: Gain clear visibility into media investments and vendor accountability across all campaigns
-
-## Why Choose BluHorn?
-
-✅ **Transparent Pricing**: Plans start at $198/month — no opaque enterprise-only pricing  
-✅ **Nielsen/Comscore Built In**: Audience data integration without extra subscriptions  
-✅ **End-to-End Reconciliation**: Invoice and post-buy tools close the loop on every buy  
-✅ **QuickBooks Integration**: Financial data flows directly into billing workflows  
-✅ **Agency-First Design**: Built specifically for the way media agencies plan and buy  
+- **Former BluHorn users**: Teams working out whether to move to Simpli.fi's software or another platform
+- **Local broadcast buyers**: Agencies buying spot TV and radio that need ratings worksheets, makegoods and post-buy reports
+- **Media planners**: Planners who want broadcast, digital, print and out-of-home in one plan
 
 ## Frequently Asked Questions
 
-**How much does BluHorn cost?**
-BluHorn pricing starts at $198/month on a subscription basis. Specific tier details and enterprise pricing require a demo or direct contact with the sales team.
+**Is BluHorn still available?**
+Not as a standalone product, as far as we can verify. Simpli.fi lists BluHorn among its acquisitions, bluhorn.com no longer loads, and a November 2026 Teamwork.com review says it no longer appears to be sold on its own. Simpli.fi now markets its own media planning software.
 
-**Is BluHorn free to try?**
-BluHorn does not offer a free forever plan, but a free demo is available to evaluate the platform before purchase.
+**Who owns BluHorn?**
+Simpli.fi. Its September 2023 press release names BluHorn among the companies it has acquired. A Simpli.fi TV episode dates the acquisition to 2021.
 
-**What data integrations does BluHorn include?**
-BluHorn integrates natively with Nielsen and Comscore for audience data, QuickBooks for accounting, and ApproveThis for approval workflows. An avails and proposals import tool is also included.
+**How much did BluHorn cost?**
+BluHorn started at $198 per month, according to Teamwork.com. Simpli.fi does not publish pricing for its media planning software.
 
-**How does BluHorn compare to Bionic for Agencies?**
-Both BluHorn and [Bionic](/bionic) are purpose-built for media agencies. Bionic is known for its media planning workflow and proposal generation, while BluHorn differentiates with stronger post-buy reconciliation and Nielsen/Comscore data integration. See our [Bionic listing](/bionic) for a full comparison.
-
-**How does BluHorn compare to GaleForce Media?**
-[GaleForce Media](/galeforce-media) is another agency-focused platform with deep broadcast buying tools. BluHorn competes with a broader integration ecosystem including QuickBooks and Comscore, while GaleForce focuses more heavily on broadcast and cable workflows.
-
-**Does BluHorn support digital media buying?**
-Yes, BluHorn supports planning and buying across broadcast, digital, print, and out-of-home channels within a unified platform.
-
-**What size agencies use BluHorn?**
-BluHorn serves agencies from small independent shops to mid-market and enterprise organizations, with scalable subscription plans to match team size and campaign volume.
-
-## User Reviews & Social Proof
-
-No verified aggregate rating is publicly listed on G2 or Capterra at this time. Limited review data is available — an unverified rating of approximately 4.4/5 has been cited in third-party comparisons.
-
-No representative user quotes are available from verified review platforms. Users interested in social proof should request reference customers directly from BluHorn during the sales process.
+**What are the alternatives to BluHorn?**
+Agencies replacing BluHorn often look at [Bionic](/bionic), [GaleForce Media](/galeforce-media) and [Strata](/strata), or at Simpli.fi's own software, including [Advantage](/advantage) for agency accounting and project management.
 
 ## BluHorn vs Alternatives
 
-### BluHorn vs Bionic for Agencies
-[Bionic](/bionic) is BluHorn's closest competitor in the agency media planning space. Bionic is widely cited for its clean proposal generation and workflow tools, while BluHorn's differentiators are its Nielsen/Comscore data integrations and native invoice reconciliation. Teams that do significant post-buy analysis may find BluHorn's toolset more complete.
+### BluHorn vs Bionic
+[Bionic](/bionic) is agency media planning and buying software that still sells as a standalone subscription. For former BluHorn users who don't want to move into the Simpli.fi ecosystem, it is the most direct replacement to look at.
 
 ### BluHorn vs GaleForce Media
-[GaleForce Media](/galeforce-media) focuses primarily on broadcast and cable buying with strong spot reconciliation tools. BluHorn covers a broader mix of channels including digital and print. For agencies that buy across all media types, BluHorn may offer a more unified experience.
+[GaleForce Media](/galeforce-media) is a media planning and buying platform with broadcast tools. It is another standalone option for agencies that buy local TV and radio.
 
 ### BluHorn vs Strata
-[Strata](/strata) is a long-established media buying and billing platform with deep broadcast television roots. BluHorn is generally seen as a more accessible option with a lower starting price point and a more modern integration ecosystem.
+[Strata](/strata) is a long-established media buying and billing platform with broadcast television roots.
 
 ### BluHorn vs Halliard
 [Halliard](/halliard) is a modern media planning OS focused on planning, approvals, and performance measurement. BluHorn skews toward the buying and reconciliation side of media workflow. Teams that need both planning and buying in one place may use them together, or compare based on their primary bottleneck.
 
-## Recent Updates (2025–2026)
 
-- **Ownership**: BluHorn is part of Simpli.fi, which lists BluHorn among its media-management software acquisitions alongside Advantage Software and CoreMedia Systems (Simpli.fi, September 2023). bluhorn.com no longer loads (checked November 2026); the product is now marketed through Simpli.fi's media planning software. See also [Advantage (now Simpli.fi)](/advantage).
-- **April 2025**: Launched integration with ApproveThis, enabling automated multi-step approval workflows for media buy authorizations directly inside BluHorn
-- **2025**: Continued expansion of API connectivity for custom integrations with agency tech stacks
-- **2025**: Ongoing improvements to post-buy reconciliation reporting and discrepancy management tools
+## Recent Updates
+
+- **September 21, 2023**: Simpli.fi named BluHorn among its acquisitions in media buying and software management, alongside CoreMedia Systems, Advantage Software and Bidtellect ([PR Newswire](https://www.prnewswire.com/news-releases/simplifi-recognized-as-finalist-for-2023-digiday-awards-301934535.html)).
+- **November 2026**: bluhorn.com no longer loads. Simpli.fi markets media planning software at simpli.fi/software/media-planning. See also [Advantage (now Simpli.fi)](/advantage).
+
+## Sources
+
+- Simpli.fi media planning software: https://simpli.fi/software/media-planning (accessed Nov 2026)
+- Simpli.fi via PR Newswire, "Simpli.fi Recognized as Finalist for 2023 Digiday Awards" (September 21, 2023): https://www.prnewswire.com/news-releases/simplifi-recognized-as-finalist-for-2023-digiday-awards-301934535.html (accessed Nov 2026)
+- Simpli.fi TV, Wes Benwick episode: https://simpli.fi/simplifi-tv/wes-benwick-simpli-fi-tv (accessed Nov 2026)
+- Teamwork.com, "8 Media Planning Tools Every Agency Needs" (updated November 17, 2026): https://www.teamwork.com/blog/media-planning-tools/ (accessed Nov 2026)
+- https://www.bluhorn.com/ (did not load, Nov 2026)
 
 ## Explore More Media Planning Tools
 
@@ -200,4 +150,4 @@ No representative user quotes are available from verified review platforms. User
 - **[Best Media Planning Tools for 2026](/blog/best-media-planning-tools-2026)** — From our blog
 
 
-[Visit BluHorn →](https://www.bluhorn.com/)
+[Visit Simpli.fi Media Planning →](https://simpli.fi/software/media-planning)

@@ -1,8 +1,8 @@
 ---
 id: mediaplan
 title: MediaPlan
-seoTitle: "MediaPlan Review 2026: Agentic Media Planning, Pricing & Local Mode"
-h1: "MediaPlan Review 2026: Agentic Media Planning, Pricing & Local Mode"
+seoTitle: "MediaPlan Review: Agentic Media Planning, Pricing & Local Mode"
+h1: "MediaPlan Review: Agentic Media Planning, Pricing & Local Mode"
 description: "MediaPlan is an AI media planning workspace from Montreal: an agent drafts plans, decks and RFPs. Free plan, Pro at $49 CAD/mo, and a free bring-your-own-key Local Mode."
 tags:
   - media-planning
@@ -29,6 +29,23 @@ functionality:
   - Excel & PowerPoint Export
 pricing: Freemium
 category: AI Media Planning Workspace
+atAGlance:
+  price: "Free plan (10 AI messages/day); Pro $49 CAD/month; Local Mode free with your own Anthropic API key (mediaplan.ca, Nov 2026)"
+  bestFor: "Individual planners and small agencies that want a fast first draft of a plan and client deck from a brief."
+  strengths:
+    - "Budgets and projections computed in code, so totals reconcile"
+    - "Decks export to .pptx with speaker notes"
+    - "Local Mode edits your own Excel files with your own API key"
+    - "Vendor discovery and RFPs across North America and Europe"
+  drawbacks:
+    - "No buying, trafficking or invoice reconciliation"
+    - "No published team or enterprise tier"
+    - "Local Mode needs Chrome or Edge and an Anthropic API key"
+  alternatives:
+    - "adlib-planner"
+    - "mediaplanhq"
+    - "bionic"
+lastChecked: 2026-11-30
 ---
 
 **MediaPlan is an AI workspace where an agent called Atlas turns a one-line brief into a channel plan with budgets and benchmarks, then edits it by chat and builds the client deck around it.**
@@ -53,7 +70,7 @@ MediaPlan makes a specific point of the numbers adding up. Channel lines are re-
 
 ### Benchmark checks
 
-Plan lines are checked against curated CPM, CPC and ROAS ranges, with a one-click benchmark check on any line.
+Plan lines are checked against curated CPM, CPC and ROAS ranges, which MediaPlan calls live benchmarks, with a one-click benchmark check on any line.
 
 ### Strategy decks
 
@@ -101,7 +118,7 @@ It is a weaker fit for enterprise agencies that need buying, trafficking, approv
 
 ### MediaPlan vs MediaPlanHQ
 
-[MediaPlanHQ](/mediaplanhq) is a planning and operations platform: flowcharts, budget tracking, invoice reconciliation and client requests, from $39 per user per month. MediaPlan is agent-first and stops at the plan and the deck. Choose MediaPlanHQ for running campaigns' budgets and paperwork; choose MediaPlan for drafting plans and presentations quickly.
+[MediaPlanHQ](/mediaplanhq) is a planning and operations platform: plans, insertion orders, creative deliveries, invoice validation and client requests, from $39 per user per month billed annually with a three-user minimum. MediaPlan is agent-first and stops at the plan and the deck. Choose MediaPlanHQ for running campaigns' budgets and paperwork; choose MediaPlan for drafting plans and presentations quickly.
 
 ### MediaPlan vs Adlib Planner
 
@@ -140,6 +157,10 @@ Yes. Plans export to Excel with numeric cells and a TOTAL row, and decks export 
 ### Is MediaPlan only for Canada?
 
 No. Pricing is in Canadian dollars and audience data includes Statistics Canada, but vendor discovery also covers the US, UK, Germany, France and other markets, and audience profiles use US Census data too.
+
+## Sources
+
+- https://mediaplan.ca/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

@@ -1,9 +1,9 @@
 ---
 id: briefbid
 title: BriefBid
-seoTitle: "BriefBid Pricing 2026: Free RFP Marketplace for Buyers"
-h1: "BriefBid Pricing 2026: Free RFP Marketplace for Buyers"
-description: "BriefBid is 100% free for agencies and brands — access 700+ vetted media vendors and submit RFPs at no cost. Vendors pay on successful placements only."
+seoTitle: "BriefBid: Free Media RFP Marketplace for Agencies and Brands"
+h1: "BriefBid: Free Media RFP Marketplace for Agencies and Brands"
+description: "BriefBid is a Toronto-based media RFP marketplace and flowchart tool, free for agencies and brands. Vendors pay a commission when an I/O is signed."
 tags:
   - media-planning
   - media-buying
@@ -32,136 +32,116 @@ functionality:
   - Multi-Channel Media Procurement
 pricing: Freemium
 category: Media Marketplace Platform
+atAGlance:
+  price: "Free for agencies and brands; vendors pay BriefBid a commission when an I/O is signed through the platform (BriefBid website, Nov 2026)"
+  bestFor: "Planners looking for niche or unfamiliar media vendors who want to send one brief and compare proposals side by side."
+  strengths:
+    - "Free for buyers, with no subscription"
+    - "Says it has over 700 media vendor relationships"
+    - "RFP Wizard sends briefs to matched vendors and lines proposals up for comparison"
+    - "Includes shareable media flowcharts"
+  drawbacks:
+    - "Little sign of recent development: the blog stops in 2021 and the site footer reads 2018–2024"
+    - "Commission-funded, so the vendor pool is shaped by who joins the marketplace"
+    - "No public reviews on major software review sites were found"
+  alternatives:
+    - "bionic"
+    - "mediaplanhq"
+    - "camphouse"
+lastChecked: 2026-11-30
 ---
 
-**The largest open marketplace for discovering and connecting with specialized media vendors across all advertising channels**
+**BriefBid is a digital media marketplace where agencies and brands submit a media brief and receive proposals from publishers and media sellers, plus simple media flowchart and vendor management tools.**
 
-BriefBid automates vendor discovery and RFP processes, connecting advertisers with 700+ vetted media partners across digital, OOH, DOOH, mobile, audio, and native channels. Used by agencies including Publicis, The Media Kitchen, and Direct Agents, the platform is free for agencies and brands — vendors pay a commission only on successful placements.
+BriefBid is based in Toronto, Ontario, and launched its first platform in 2018 ([Marketing Dive press release](https://www.marketingdive.com/press-release/20210503-briefbid-launches-a-free-tool-that-connects-marketers-to-niche-publishers)). It is free for agencies and brands. When a buyer signs an insertion order with a vendor discovered through BriefBid, the vendor pays BriefBid a commission, which BriefBid says does not raise the price the buyer pays ([BriefBid](https://briefbid.com/)).
+
+**Status note (Nov 2026):** briefbid.com and the BriefBid login are online, but we found no dated product news after 2021. The site's blog was last updated in December 2021, its About page timeline ends in 2021, and the footer reads "© 2018 – 2024". Buyers should confirm the vendor network is still active before relying on it.
 
 ## Key Features
 
-### Intelligent Vendor Discovery
-- Access to 700+ vetted media vendor relationships
-- Algorithmic matching of campaign requirements to vendor capabilities
-- Specialized publishers across healthcare, real estate, automotive, travel, ecommerce, B2B, and finance verticals
-- Objective vendor evaluation relative to client needs
+### Vendor Discovery
+- BriefBid says it has over 700 media vendor relationships
+- A proprietary algorithm matches an RFP to vendors whose capabilities fit it
+- Niche publishers across verticals such as healthcare, real estate, auto, travel, ecommerce, B2B and finance
+- Publishers are vetted before being connected with buyers, according to BriefBid's 2021 launch release
 
-### Automated RFP Process
-- RFP Wizard for streamlined campaign brief creation
-- Automated proposal distribution to qualified vendors
-- Side-by-side proposal comparison in a unified dashboard
-- Centralized vendor communication and management
+### RFP Process
+- RFP Wizard captures channel type, audience, geographies and timing
+- The RFP is sent to matched vendors, who respond with strategy, pricing and projected KPIs
+- Proposals appear side by side in a Media Planning Dashboard
+- Vendor communication is centralised in the platform
 
 ### Media Planning Tools
-- Fully customizable media flowcharts and visualizations
-- Holistic media spend forecasting and results projection
-- Multi-channel campaign planning across all advertising formats
-- Shareable access links for client and team collaboration
-
-### Global Multi-Channel Coverage
-- DOOH, OOH, mobile, digital display, video, audio, and native advertising
-- International vendor coverage for global campaign execution
-- Niche publisher access for specialized targeting requirements
-- Premium inventory relationships across all major markets
-
-## Business Impact
-
-- **Time Savings**: Streamlined vendor research and RFP processes replace weeks of manual outreach
-- **Vendor Discovery**: Access to specialized vendors beyond typical agency relationships
-- **Cost Efficiency**: Free platform eliminates vendor management overhead
-- **Process Improvement**: Consolidates 30+ spreadsheets into a single workflow
+- Customisable, interactive media flowcharts broken down by vendor, campaign and channel
+- Shareable access links for clients and teammates
+- A single view of prices and capabilities across new and existing vendors
 
 ## Pricing
 
-BriefBid operates on a freemium, commission-based model:
-
-- **Free for Agencies and Brands**: No cost to create an account, browse vendors, submit RFPs, or compare proposals
-- **Vendor Commission**: Publishers and media vendors pay a commission on deals closed through the platform — this cost is not passed to buyers
-- **No Hidden Fees**: Buyers face no additional charges beyond their media spend
-
-## Enterprise Features
-
-### Agency-Optimized Workflow
-- Multi-client campaign management
-- Team collaboration tools augmenting existing processes
-- Centralized vendor communication and tracking
-- Campaign proposal consolidation and comparison
-
-### Platform Integration
-- IAB member verification and industry compliance
-- Integration with existing agency workflows and systems
-- Custom vendor list management and relationship tracking
-- Seamless insertion order facilitation
-
-### Quality and Compliance
-- Verified IAB membership ensuring industry standards
-- Vendor capability verification and performance tracking
-- Brand safety and quality control measures
-- Transparent pricing and commission structure
+- **Agencies and brands:** Free. No subscription or platform fee is listed.
+- **Vendors:** BriefBid earns a commission, paid by the vendor, when an I/O is signed through the platform. Rates are not published.
 
 ## Perfect For
 
-- **Media Agencies**: Streamline vendor research and procurement across international markets and specialized channels
-- **Media Planners**: Discover new vendor relationships and automate RFP processes for more efficient campaign development
-- **Media Buyers**: Access specialized inventory and niche publishers beyond traditional agency relationships
-- **Marketing Directors**: Gain objective vendor evaluation tools and eliminate manual procurement workflows
-- **Brand Advertisers**: Connect directly with specialized media vendors for targeted campaign execution
+- **Media Agencies**: Finding vendors in channels or countries the team does not usually buy
+- **Media Planners**: Sending one brief to several specialist vendors and comparing responses
+- **Media Buyers**: Discovering niche publishers beyond existing relationships
+- **Brand Advertisers**: Small in-house teams without an established vendor list
 
 ## Frequently Asked Questions
 
 **Is BriefBid free?**
-Yes — BriefBid is completely free for agencies and brands. There are no setup fees, subscription costs, or platform charges for buyers. Vendors pay a commission on placements made through the platform, but that cost is not passed on to advertisers.
+Yes, for agencies and brands. BriefBid is funded by a commission that vendors pay when an I/O is signed through the platform.
 
 **How much does BriefBid cost for media vendors?**
-Vendors pay a commission only on deals successfully closed through the platform. The commission structure is transparent and does not inflate media costs for buyers. Specific rates are discussed during vendor onboarding.
+BriefBid does not publish its commission rates. Vendors can apply to join the vendor list on its website.
 
-**How does BriefBid compare to Bionic?**
-[Bionic](/bionic) is a media planning and flowchart tool focused on campaign management and trafficking workflows, while BriefBid is a vendor discovery and RFP marketplace. Many agencies use both: BriefBid to find and vet vendors, and a planning tool to manage the resulting buys. See our [Bionic listing](/bionic) for a full comparison.
-
-**How does BriefBid compare to Mediaocean?**
-[Mediaocean](/mediaocean) is a comprehensive media management platform covering buying, billing, and reconciliation. BriefBid focuses specifically on the vendor discovery and RFP stage. For agencies that already have a buying system in place, BriefBid adds a front-end procurement layer without replacing existing infrastructure.
+**Is BriefBid a DSP?**
+No. BriefBid describes itself as a marketplace for vendor discovery, media planning and vendor management, not a media vendor or demand-side platform.
 
 **How many vendors are in the BriefBid network?**
-BriefBid maintains relationships with 700+ vetted media vendors spanning digital display, video, OOH, DOOH, audio, mobile, and native channels, including niche and vertical-specific publishers.
+BriefBid's website says it has over 700 media vendor relationships. We could not find an independent or recently dated figure.
 
-**Does BriefBid support international campaigns?**
-Yes. BriefBid provides international vendor coverage, making it suitable for global and multi-market campaign planning.
+**How does BriefBid compare to Bionic?**
+[Bionic](/bionic) is a media planning and flowchart tool focused on campaign management and trafficking workflows, while BriefBid is a vendor discovery and RFP marketplace. Teams can use both: BriefBid to find and vet vendors, and a planning tool to manage the resulting buys. See our [Bionic listing](/bionic) for a full comparison.
 
-**What channels does BriefBid support?**
-BriefBid covers DOOH, OOH, mobile, digital display, video, audio, and native advertising across both domestic and international markets.
+**Is BriefBid still active?**
+The website and login are online, but its most recent published content we found dates from 2021. Contact the company before planning around it.
 
 ## User Reviews & Social Proof
 
-No public reviews are listed on G2 or Capterra for BriefBid. Feedback cited on the platform itself comes from agency practitioners:
+We found no public reviews for BriefBid on major software review sites. BriefBid's homepage quotes practitioners from agencies including Publicis Media, The Media Kitchen, Direct Agents and Espace M:
 
-- *"It's so tough to cut through the noise when looking for media vendors... BriefBid has brought our team an objective way to evaluate the media marketplace."* — Publicis Media
-- *"BriefBid has saved our team time by streamlining research for DOOH, OOH and Mobile vendors."* — The Media Kitchen
-- *"BriefBid does the heavy lifting by consolidating media proposals."* — Direct Agents
+- *"BriefBid has brought our team an objective way to evaluate the media marketplace"* — Manzeb Fatima, Publicis Media (on BriefBid's website)
+- *"BriefBid does the heavy lifting by consolidating media proposals and centralizing vendor communication."* — Emily Lee, Direct Agents (on BriefBid's website)
 
 ## BriefBid vs Alternatives
 
 ### BriefBid vs Bionic
-[Bionic](/bionic) is a media planning platform with flowchart, RFP, and trafficking features built for campaign management workflows. BriefBid is specifically a vendor discovery marketplace. Bionic requires a subscription; BriefBid is free for buyers. Teams that need vendor discovery alongside full campaign management often use BriefBid for the procurement stage and a dedicated planning tool for execution.
+[Bionic](/bionic) is a media planning platform with flowchart, RFP, and trafficking features built for campaign management workflows. BriefBid is specifically a vendor discovery marketplace. Bionic requires a subscription; BriefBid is free for buyers. Teams that need vendor discovery alongside full campaign management can use BriefBid for the procurement stage and a dedicated planning tool for execution.
 
 ### BriefBid vs Mediaocean
 [Mediaocean](/mediaocean) is an enterprise media management system covering planning, buying, billing, and reconciliation. BriefBid sits upstream in the workflow, helping planners identify and evaluate vendors before a buy is made. The two tools are largely complementary rather than competitive.
 
 ### BriefBid vs Camphouse
-[Camphouse](/camphouse) offers media planning, campaign tracking, and reporting functionality in a subscription platform. BriefBid focuses exclusively on the RFP and vendor discovery process. Teams that already have a planning tool may add BriefBid for vendor sourcing without replacing existing workflows.
+[Camphouse](/camphouse) offers media planning, campaign tracking, and reporting functionality in a subscription platform. BriefBid focuses on the RFP and vendor discovery process. Teams that already have a planning tool may add BriefBid for vendor sourcing without replacing existing workflows.
 
 ### BriefBid vs The Trade Desk
-[The Trade Desk](/the-trade-desk) is a programmatic DSP for automated media buying across open-internet inventory. BriefBid is a marketplace for direct-response RFPs covering both digital and traditional (OOH, DOOH, audio) channels. They serve different procurement models: automated bidding vs. direct vendor proposals.
+[The Trade Desk](/the-trade-desk) is a programmatic DSP for automated media buying across open-internet inventory. BriefBid is a marketplace for direct RFPs to publishers and vendors. They serve different procurement models: automated bidding vs. direct vendor proposals.
 
-### BriefBid vs Quantcast
-Quantcast is an audience intelligence and programmatic platform. BriefBid is a vendor discovery and RFP tool. There is limited overlap — Quantcast is best for programmatic activation, while BriefBid handles direct and specialty vendor procurement.
+## Recent Updates
 
-## Recent Updates (2025–2026)
+No dated BriefBid product announcements from 2025 or 2026 were found.
 
-- **Ongoing 2025**: Platform continues to expand its vendor network with new DOOH and audio partners, reflecting industry growth in those channels.
-- **2025**: Continued focus on niche vertical publishers across healthcare, automotive, and finance, responding to increased demand for specialized targeting.
-- **2025–2026**: Enhanced collaboration features allow agencies to share vendor evaluations and proposal comparisons directly with clients through the platform dashboard.
+- **2021-05-04:** Launched a free discovery tool connecting media buyers with pre-vetted niche publishers; BriefBid said it had added channels such as connected TV, digital audio and digital out-of-home in 2019. ([source](https://www.marketingdive.com/press-release/20210503-briefbid-launches-a-free-tool-that-connects-marketers-to-niche-publishers))
 
-*No major product announcements or funding events were reported for BriefBid in 2025–2026.*
+## Sources
+
+- BriefBid homepage: https://briefbid.com/ (accessed Nov 2026)
+- BriefBid About page: https://briefbid.com/about/ (accessed Nov 2026)
+- BriefBid media planning software page: https://briefbid.com/media-planning-software/ (accessed Nov 2026)
+- BriefBid Media Insights blog: https://briefbid.com/media-insights/ (accessed Nov 2026)
+- Marketing Dive, BriefBid press release (May 2021): https://www.marketingdive.com/press-release/20210503-briefbid-launches-a-free-tool-that-connects-marketers-to-niche-publishers (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

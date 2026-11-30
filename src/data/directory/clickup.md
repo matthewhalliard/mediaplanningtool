@@ -1,9 +1,9 @@
 ---
 id: clickup
 title: ClickUp
-seoTitle: "ClickUp: Pricing, Reviews & Features 2026"
-h1: "ClickUp: Pricing, Reviews & Features 2026"
-description: All-in-one work management platform with project management, AI automation, and collaboration. Trusted by 10M+ users. Free plan; paid from $7/user/month.
+seoTitle: "ClickUp for Marketing and Media Teams: Pricing, Features and Alternatives"
+h1: "ClickUp for Marketing and Media Teams: Pricing, Features and Alternatives"
+description: "ClickUp is a work management platform with tasks, docs, chat and the Brain AI assistant. Free plan; paid plans from $9 per user per month billed yearly."
 tags:
   - media-planning
   - budget-planning
@@ -29,154 +29,111 @@ functionality:
   - Team Collaboration
   - Workflow Automation
   - Media Planning Templates
-  - Budget Tracking
   - AI-Powered Productivity
 pricing: Freemium
 category: All-in-One Productivity Platform
+atAGlance:
+  price: "Free Forever plan; Core $9, Business $17 and Max $100 per user/month billed yearly; Enterprise by quote (ClickUp pricing page, Nov 2026)"
+  bestFor: "Marketing and media teams that want one workspace for campaign tasks, docs, chat and approvals rather than a dedicated media planning system."
+  strengths:
+    - "Free plan with unlimited members and unlimited tasks"
+    - "Tasks, docs, chat, dashboards and automations in one product"
+    - "Brain AI assistant and agents included in paid plans, with pooled AI credits"
+    - "Enterprise tier lists SSO, SCIM, SAML and HIPAA support with a BAA"
+  drawbacks:
+    - "No media-specific functions such as reach and frequency, ratings data or buy reconciliation"
+    - "Pricing has changed several times; AI usage is metered by credits that vary by plan"
+    - "Highly configurable, so setting up a clean campaign workflow takes time"
+  alternatives:
+    - "camphouse"
+    - "screendragon"
+    - "bionic"
+    - "mediaplanhq"
+lastChecked: 2026-11-30
 ---
 
-**The everything app for work — one platform replacing multiple tools and saving teams a day every week**
+**ClickUp is a general work management platform that combines tasks, docs, chat, dashboards, automations and an AI assistant (Brain) in one workspace.**
 
-ClickUp transforms how marketing and media teams work by combining tasks, docs, chat, goals, and automation in one comprehensive platform. Trusted by more than 10 million users — including Sephora, T-Mobile, and leading marketing agencies — ClickUp eliminates app-switching and provides the flexibility to manage everything from campaign planning to media budgets in a single workspace. In 2025, ClickUp surpassed $300M ARR and was named to the Forbes Cloud 100 for the fourth consecutive year.
+Marketing and media teams use ClickUp to run campaign timelines, content calendars, approvals and cross-team coordination. It is not a media planning tool: it has no ratings data, reach and frequency modeling or buy reconciliation, so media teams typically pair it with a dedicated planning or buying system. In November 2025 it reported more than $300 million in annual recurring revenue ([TechCrunch](https://techcrunch.com/2025/11/04/clickup-adds-new-ai-assistant-to-better-compete-with-slack-and-notion)), and in June 2026 it said it had more than 20 million users ([ClickUp press release via FinanzNachrichten](https://www.finanznachrichten.de/nachrichten-2026-06/68839631-clickup-launches-brain2-your-company-s-ai-004.htm)).
 
 ## Key Features
 
-### 📋 **Comprehensive Project Management**
-- Tasks, subtasks, and custom workflows for campaign management
-- 15+ view options including Gantt charts, Kanban boards, and calendar views
-- Campaign timeline management with dependencies and milestones
-- Resource allocation and workload management for team optimization
+### Project and Campaign Management
+- Tasks, subtasks, custom fields and custom task types for campaign work
+- Kanban boards, calendar view, Gantt charts and sprint management
+- Forms for intake requests such as briefs or creative asks
+- Goals, time tracking and timesheets on paid plans
 
-### 🤖 **AI-Powered Productivity (ClickUp Brain)**
-- ClickUp Brain for AI writing, summarization, and task creation
-- Autopilot Agents for automated workflow management (launched 2025)
-- Super Agents that proactively surface insights and take action
-- AI Notetaker for automatic meeting transcription and action items
-- Connected Search across all apps, documents, and tasks
+### AI (ClickUp Brain)
+- Brain2, a rebuilt AI platform launched in June 2026, uses workspace context (tasks, docs, chats) and routes between Claude, GPT and Gemini models
+- Brain can generate artifacts such as slide decks, dashboards and data analysis from a prompt
+- AI Notetaker for meetings and SyncUp video and audio calls
+- Super Agents and Autopilot Agents that carry out multi-step work; agent and AI usage is metered by pooled credits per plan
 
-### 🤝 **Built-In Collaboration Tools**
-- Real-time chat connected to tasks and projects
+### Collaboration
+- Chat channels connected to tasks and docs
 - Collaborative docs with live editing
-- Assign comments for contextual feedback and approvals
-- ClickUp Clips for asynchronous video communication
-- Shared team dashboards for campaign performance monitoring
+- Dashboards for team and campaign status
+- Guest access with permissions for clients or vendors (guest seat counts vary by plan)
 
-### 🎯 **Media Planning Capabilities**
-- Custom fields for budget tracking and media spend management
-- Campaign planning templates designed for marketing teams
-- Goal tracking with OKR planning and performance measurement
-- Integration with media platforms via 1,000+ third-party connections
-
-## Business Impact
-
-- **35% productivity increase** through unified workflow management
-- **Save a day per week** by eliminating app-switching between tools
-- **40% reduction** in time spent on administrative tasks
-- **Replaces 40+ apps** — including separate project management, communication, and documentation tools
-- **$300M+ ARR** reached in 2025, reflecting broad enterprise adoption
+### Fit for Media Work
+- Custom fields can track budgets, flight dates and channels at a task level
+- Templates and automations help standardise briefs, approvals and launch checklists
+- Integrations with tools such as Google Drive, Slack and Microsoft Teams
+- No native media data: plans, ratings, delivery and invoices live in other systems
 
 ## Enterprise Features
 
-### 🏢 **Team & Campaign Management**
-- Unlimited teams and multi-client workspace management
-- Advanced permissions and approval workflows for campaign assets
-- Custom roles and access controls for agency environments
-- White labeling options for client-facing presentations
+- SSO, SCIM and SAML on Enterprise
+- HIPAA support with a Business Associate Agreement on Enterprise
+- White labeling on Enterprise
+- Advanced permissions options on Enterprise
+- Billing is per Workspace, so each Workspace needs its own upgrade
 
-### 🔗 **Integrations & Automations**
-- 1,000+ integrations including Slack, Zoom, Google Workspace, and Microsoft Teams
-- Native time tracking and budget management capabilities
-- Custom automations for campaign workflows and notifications
-- API access for custom integrations and data connections
-- Acquired Qatalog (November 2025) for enhanced AI knowledge management
-- Acquired Codegen (December 2025) for expanded AI agent and developer tools
+## ClickUp Pricing
 
-### 🛡️ **Security & Compliance**
-- Enterprise-grade security with SSO and SCIM provisioning
-- HIPAA compliance options for regulated industries
-- Advanced audit trails and data residency options
-- 99.9% uptime SLA with enterprise support tiers
+Prices below are from ClickUp's pricing page in November 2026 and are per user per month billed yearly. ClickUp also shows higher "regular" prices ($12, $25 and $120) and says yearly billing saves up to 33%.
 
-## Getting Started
+| Plan | Price (billed yearly) | Pooled AI credits per user per month |
+|------|------|------|
+| **Free Forever** | $0 | Trial |
+| **Core** | $9 | 1K |
+| **Business** | $17 | 1.5K |
+| **Enterprise** | Custom | 3K |
+| **Max** | $100 | 10K |
 
-### 📋 **Immediate Setup**
-- **Minutes to Start**: Set up workspaces instantly with pre-built templates
-- **Marketing Templates**: Access campaign planning, content calendars, and media planning templates
-- **Team Onboarding**: Invite unlimited team members on the Free Forever plan
-- **Customization**: Configure views, workflows, and automations for media planning needs
+- Extra AI credits are sold at $10 per 10K credits on any paid plan.
+- The Free plan includes unlimited members, 60 MB of storage and limited features.
+- Max bundles the full AI feature set (including MCP connections and unlimited Notetaker) with Enterprise-grade controls.
 
-### 🎓 **Training & Support**
-- ClickUp University with comprehensive training programs
-- 24/7 live support available on all plans including free
-- Extensive documentation and video resource library
-- Community forum with marketing team best practices
-
-### 💰 **Pricing**
-- **Free Forever**: $0 — unlimited tasks, unlimited users, essential features for small teams
-- **Unlimited**: $7/user/month (billed annually) — unlimited storage, integrations, and advanced features
-- **Business**: $12/user/month (billed annually) — custom fields, advanced reporting, and automations
-- **Enterprise**: Custom pricing — white labeling, advanced security, dedicated support
-- **AI Add-Ons**: ClickUp Brain AI ($9/user/month); Everything AI ($28/user/month)
-- Billed annually saves up to 30% vs. monthly billing
+Plan names and prices change from time to time, so confirm current terms before buying.
 
 ## Perfect For
 
-- **Marketing Teams**: Manage campaigns, content calendars, and cross-channel coordination with purpose-built marketing workflow templates
-- **Media Planners**: Track budgets, timelines, and deliverables while coordinating with internal teams and external vendors
-- **Agencies**: Manage multiple client campaigns with custom permissions, advanced project tracking, and white-label presentation options
-- **Marketing Directors**: Gain visibility into team performance, campaign progress, and resource allocation across all marketing initiatives
-- **In-House Teams**: Coordinate between marketing, creative, and media teams with unified workflows and communication tools
-
-## Why Choose ClickUp?
-
-✅ **Replace Multiple Tools**: Eliminate separate project management, communication, and documentation subscriptions  
-✅ **Generous Free Plan**: Unlimited tasks and users on the Free Forever plan — rare among work management tools  
-✅ **AI-Powered**: ClickUp Brain, Autopilot Agents, and Super Agents automate repetitive campaign workflow tasks  
-✅ **Proven Scale**: 10M+ users, $300M+ ARR, Forbes Cloud 100 four consecutive years  
-✅ **Continuous Innovation**: Acquired Qatalog and Codegen in late 2025; released ClickUp 4.0  
+- **Marketing Teams**: Campaign calendars, content workflows and cross-channel coordination
+- **Media Planners**: Tracking deliverables, deadlines and approvals around a plan built in another tool
+- **Agencies**: Managing client work with guest access and permissions
+- **Marketing Directors**: Dashboards showing workload and campaign progress
+- **In-House Teams**: Coordinating marketing, creative and media in one workspace
 
 ## Frequently Asked Questions
 
 **Is ClickUp free?**
-Yes. ClickUp offers a Free Forever plan with unlimited tasks, unlimited users, and essential features. Paid plans start at $7/user/month (billed annually) for the Unlimited tier.
+Yes. The Free Forever plan allows unlimited members and unlimited tasks with limited storage and features. Paid plans start at $9 per user per month billed yearly (Core).
 
 **How much does ClickUp cost for teams?**
-ClickUp's Unlimited plan is $7/user/month billed annually. The Business plan is $12/user/month. Enterprise pricing is custom. AI add-ons (ClickUp Brain) are $9/user/month on top of base plan pricing.
+As of November 2026, Core is $9, Business is $17 and Max is $100 per user per month billed yearly. Enterprise is priced by quote. Additional AI credits cost $10 per 10K credits.
 
 **Is ClickUp good for media planning?**
 ClickUp is a general-purpose work management tool that can be adapted for media planning workflows using custom fields, templates, and automations. It works well for campaign project management and coordination but lacks the media-specific features — such as reach/frequency analysis, platform integrations, and media buy reconciliation — found in dedicated media planning tools like [Halliard](/halliard) or [Bionic](/bionic).
 
-**How does ClickUp compare to Monday.com?**
-Both ClickUp and Monday.com are all-in-one work management platforms. ClickUp generally offers more granular customization, a more feature-rich free tier, and stronger AI capabilities. Monday.com is often preferred for simpler, more visual project tracking. G2 rates ClickUp at 4.7/5 based on over 11,000 reviews.
-
-**How does ClickUp compare to Asana?**
-ClickUp and Asana are direct competitors. ClickUp has a stronger free plan, more built-in features (docs, chat, time tracking), and more aggressive AI development. Asana is often seen as cleaner and easier to configure for enterprise workflow governance.
-
 **What AI features does ClickUp offer?**
-ClickUp offers ClickUp Brain for writing, summarization, and task creation; Autopilot Agents for workflow automation; Super Agents for proactive insight surfacing; and AI Notetaker for meeting transcription. Advanced AI requires the Brain add-on ($9/user/month) or the Everything AI tier.
+ClickUp Brain (relaunched as Brain2 in June 2026) answers questions using workspace context, drafts content, creates artifacts such as slides and dashboards, and can route requests to Claude, GPT or Gemini models. Paid plans include pooled AI credits; Max has the highest allowance.
 
 **Can ClickUp replace a dedicated media planning tool?**
 For basic campaign coordination and project tracking, yes. For media-specific workflows — platform data integrations, reach/frequency modeling, buy approvals, and post-buy analysis — a purpose-built tool like [Halliard](/halliard) or [Basis](/basis) is a better fit.
 
-## User Reviews & Social Proof
-
-ClickUp holds a **4.7/5 rating on G2** from **11,179 verified reviews** — one of the highest review volumes of any work management platform.
-
-> "Native Google & QBO Integration with Powerful Automations" — Heidi B. (G2)
-
-> "My #1 Software out of the 400 plus I use" — Michael M. (G2)
-
-> "All-in-One, Flexible Workspace That Keeps Our Team Organized" — Kirsti H. (G2)
-
-ClickUp was named to the **Forbes Cloud 100** for the fourth consecutive year in September 2025, and surpassed **$300M ARR** in 2025.
-
 ## ClickUp vs Alternatives
-
-### ClickUp vs Monday.com
-Monday.com is ClickUp's closest direct competitor in the work management space. ClickUp offers more built-in features, a more generous free tier, and more advanced AI tools. Monday.com is favored by teams who prioritize visual simplicity and faster initial setup. For media teams, neither replaces a purpose-built media planning tool for complex campaign management.
-
-### ClickUp vs Asana
-Asana is the enterprise go-to for structured workflow governance. ClickUp competes with more features per price tier and stronger AI development. Asana's interface is generally seen as cleaner; ClickUp's is more customizable but can require more configuration time.
 
 ### ClickUp vs Halliard
 [Halliard](/halliard) is purpose-built for media teams — with channel integrations, reach/frequency analysis, buy approvals, and performance benchmarking built in. ClickUp covers the project management and coordination layer well, but media-specific workflows require workarounds. Teams often use ClickUp for general marketing operations and Halliard for media planning specifically.
@@ -184,14 +141,26 @@ Asana is the enterprise go-to for structured workflow governance. ClickUp compet
 ### ClickUp vs Camphouse
 [Camphouse](/camphouse) is a dedicated media planning platform for global marketing teams. ClickUp can be adapted for similar coordination purposes but lacks media-specific data features. For teams whose primary challenge is campaign project management rather than media-specific planning, ClickUp may be sufficient.
 
+### ClickUp vs Screendragon
+[Screendragon](/screendragon) is a work management platform aimed specifically at marketing and agency operations. ClickUp is broader and cheaper to start with; Screendragon is more focused on marketing workflow governance.
+
 ## Recent Updates (2025–2026)
 
-- **December 2025**: Acquired Codegen, an AI coding and developer tools company, to accelerate AI agent capabilities
-- **November 2025**: Acquired Qatalog (formerly $25.4M funded) to enhance AI knowledge management and enterprise search
-- **September 2025**: Named to Forbes Cloud 100 for the fourth consecutive year; surpassed $300M ARR
-- **2025**: Launched ClickUp 4.0 with major UX and performance improvements
-- **2025**: Released Super Agents and Autopilot Agents — proactive AI that takes action across workspaces
-- **2025**: Launched ClickUp 4.0 alongside new AI-powered features including advanced summarization and automated task creation
+- **2026-11-19:** Launched Live Artifacts, personal software built in ClickUp that reads ClickUp data and can make approved changes. ([source](https://clickup.com/learn/topic/project-management/tools/clickup/news/))
+- **2026-09-04:** Super Agents can install and run Skills, with a rebuilt permission model. ([source](https://clickup.com/learn/topic/project-management/tools/clickup/news/))
+- **2026-06-23:** Launched Brain2, a rebuilt AI platform with company context, model routing across Claude, GPT and Gemini, and artifact creation; ClickUp cited more than 20 million users. ([source](https://www.finanznachrichten.de/nachrichten-2026-06/68839631-clickup-launches-brain2-your-company-s-ai-004.htm))
+- **2025-12-23:** Acquired Codegen, an AI coding agent company, to support its Super Agents. ([source](https://clickup.com/blog/clickup-codegen-acquisition/))
+- **2025-11-12:** Acquired Qatalog, a London-based AI work hub with enterprise search; ClickUp cited $300M ARR. ([source](https://www.cityam.com/clickup-acquires-25-4m-funded-qatalog-to-accelerate-ai-convergence/))
+- **2025-11-04:** Released ClickUp 4.0, a redesign with an AI agent in chat channels, the Brain sidebar assistant, SyncUp calls with AI notetaking and a new calendar; ClickUp reported more than $300M ARR. ([source](https://techcrunch.com/2025/11/04/clickup-adds-new-ai-assistant-to-better-compete-with-slack-and-notion))
+
+## Sources
+
+- ClickUp pricing: https://clickup.com/pricing (accessed Nov 2026)
+- ClickUp updates and changelog: https://clickup.com/learn/topic/project-management/tools/clickup/news/ (accessed Nov 2026)
+- ClickUp blog, Codegen acquisition: https://clickup.com/blog/clickup-codegen-acquisition/ (accessed Nov 2026)
+- City AM, Qatalog acquisition: https://www.cityam.com/clickup-acquires-25-4m-funded-qatalog-to-accelerate-ai-convergence/ (accessed Nov 2026)
+- TechCrunch, ClickUp 4.0: https://techcrunch.com/2025/11/04/clickup-adds-new-ai-assistant-to-better-compete-with-slack-and-notion (accessed Nov 2026)
+- ClickUp Brain2 press release (FinanzNachrichten): https://www.finanznachrichten.de/nachrichten-2026-06/68839631-clickup-launches-brain2-your-company-s-ai-004.htm (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

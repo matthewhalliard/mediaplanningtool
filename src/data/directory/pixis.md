@@ -1,9 +1,9 @@
 ---
 id: pixis
 title: Pixis
-seoTitle: "Pixis AI Review 2026: Pricing, Products, Features & Alternatives"
-h1: "Pixis AI Review 2026: Pricing, Products, Features & Alternatives"
-description: "Pixis is a codeless AI infrastructure for marketing. Review of Pixis Advance, Prism, Adroom & Edge — pricing from $200/mo, free trial, vs Albert.ai & Adobe."
+seoTitle: "Pixis AI Review: Prism, Adroom & Visibility, Pricing and Alternatives"
+h1: "Pixis AI Review: Prism, Adroom & Visibility, Pricing and Alternatives"
+description: "Pixis is an AI advertising platform for consumer brands. Review of Prism (campaign optimization), Adroom (creative generation) and Visibility (AI search tracking), with current pricing and alternatives."
 tags:
   - media-planning
   - multi-channel
@@ -30,328 +30,211 @@ functionality:
   - Automated Budget & Bid Optimization
 pricing: Subscription
 category: AI Marketing Platform
+atAGlance:
+  price: "Prism and Adroom custom-priced; Visibility free plan, then $100 (Growth) and $400 (Premium) credit plans (Pixis pricing page, Nov 2026)"
+  bestFor: "Consumer brands and agencies running Meta and Google performance campaigns that want AI recommendations and creative generation on top of their ad accounts."
+  strengths:
+    - "Plain-English questions and recommendations on campaign performance in Prism"
+    - "Adroom generates image and video ads with creative fatigue and brand checks"
+    - "Visibility tracks brand mentions in ChatGPT, Gemini, Perplexity and Claude"
+    - "Selected for a dedicated Google partner program in March 2026"
+  drawbacks:
+    - "Prism and Adroom pricing is not published"
+    - "Product line has changed; earlier products such as Advance and Edge are no longer on the site"
+    - "Sits on top of ad platforms, so it adds a layer rather than replacing them"
+  alternatives:
+    - "akkio"
+    - "basis"
+    - "northbeam"
+lastChecked: 2026-11-30
 ---
 
-**Pixis is a codeless AI marketing platform that helps brands and agencies optimize campaigns, generate and evaluate creative, identify audiences, and automate performance decisions across paid media channels.**
+**Pixis is an AI advertising platform that helps consumer brands and agencies analyze and optimize campaigns, generate creative, and track how their brand appears in AI search.**
 
-Pixis was founded in 2018 and operates across India and the United States, with San Francisco and Bengaluru commonly associated with its global presence. The company has raised more than $200 million, including an $85 million Series C1 round led by Touring Capital in 2023, and positions itself as codeless AI infrastructure for growth marketing. Pixis says its platform is used by 200+ global brands, with public customer references including DHL, Carsome, Joe & The Juice, HDFC Bank, Betabrand, Vuori, and other consumer and enterprise advertisers. Pixis Prism holds a **4.6/5 rating on G2** from 14 public reviews.
+Pixis was founded in 2018 under the name Pyxis One. It raised a $100 million Series C led by SoftBank Vision Fund 2 in January 2022 and an $85 million Series C1 led by Touring Capital in September 2023, bringing total capital raised to $209 million, according to TechCrunch. At that time Pixis said it worked with more than 200 brands, including DHL, Joe & The Juice, Sears and Swiggy. Its website now describes Pixis as "a complete, AI-powered advertising solution helping consumer brands improve ad performance and streamline workflows."
 
-Pixis is not a single product. It is a product suite built around AI-powered marketing operations: Pixis Advance for campaign optimization, [Pixis Prism](/pixis-prism) for conversational marketing intelligence, Pixis Adroom for creative generation and optimization, Pixis Edge for audience targeting, and Pixis One AI as the underlying machine-learning infrastructure.
+Pixis is not a single product. Its current site lists three: [Pixis Prism](/pixis-prism) for campaign performance and optimization, Pixis Adroom for creative generation, and Pixis Visibility for tracking brand presence in AI search. Earlier products marketed under the names Pixis Advance and Pixis Edge no longer appear on the site.
 
 ## What is Pixis?
 
-Pixis is an AI marketing company focused on helping performance teams make faster campaign, creative, targeting, and budget decisions without building custom machine-learning systems. The company describes its approach as codeless AI: marketers connect data sources and ad platforms, then use Pixis products to analyze performance, recommend changes, generate assets, and optimize campaigns without writing code.
+Pixis is an AI marketing company focused on helping performance teams make faster campaign, creative, targeting, and budget decisions without building custom machine-learning systems. Pixis has described its approach as codeless AI: marketers connect ad platforms and data sources, then use Pixis products to analyze performance, get recommendations, and generate assets without writing code. Pixis says its platform is trained on more than 3 billion data points.
 
-In the media planning stack, Pixis sits between analytics, creative automation, and campaign optimization. It is not a DSP like [The Trade Desk](/the-trade-desk), and it is not a pure MMM tool like [Recast](/recast). It is closer to an AI operating layer for paid media teams that want campaign intelligence, creative refresh recommendations, automated budget and bid optimization, and audience discovery across channels such as Meta, Google, Shopify, and mobile measurement partners.
+In the media planning stack, Pixis sits between analytics, creative automation, and campaign optimization. It is not a DSP like [The Trade Desk](/the-trade-desk), and it is not an MMM tool like [Recast](/recast). It is closer to an AI layer for paid media teams that want campaign intelligence, creative refresh, and budget and bid recommendations on channels such as Meta and Google.
 
-The strongest fit is performance marketing teams with enough spend, creative volume, and channel complexity to justify AI automation. Pixis is less likely to be a fit for very small advertisers that only need basic campaign reporting or a single-channel ad account.
+The strongest fit is performance marketing teams with enough spend, creative volume, and channel complexity to justify AI automation. Pixis is less likely to be a fit for very small advertisers that only need basic campaign reporting.
 
 ## The Pixis Product Suite
 
-### Pixis Advance
-
-Pixis Advance is the campaign optimization product. It is designed to help ad teams improve media efficiency by adjusting budgets, bids, targeting, and messaging based on performance signals. The product focuses on cross-channel performance optimization, audience refinement, objective-led spend analysis, and real-time recommendations.
-
-For planners and buyers, Advance is most relevant after the media plan is live. Instead of waiting for manual weekly analysis, teams can use AI recommendations to identify inefficient spend, shift budget toward better-performing audiences or placements, and detect patterns across channels. The goal is not simply reporting; it is moving from insight to action faster.
-
-Core Advance workflows include:
-
-- Cross-channel budget and bid optimization
-- Real-time campaign monitoring
-- Audience segmentation and targeting refinement
-- Objective-led spend analysis against ROAS, CPA, installs, revenue, or other goals
-- Creative and copy recommendations based on performance
-- Cross-platform reporting for paid media teams
-
-Advance is a better fit for performance marketers than for traditional awareness-only planners. It needs measurable objectives and enough campaign data to optimize against.
-
 ### Pixis Prism
 
-[Pixis Prism](/pixis-prism) is Pixis' conversational AI marketing operating system. It connects to ad platforms and data sources, then lets marketers ask questions in plain English. Prism can summarize performance, identify creative fatigue, recommend bid and budget changes, and produce reports without forcing users to dig through multiple dashboards.
-
-Prism is the most accessible Pixis product because public pricing starts at $200 per month and a 14-day free trial is available. That makes it useful for teams evaluating Pixis before committing to a larger enterprise deployment. It is also the clearest product for agencies that need fast client reporting and daily campaign intelligence.
+[Pixis Prism](/pixis-prism) is Pixis' AI ad campaign manager. It connects to ad platforms and lets marketers ask questions in plain English, then returns answers, insights, and recommendations without forcing users to dig through dashboards. Prism monitors performance continuously, flags inefficiencies and creative fatigue, and can recommend or make budget and bid adjustments.
 
 Prism use cases include:
 
 - Asking natural-language questions about campaign performance
 - Finding wasted spend or inefficient budget allocation
 - Detecting creative fatigue before performance drops
-- Producing client-ready charts and summaries
-- Generating recommendations for bids, budgets, audiences, and creative
-- Connecting campaign insights to Slack, Google Sheets, Meta, Google, Shopify, and AppsFlyer workflows
+- Recommending or applying bid and budget changes
+- Aligning targeting with campaign goals across Meta and Google
+- Connecting to Shopify, HubSpot, Salesforce, Zoho and Pipedrive
 
-Prism does not replace ad platforms. It sits on top of them as an intelligence and action layer.
+Prism does not replace ad platforms. It sits on top of them as an intelligence and action layer. Pixis lists Prism pricing as custom.
 
 ### Pixis Adroom
 
-Pixis Adroom is the creative generation and optimization product. It is designed to help teams produce campaign-ready creative variations, refresh fatigued assets, and test new messaging faster. Pixis has publicly described generative creative capabilities that can generate photorealistic assets and videos through text prompts, with campaign context informing the output.
+Pixis Adroom is the creative generation product. Pixis says it lets marketers "generate videos, images, and ad copy" with generative AI, and pairs that with insights on which creatives drive results.
 
-Creative speed matters because performance media is increasingly limited by asset fatigue. A paid social campaign may have the right audience and budget, but performance can decline when the same creative is shown too often. Adroom addresses that problem by helping marketers produce more variants and align creative with campaign data.
+Creative speed matters because performance media is often limited by asset fatigue. A paid social campaign may have the right audience and budget, but performance can decline when the same creative is shown too often. Adroom addresses that problem by helping marketers produce more variants and check them against performance and brand signals.
 
 Adroom workflows include:
 
-- AI-generated creative concepts and variations
-- Creative refresh recommendations based on fatigue signals
-- Performance-led message and visual adaptation
-- Context-based copy or asset suggestions by audience and placement
-- Coordination between creative and media teams
-- Faster testing cycles for paid social and display campaigns
+- Image and video ad generation from ideas or prompts, including product shots and lifestyle creative
+- Creative Insights with heatmaps, fatigue detection, brand checks, and diagnostics
+- Brand kits and templates for consistency
+- AI editing: object removal, background removal, and resizing
+- Shared libraries, workspaces, and approval flows for teams
 
-Adroom competes more directly with creative automation and generative AI platforms than with media planning tools. Its advantage is tighter connection to performance data when used alongside Advance or Prism.
+Adroom competes more directly with creative automation and generative AI platforms than with media planning tools. Pixis lists Adroom pricing as custom, and its product page offers a free trial sign-up.
 
-### Pixis Edge
+### Pixis Visibility
 
-Pixis Edge is Pixis' audience targeting and audience intelligence layer. It is designed to help marketers identify, score, and reach audiences that are more likely to engage or convert. Edge fits the part of the workflow where teams need to translate campaign goals into targetable segments and continuously refine those segments based on live performance.
+Pixis Visibility tracks and improves how a brand appears in AI answers and Google search. It shows which prompts mention a brand, which competitors are cited instead, and how AI engines describe the brand. It tracks ChatGPT, Gemini, Perplexity and Claude, and adds keyword tracking, technical SEO checks, content briefs and drafts, WordPress publishing, scheduled reports, Slack integration and a Google Search Console connection.
 
-Audience targeting is difficult because platform interests, third-party segments, and lookalikes can be blunt instruments. Pixis' positioning is that AI can identify patterns in campaign and customer data, then recommend more efficient audience groupings without requiring marketers to build custom models.
-
-Edge use cases include:
-
-- AI-powered audience segmentation
-- Targeting recommendations based on performance data
-- Audience expansion for prospecting campaigns
-- Continuous refinement of audiences as campaign results change
-- Identification of high-propensity segments for acquisition or retargeting
-- Audience insights that inform creative and budget decisions
-
-Edge is most useful when the advertiser has enough historical or live campaign data for models to learn from. Small datasets or poorly tracked conversions will limit the quality of any AI audience system.
-
-### Pixis One AI
-
-Pixis One AI is the company's underlying AI infrastructure. It represents the model layer that powers products such as Advance, Prism, Adroom, and Edge. Pixis has described its infrastructure as including hundreds of proprietary AI models built for marketing decisions, not generic productivity tasks.
-
-The point of Pixis One AI is to make machine learning usable by marketers who do not want to hire a data science team for every campaign optimization problem. Instead of building custom models for budget allocation, creative fatigue, audience selection, and recommendation logic, teams can use Pixis' packaged products.
-
-Pixis One AI supports:
-
-- Campaign optimization models
-- Creative analysis and generation models
-- Audience prediction and segmentation models
-- Natural-language marketing intelligence
-- Cross-channel performance analysis
-- Decision automation across connected platforms
-
-This is the "codeless AI infrastructure" claim in product form. Pixis is selling a marketing-specific AI layer, not a blank AI model builder.
+Visibility is the only Pixis product with published prices: a free plan with 850 starting credits, Growth at $100 with 1,000 credits a month, Premium at $400 with 5,000 credits a month, and custom Enterprise plans.
 
 ## Codeless AI: What Pixis Means By It
 
 Pixis uses "codeless AI" to mean that marketers can apply machine-learning capabilities without writing code, training models from scratch, or operating custom data science infrastructure. In practice, that means products with built-in models, platform integrations, guided recommendations, and natural-language interfaces.
 
-This positioning is important because many marketing teams know they need AI but do not have the resources to build reliable AI systems internally. A brand might have spend data, creative assets, web analytics, product feeds, and CRM data, but not a team that can turn those signals into real-time optimization models. Pixis packages that capability into products that marketing users can operate.
+This positioning matters because many marketing teams know they need AI but do not have the resources to build reliable AI systems internally. A brand might have spend data, creative assets, web analytics, and CRM data, but not a team that can turn those signals into optimization models.
 
-Codeless AI does not mean zero setup. Teams still need clean tracking, platform connections, clear objectives, and approval processes. It also does not mean marketers should blindly accept every recommendation. The practical value is reducing the technical burden of AI-powered campaign optimization while keeping decisions inside a marketing workflow.
+Codeless AI does not mean zero setup. Teams still need clean tracking, platform connections, clear objectives, and approval processes. It also does not mean marketers should accept every recommendation. The practical value is reducing the technical burden of AI-powered campaign optimization while keeping decisions inside a marketing workflow.
 
 ## Key Capabilities
 
 ### AI-Powered Campaign Optimization
 
-Pixis optimizes campaigns by analyzing live performance signals and recommending or executing changes across bids, budgets, audiences, placements, and creative. This is most valuable for performance marketing teams managing large accounts where manual optimization cannot keep up with the volume of data.
-
-The platform can help identify underperforming ad sets, oversaturated audiences, budget misallocation, creative fatigue, and opportunities to scale winning combinations. Used well, it can shorten the cycle between performance change and corrective action.
+Pixis Prism analyzes live performance and recommends or executes changes to bids and budgets, flags creative fatigue, and aligns targeting with campaign goals. This is most valuable for performance teams managing large accounts where manual optimization cannot keep up with the volume of data.
 
 Capabilities include:
 
-- Automated budget reallocation across campaigns or channels
-- Bid optimization aligned to campaign objectives
-- Real-time performance monitoring
-- Creative fatigue detection and refresh recommendations
-- Audience and placement refinement
-- Objective-aware recommendations for CPA, ROAS, installs, leads, or revenue
+- Budget and bid recommendations or automated adjustments
+- Continuous performance monitoring
+- Creative fatigue detection
+- Targeting aligned to campaign objectives
+- Optimization across Meta and Google
 
-The strongest implementations pair automation with human review. Pixis can surface and execute recommendations, but media teams still need to set business goals, guardrails, and creative strategy.
+The strongest implementations pair automation with human review. Media teams still need to set business goals, guardrails, and creative strategy.
 
 ### Natural Language Marketing Intelligence
 
-Prism gives Pixis a natural-language interface for marketing analysis. Instead of building reports manually, users can ask questions such as "Which campaigns wasted the most spend last week?" or "Which creatives are fatiguing fastest?" and receive structured answers.
+Prism gives Pixis a natural-language interface for marketing analysis. Instead of building reports manually, users can ask questions such as "Which campaigns wasted the most spend last week?" and receive structured answers.
 
-This is valuable because the bottleneck in campaign management is often interpretation, not data access. Teams already have dashboards, but dashboards do not explain what changed, why it matters, and what to do next. A natural-language layer helps non-analysts understand performance faster.
-
-Common workflows include:
-
-- Plain-English campaign performance questions
-- Automated weekly and monthly summaries
-- Client-ready reporting narratives
-- Recommendations for budget shifts or creative refresh
-- Cross-channel explanations without switching dashboards
-- Slack or spreadsheet-based insight distribution
-
-This capability is strongest for agencies and lean in-house teams that need to democratize campaign intelligence beyond a small analytics group.
+This is valuable because the bottleneck in campaign management is often interpretation, not data access. Dashboards do not explain what changed, why it matters, and what to do next. A natural-language layer helps non-analysts understand performance faster.
 
 ### Creative Generation and Optimization
 
-Pixis' creative capabilities address a major performance bottleneck: creative volume. Paid social, display, and video campaigns often need frequent refreshes to avoid fatigue and keep performance stable. Pixis uses AI to help generate, adapt, and evaluate creative assets with performance context.
+Pixis' creative capabilities, delivered through Adroom, address creative volume. Paid social, display, and video campaigns often need frequent refreshes to avoid fatigue. Adroom generates and edits image and video assets, and its Creative Insights add heatmaps, fatigue detection and brand checks.
 
-The value is not just making more assets. It is making more relevant assets based on what the campaign data suggests. A platform that knows which audiences, messages, and formats are working can recommend better creative directions than a generic image generator.
+This makes Pixis a potential fit for brands that run high-volume paid social or app campaigns where creative testing cadence affects acquisition efficiency.
 
-Creative capabilities include:
+### AI Search Visibility
 
-- Generative creative concepts and asset variations
-- Creative fatigue detection
-- Performance-informed refresh recommendations
-- Copy and messaging adaptation by audience or placement
-- Creative performance scoring and diagnostics
-- Coordination between media and creative workflows
-
-This makes Pixis a potential fit for brands that run high-volume paid social or app campaigns where creative testing cadence directly affects acquisition efficiency.
-
-### Audience Targeting and Segmentation
-
-Pixis uses AI models to identify audience patterns, segment users, and recommend targeting improvements. This is particularly relevant when platform-native audience tools are not granular enough or when advertisers want to combine campaign performance signals with first-party data.
-
-Audience AI can help teams move past static personas. Instead of assuming one audience definition will work for the whole campaign, Pixis can use live performance to refine who should receive more budget, which segments are saturating, and where new prospecting opportunities may exist.
-
-Audience capabilities include:
-
-- High-propensity audience identification
-- Segment scoring and prioritization
-- Real-time audience refinement based on campaign response
-- Prospecting expansion recommendations
-- Retargeting and creative alignment by segment
-- Insights that connect audience behavior to budget and creative choices
-
-The quality of this output depends on data quality. If conversion tracking is incomplete or campaign goals are unclear, audience recommendations can become noisy.
-
-### Cross-Channel Reporting and Workflow Automation
-
-Pixis is built for teams operating across multiple ad platforms. By connecting data sources, it can provide a unified view of performance and automate recurring reporting work. This is useful for agencies managing many clients and in-house teams that need to coordinate marketing, creative, finance, and leadership stakeholders.
-
-Workflow automation is not as visible as creative AI, but it may be where teams save the most time. Weekly reporting, budget checks, creative audits, and performance summaries can consume hours that would be better spent on decisions.
-
-Workflow capabilities include:
-
-- Cross-platform performance reporting
-- Automated client or stakeholder summaries
-- Google Sheets and Slack workflow support through Prism
-- Multi-client workspaces for agencies
-- Role-aware access and enterprise security controls
-- Integration with ad accounts and measurement tools
-
-Pixis is most compelling when these workflows connect: campaign data informs audience decisions, audience performance informs creative, creative fatigue informs generation, and Prism explains the results.
+Visibility extends Pixis beyond paid media into generative engine optimization (GEO): tracking how AI assistants mention and describe a brand, and producing content and SEO fixes to improve it.
 
 ## Pricing
 
-Pixis pricing depends on product and scope. [Pixis Prism](/pixis-prism) is the most transparent public entry point, with plans starting at **$200 per month** and a **14-day free trial**. A Shopify app pricing structure has also been listed separately, with lower and higher tiers for specific ecommerce workflows.
+Pixis pricing depends on product. As of November 2026, the Pixis pricing page lists:
 
-The broader Pixis platform, including Advance, Edge, Adroom, and enterprise deployments, is typically custom priced. For larger brands, full-platform AI marketing contracts can plausibly reach five- or six-figure annual commitments depending on spend, integrations, users, security requirements, and support.
+- **Prism:** Custom pricing; request a demo
+- **Adroom:** Custom pricing; request a demo
+- **Visibility:** Free ($0, 850 credits to start, no credit card), Growth ($100, 1,000 credits a month), Premium ($400, 5,000 credits a month), Enterprise (custom)
+
+Earlier published Prism pricing (a $200/month entry plan and 14-day trial) no longer appears on the pricing page.
 
 Pricing considerations include:
 
-- Prism self-serve or entry-level subscription access
-- Advance optimization scope and channel count
-- Adroom creative generation volume and usage
-- Edge audience targeting requirements
+- Which products are needed (Prism, Adroom, Visibility)
 - Number of ad accounts, brands, or markets
-- Enterprise security, onboarding, and support
-- Custom integrations or on-premise requirements
-
-Small teams should start with Prism if they want to evaluate Pixis at lower risk. Enterprise teams should scope the full suite around a specific business case: reducing wasted spend, speeding creative refresh, improving ROAS, or cutting reporting workload.
-
-## User Reviews
-
-Pixis Prism holds a **4.6/5 rating on G2** from 14 public reviews. The review base is small, but the sentiment is positive. Users commonly praise speed of insights, campaign optimization support, ease of use, and the ability to turn data into recommendations without heavy manual analysis.
-
-Common praise includes:
-
-- Faster insight generation from campaign data
-- Helpful recommendations for audience and budget optimization
-- Ease of use compared with building custom analytics workflows
-- Strong support from the Pixis team
-- Useful creative fatigue and performance monitoring
-
-Common concerns include:
-
-- Pricing opacity outside Prism's entry price
-- Learning curve for teams new to AI-assisted campaign management
-- Need for clean platform integrations and tracking
-- Limited public review volume compared with older enterprise platforms
-- Potential overlap with existing agency, BI, creative, or ad platform workflows
-
-The review pattern suggests Pixis is best for teams that already have enough media activity to benefit from automation. If a company only runs a few simple campaigns, the platform may be more advanced than necessary.
+- Creative generation volume
+- Onboarding, support, and integration requirements
 
 ## Pixis vs Alternatives
 
 ### Pixis vs Albert.ai
 
-Albert.ai is an autonomous digital advertising platform focused on using AI to execute and optimize campaigns across paid search, social, and programmatic channels. Pixis is broader in its product suite, combining campaign optimization, creative generation, audience targeting, and conversational marketing intelligence. Albert is more directly positioned around autonomous campaign execution, while Pixis emphasizes codeless AI infrastructure and modular products such as Prism, Advance, Adroom, and Edge.
-
-Choose Albert.ai if the goal is a more autonomous media execution layer with AI managing campaign operations. Choose Pixis if the team wants a broader AI marketing suite that includes creative refresh, natural-language insight, audience recommendations, and optimization tools that can sit on top of existing ad accounts.
+Albert.ai is an autonomous digital advertising platform focused on using AI to execute and optimize campaigns across paid channels. Pixis combines campaign intelligence, creative generation, and AI search tracking as separate products. Albert is more directly positioned around autonomous campaign execution.
 
 ### Pixis vs Adobe Sensei / GenStudio
 
-Adobe Sensei and Adobe GenStudio sit inside the broader Adobe ecosystem for creative, content supply chain, personalization, and enterprise marketing operations. Adobe is strongest for large organizations already using Adobe Creative Cloud, Experience Cloud, Workfront, or enterprise DAM workflows. Pixis is more focused on performance marketing optimization and codeless AI for media outcomes.
-
-Choose Adobe when creative operations, brand governance, asset management, and enterprise content workflows are the primary problem. Choose Pixis when the problem is paid media performance: budget optimization, creative fatigue, campaign intelligence, and audience targeting. Adobe is broader enterprise infrastructure; Pixis is more performance-marketing specific.
+Adobe's AI tools sit inside the broader Adobe ecosystem for creative, content supply chain, personalization, and enterprise marketing operations. Adobe is strongest for large organizations already using Adobe Creative Cloud or Experience Cloud. Pixis is more focused on performance marketing outcomes on Meta and Google.
 
 ### Pixis vs Smartly.io
 
-Smartly.io is a creative automation and social advertising platform widely used for high-volume paid social production and campaign management, especially across Meta, TikTok, Snap, and Pinterest-style workflows. Pixis overlaps on creative optimization but extends more into AI campaign intelligence, natural-language analysis, and cross-channel budget recommendations.
-
-Choose Smartly.io when the main need is scaled creative production, feed-based creative, and social campaign operations. Choose Pixis when the team wants AI to connect creative performance, audience targeting, campaign optimization, and reporting into one decision layer. Smartly is stronger for creative operations at scale; Pixis is broader as an AI performance-marketing suite.
+Smartly.io is a creative automation and social advertising platform used for high-volume paid social production and campaign management. Pixis overlaps on creative generation but adds conversational campaign intelligence and budget and bid recommendations through Prism.
 
 ### Pixis vs Persado
 
-Persado specializes in AI-generated language and message optimization, especially for enterprise marketing copy, email, web, and conversion messaging. Pixis is broader and more media-oriented. It can support creative and copy decisions, but it also includes campaign optimization, audience targeting, and performance monitoring.
-
-Choose Persado when the primary goal is message experimentation and brand-safe language generation across owned and paid channels. Choose Pixis when the goal is to improve paid media performance through a combination of creative, audience, budget, and campaign intelligence. Persado is a message AI specialist; Pixis is a paid media AI platform.
+Persado specializes in AI-generated language and message optimization for enterprise marketing copy. Pixis is broader and more media-oriented, combining creative with campaign optimization and performance monitoring.
 
 ### Pixis vs The Trade Desk Kokai
 
-[The Trade Desk](/the-trade-desk) Kokai is the AI-enhanced interface and decisioning layer inside The Trade Desk's programmatic DSP. It is built for programmatic buying across the open internet, including display, video, CTV, audio, and retail media data partnerships. Pixis is not a DSP and does not replace The Trade Desk's buying infrastructure.
+[The Trade Desk](/the-trade-desk) Kokai is the AI decisioning layer inside The Trade Desk's programmatic DSP. Pixis is not a DSP and does not replace programmatic buying infrastructure. Choose The Trade Desk for programmatic execution; choose Pixis for AI analysis, creative and recommendations on top of existing ad platforms.
 
-Choose The Trade Desk Kokai when the team needs enterprise programmatic buying, inventory access, bidding controls, and DSP execution. Choose Pixis when the team needs AI-powered marketing intelligence, creative optimization, audience insights, and budget recommendations across existing ad platforms. In some media organizations, Pixis could complement a DSP by improving planning and optimization around creative and performance signals.
+## Recent Updates (2022–2026)
 
-## Recent Updates (2025–2026)
-
-- **2025:** Pixis emphasized Prism as a conversational AI marketing operating system trained on billions of campaign data points.
-- **2025:** Pixis expanded Prism workflows around natural-language performance analysis, campaign recommendations, creative fatigue detection, and reporting automation.
-- **2025:** Pixis continued positioning Advance around AI-powered campaign optimization, spend analysis, audience refinement, and bid optimization.
-- **2025:** Pixis maintained enterprise security positioning, including SOC 2 Type II, ISO, GDPR, and data privacy controls referenced in product materials.
-- **2023:** Pixis raised an $85 million Series C1 round led by Touring Capital, bringing total capital raised to more than $200 million.
-- **2023:** Pixis expanded its generative creative studio capabilities, including AI-generated creative assets connected to campaign optimization workflows.
-- **2022:** Pixis raised a $100 million Series C led by SoftBank Vision Fund 2 and continued scaling its codeless AI infrastructure after its earlier Pyxis One branding.
-- **2025–2026:** The broader AI marketing category accelerated as teams sought tools that could turn campaign data into recommendations, automate reporting, and reduce manual optimization workload.
+- **2026-03-25:** Pixis said it had been selected for a dedicated, invitation-only Google partnership program for a small group of technically advanced partners, with early access to new Google ad features ([Pixis](https://pixis.ai/blog/building-the-future-of-ai-native-marketing-with-google/)).
+- **2023-09-14:** Pixis raised an $85 million Series C1 led by Touring Capital, bringing total capital raised to $209 million ([TechCrunch](https://techcrunch.com/2023/09/14/pixis-an-ai-powered-full-stack-marketing-platform-raises-85m/)).
+- **2022-01-20:** Pixis, formerly Pyxis One, raised a $100 million Series C led by SoftBank Vision Fund 2 ([General Atlantic](https://www.generalatlantic.com/media-article/pixis-raises-100m-in-softbank-vision-fund-2-led-series-c-funding-to-grow-its-codeless-ai-infrastructure)).
 
 ## Frequently Asked Questions
 
 **What is Pixis?**
 
-Pixis is a codeless AI marketing platform that helps brands and agencies optimize campaigns, generate and evaluate creative, identify audiences, and automate performance decisions. Its product suite includes Pixis Advance, Pixis Prism, Pixis Adroom, Pixis Edge, and Pixis One AI.
+Pixis is an AI advertising platform that helps consumer brands and agencies optimize campaigns, generate creative, and track brand presence in AI search. Its current products are Pixis Prism, Pixis Adroom and Pixis Visibility.
 
 **How much does Pixis cost?**
 
-Pixis Prism starts at $200 per month with a 14-day free trial. Broader Pixis platform pricing for Advance, Adroom, Edge, and enterprise deployments is custom and depends on product scope, channels, integrations, usage, and support needs. Full enterprise contracts can be much larger than the Prism entry price.
+Prism and Adroom are custom-priced. Visibility has a free plan and paid plans at $100 (Growth) and $400 (Premium), plus custom Enterprise pricing, according to the Pixis pricing page in November 2026.
 
 **What does Pixis AI do?**
 
-Pixis AI analyzes campaign data, recommends budget and bid changes, detects creative fatigue, generates creative variations, identifies audiences, and helps marketers understand performance through natural-language queries. It is built for marketing use cases rather than generic AI chat.
+Pixis analyzes campaign data, recommends or makes budget and bid changes, detects creative fatigue, generates image and video ads, and tracks how AI assistants mention a brand.
 
 **Is Pixis the same as Pixis Prism?**
 
-No. Pixis is the company and broader AI marketing platform. [Pixis Prism](/pixis-prism) is one product inside the Pixis suite, focused on conversational campaign intelligence, recommendations, and reporting. Other Pixis products include Advance, Adroom, Edge, and One AI.
+No. Pixis is the company. [Pixis Prism](/pixis-prism) is one product, focused on conversational campaign intelligence and optimization. The other current products are Adroom and Visibility.
 
 **Who owns Pixis?**
 
-Pixis is a privately held company founded by Shubham A. Mishra, Vrushali Prasade, and Harikrishna Valiyath. Its investors have included Touring Capital, SoftBank Vision Fund 2, General Atlantic, Celesta Capital, Chiratae Ventures, Grupo Carso, and others.
+Pixis is a privately held company co-founded by Shubham Mishra (CEO), Hari Valiyath and Vrushali Prasade. Investors in its 2022 and 2023 rounds included SoftBank Vision Fund 2, General Atlantic, Touring Capital, Grupo Carso, Celesta Capital and Chiratae Ventures.
 
 **Does Pixis integrate with Meta and Google?**
 
-Yes. Pixis Prism publicly references integrations with Meta, Google, Shopify, AppsFlyer, Slack, and Google Sheets. Enterprise deployments may support additional integrations depending on the product and contract scope.
+Yes. Prism works across Meta and Google and lists integrations with Shopify, HubSpot, Salesforce, Zoho and Pipedrive. Visibility connects to Google Search Console, Slack and WordPress.
 
 **Is Pixis good for small businesses?**
 
-Pixis can work for smaller teams through Prism's $200 per month entry point, but the broader platform is better suited to advertisers with meaningful campaign volume, creative needs, and optimization complexity. Very small businesses with simple campaigns may get more value from native ad platform tools before adopting Pixis.
+Visibility's free and $100 plans are accessible to small teams. Prism and Adroom are custom-priced and better suited to advertisers with meaningful campaign volume and creative needs.
 
 **What is codeless AI?**
 
-Codeless AI means marketers can use machine-learning capabilities without writing code or building custom models. In Pixis' case, that includes packaged tools for campaign optimization, audience targeting, creative generation, and natural-language performance analysis. It still requires good data, clear goals, and platform integrations.
+Codeless AI means marketers can use machine-learning capabilities without writing code or building custom models. In Pixis' case, that includes packaged tools for campaign optimization, creative generation, and natural-language performance analysis. It still requires good data, clear goals, and platform integrations.
 
-**Pixis vs Albert.ai: which is better?**
+## Sources
 
-Pixis is better if the team wants a broader AI marketing suite covering campaign intelligence, creative optimization, audience targeting, and budget recommendations. Albert.ai may be better if the priority is autonomous campaign execution across paid channels. The right choice depends on whether the team wants an AI operating layer or a more autonomous media execution platform.
+- https://pixis.ai/ (accessed Nov 2026)
+- https://pixis.ai/pricing (accessed Nov 2026)
+- https://pixis.ai/prism (accessed Nov 2026)
+- https://pixis.ai/adroom/ (accessed Nov 2026)
+- https://pixis.ai/products/pixis-visibility/ (accessed Nov 2026)
+- https://pixis.ai/blog/building-the-future-of-ai-native-marketing-with-google/ (accessed Nov 2026)
+- https://techcrunch.com/2023/09/14/pixis-an-ai-powered-full-stack-marketing-platform-raises-85m/ (accessed Nov 2026)
+- https://www.generalatlantic.com/media-article/pixis-raises-100m-in-softbank-vision-fund-2-led-series-c-funding-to-grow-its-codeless-ai-infrastructure (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
-- **[Pixis Prism](/pixis-prism)** — Conversational AI marketing operating system from Pixis, with public pricing from $200/month
+- **[Pixis Prism](/pixis-prism)** — Pixis' AI campaign manager for performance analysis and optimization
 - **[Akkio](/akkio)** — AI analytics platform for predictive modeling, dashboards, and reporting automation
 - **[Halliard](/halliard)** — Media planning and workflow platform for agencies and brands
 - **[Recast](/recast)** — Bayesian media mix modeling for budget optimization

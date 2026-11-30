@@ -1,9 +1,9 @@
 ---
 id: placements-io
 title: Placements.io
-seoTitle: "Placements.io Pricing 2026: Ad Sales & Buying OS"
-h1: "Placements.io Pricing 2026: Ad Sales & Buying OS"
-description: "Placements.io (AdSalesOS + MarketerOS) uses per-seat custom pricing for ad sales and media buying teams. Compare vs. Mediaocean and FreeWheel Strata."
+seoTitle: "Placements.io (Placements AI): AdSalesOS & MarketerOS Features, Pricing & Alternatives"
+h1: "Placements.io (Placements AI): AdSalesOS & MarketerOS Features, Pricing & Alternatives"
+description: "Placements.io, which now markets itself as Placements AI, runs AdSalesOS for ad sellers and MarketerOS for buyers, with 40+ integrations and an AI Copilot. Pricing is by demo. Compare alternatives."
 tags:
   - media-buying
   - multi-channel
@@ -14,157 +14,153 @@ featured: false
 targetUsers:
   - Brands
   - Agencies
+  - Publishers & Retail Media Networks
   - Media Buyers
   - Ad Operations Teams
   - Campaign Managers
 functionality:
-  - Omnichannel Campaign Planning
-  - Campaign Activation
-  - Order Management System
-  - AI-Assisted Ad Operations
-  - Workflow Automation
-  - Budget Optimization
-pricing: Subscription
+  - Media Plan Management & Activation
+  - Order & IO Management
+  - AI Copilot & Platform Intelligence
+  - Workflow Automation & Governance
+  - Reporting & Billing
+  - Ad Sales (AdSalesOS)
+pricing: Enterprise
 category: Omnichannel Media Platform
+atAGlance:
+  price: "Not published; demo required (placements.io, Nov 2026)"
+  bestFor: "Publishers, retail media networks and brand or agency buying teams that want one system from plan or proposal through to billing."
+  strengths:
+    - "Separate operating systems for sellers (AdSalesOS) and buyers (MarketerOS)"
+    - "40+ pre-built integrations, plus APIs for custom connections"
+    - "Copilot answers revenue and performance questions and drafts campaigns"
+    - "IO Parser turns insertion-order PDFs or images into media plans"
+  drawbacks:
+    - "No public pricing or self-serve signup"
+    - "The seller-side product is the core, so buy-side features are narrower"
+    - "Built for digital and retail media more than broadcast buying"
+  alternatives:
+    - "mediaocean"
+    - "strata"
+    - "bionic"
+    - "basis"
+lastChecked: 2026-11-30
 ---
 
-**End-to-end media buying platform covering campaign planning, activation, and ad operations — with AI Copilot for natural language management**
+**An operating system for buying and selling digital media, with separate products for ad sellers (AdSalesOS) and buyers (MarketerOS) and an AI Copilot**
 
-Placements.io is an omnichannel media buying and order management system (OMS) that connects the full pitch-to-payment workflow in a single platform. With 40+ integrations, it functions as a central hub for campaign planning, activation, trafficking, and reporting across channels. In September 2025, Placements.io launched Copilot — an AI assistant that brings natural language interaction to campaign management and ad operations. Pricing is subscription-based; specific tiers are not publicly listed and require a demo.
+Placements.io connects the plan, proposal, trafficking, reporting and billing steps of digital advertising in one system. Its site now calls the company "Placements AI," while the domain and footer still read Placements.io. AdSalesOS serves publishers and retail media networks selling ads. MarketerOS serves brands and agencies buying media. Placements.io says it supports more than 40 pre-built integrations. In September 2025 it released Copilot, an AI assistant for ad operations, available to all platform users. Pricing is not public and requires a demo.
 
 ## Key Features
 
-### Omnichannel Campaign Planning and Activation
-- Unified planning and one-click campaign activation across channels
-- Cross-platform campaign management from a single interface
-- End-to-end visibility across the full media buying workflow
-- Supports digital, social, programmatic, and direct inventory types
+### MarketerOS (Buyers)
+- Media plan management and activation
+- Governance and compliance controls
+- Automation and IO management
+- Reporting and billing
 
-### AI Copilot (Launched September 2025)
-- Natural language interface for managing campaigns and ad operations
-- Conversational AI that can surface insights, flag issues, and execute tasks
-- Designed to reduce manual ad ops workload and accelerate decision-making
-- Integrated directly into the platform workflow rather than as a separate tool
+### AdSalesOS (Sellers)
+- Salesforce connectivity, plus built-in CRM and proposal management
+- Inventory, planning and pricing tools
+- Automated trafficking and campaign optimization
+- Workflow automation, reporting, billing and a customer portal
+- Storefront: a white-label ad sales portal
 
-### 40+ Integrations as Central Hub
-- Pre-built integrations with DSPs, SSPs, ad servers, and financial systems
-- Functions as the connective layer between disparate buying and reporting tools
-- API-accessible for custom workflow and data connections
-- Reduces the need for manual data movement between systems
+### Copilot (Launched September 2025)
+- Builds a campaign from a natural-language request, then refines it with follow-up instructions
+- Suggests budget allocation across platforms based on historical performance and inventory
+- Surfaces underperforming campaigns with suggested optimizations
+- Answers revenue questions, such as booked versus delivered revenue for a quarter
+- Tracks workflow items such as approval bottlenecks
 
-### Automated Workflows and Governance
-- Customizable workflow automation with built-in checks and balances
-- Approval processes and governance controls for media buys
-- Automated campaign trafficking and change management
-- Reduces manual steps across the pitch-to-payment lifecycle
+### Platform Intelligence
+- Campaign planning suggestions from a few basic inputs
+- IO Parser: uses OCR and machine learning to turn an uploaded insertion order (image or PDF) into a media plan that can be pushed to the ad server
+- Deal optimization tools
 
-### Budget Optimization and Reporting
-- End-to-end budget tracking and pacing visibility
-- Performance reporting across all activated campaigns
-- Consolidated invoicing and reconciliation support
-- Cross-channel spend and delivery dashboards
+### Integrations
+- More than 40 pre-built integrations covering DSPs, ad servers, social and more
+- APIs for custom integrations
 
 ## Business Impact
 
-- **Workflow Efficiency**: Automated workflows replace manual steps across the full campaign lifecycle
-- **Integration Depth**: 40+ integrations centralize media operations without requiring platform changes
-- **AI-Assisted Operations**: Copilot reduces the time spent on routine ad ops tasks
-- **Governance**: Built-in approval workflows and checks improve accountability across teams
+- **Fewer manual steps**: planning, trafficking, reporting and billing run in one workflow
+- **Connected tools**: integrations reduce manual data movement between buying and reporting systems
+- **AI support**: Copilot answers performance and revenue questions without exporting data
+- **Governance**: approval and compliance controls on media spend
+
+Placements.io says it managed more than $10bn of ad revenue in 2023 and that 6 of the Fortune 20 rely on it.
 
 ## Pricing
 
-Placements.io does not publicly list pricing tiers or amounts. Access requires a demo request.
-
-- **Pricing Model**: Subscription/Enterprise SaaS
-- **Demo Required**: No self-serve signup; pricing is discussed during a sales engagement
-- **Tier Structure**: Not publicly disclosed
-- **Custom Pricing**: Available for enterprise and high-volume deployments
-
-Contact Placements.io directly for pricing information.
-
-## Enterprise Features
-
-### Order Management System
-- Full OMS functionality covering order entry, change management, and reconciliation
-- Supports both direct-sold and programmatic campaign types
-- Insertion order management and vendor communication tools
-- Audit trails and approval workflows for compliance
-
-### Team Collaboration
-- Multi-user access with role-based permissions
-- Collaborative campaign planning across buying and planning teams
-- Shared dashboards and reporting for internal and client-facing use
-
-### Security and Compliance
-- Enterprise-grade data security
-- Customizable governance and approval workflows
-- Customer-oriented support model (noted consistently in reviews)
+Placements.io does not publish pricing. Its pages offer "Get started" and "Request a demo," and there is no public pricing page. Expect a quote based on your products and scale.
 
 ## Perfect For
 
-- **Media Agencies**: Managing complex multi-channel campaigns end-to-end from planning through reconciliation
-- **Brands**: Centralizing media buying operations with full workflow automation
-- **Media Buyers**: Activating campaigns across channels from a single platform with one-click deployment
-- **Ad Operations Teams**: Using AI Copilot to reduce manual trafficking and management workload
-- **Campaign Managers**: Gaining full visibility across budget, delivery, and performance in one system
+- **Publishers and retail media networks**: Running ad sales from proposal to billing in AdSalesOS
+- **Brands and agencies**: Managing and activating media plans with governance in MarketerOS
+- **Ad operations teams**: Using Copilot and the IO Parser to cut manual setup
+- **Campaign managers**: Seeing budget, pacing and delivery in one place
 
 ## Frequently Asked Questions
 
 **How much does Placements.io cost?**
-Placements.io does not publicly list pricing. It operates on a subscription/enterprise SaaS model, and pricing is available only through a demo request. Based on its feature set and target market, it is positioned as an enterprise-tier platform.
+Placements.io does not publish pricing. Pricing is discussed through a demo request.
 
-**Is Placements.io an order management system (OMS)?**
-Yes. Placements.io functions as a full OMS, covering the complete pitch-to-payment workflow including order entry, approval, trafficking, pacing, and reconciliation. Several reviewers specifically reference its use as a new OMS implementation.
+**What is the difference between AdSalesOS and MarketerOS?**
+AdSalesOS is for sellers: publishers and retail media networks managing proposals, inventory, trafficking and billing. MarketerOS is for buyers: brands and agencies managing media plans, activation, governance, reporting and billing.
 
 **What is the Placements.io Copilot?**
-Copilot is an AI assistant launched in September 2025 that enables natural language interaction with the platform. Users can ask questions, surface campaign insights, and execute ad operations tasks through a conversational interface rather than manual navigation.
+Copilot is an AI assistant built for ad buying and selling operations. Placements.io announced it on September 9, 2025, and made it available to all platform users. It can draft campaigns from natural-language requests, suggest budget allocation, flag underperforming campaigns and answer revenue questions.
 
 **How many integrations does Placements.io support?**
-Placements.io offers 40+ pre-built integrations with DSPs, SSPs, ad servers, and financial systems. This allows it to serve as a central hub without requiring advertisers to replace existing tools.
+More than 40 pre-built integrations, according to Placements.io, plus APIs for custom connections.
 
 **How does Placements.io compare to Mediaocean?**
-[Mediaocean](/mediaocean) is a long-established enterprise media management platform with deep roots in traditional media buying (TV, radio, print) alongside digital. Placements.io is more focused on digital-first, omnichannel workflows with a modern integration architecture and AI-native features. Teams evaluating both should consider their channel mix and existing infrastructure.
-
-**Does Placements.io support programmatic campaigns?**
-Yes. Placements.io supports both direct-sold and programmatic campaign types within its planning and activation framework, though its primary strength is as an OMS and activation layer connecting multiple buying systems.
-
-**What channels does Placements.io support?**
-Placements.io is designed for omnichannel buying, supporting digital display, video, social, programmatic, and direct inventory types through its 40+ integrations with buying platforms and ad servers.
+[Mediaocean](/mediaocean) is a long-established enterprise media management platform with deep roots in traditional media buying alongside digital. Placements.io is focused on digital and retail media workflows, and its core product is the seller-side AdSalesOS.
 
 ## User Reviews & Social Proof
 
-Placements.io holds a **4.5/5 rating** based on **20 reviews on G2**. Capterra reviewers also reflect positive experiences, particularly around the platform's customer service and workflow improvements.
+Testimonials published on placements.io:
 
-Selected user feedback:
+> "AdSalesOS is super intuitive. It'll save you time and it will change your life" — Anne Hunwick, Client Partner, CarGurus
 
-- *"PIO's software has enabled us to better track, report on, manage, and execute on our media campaigns. Customizable workflows allow for more checks and balances."* — G2
-- *"PIO allows for more automations throughout the entire pitch-to-pay process... integrations have unlocked a lot of efficiencies."* — G2
-- *"Placements.io has been a great partner for our new OMS. Their UI is clear and concise... team is very customer oriented."* — Capterra
+> "MarketerOS helps us manage campaigns more easily, track pacing, and improve how we manage budgets transparently." — Jason Kramer, Media Director, Questus
 
-Common themes across reviews: strong workflow customization, valuable integrations, efficient pitch-to-pay automation, and responsive customer support.
+Placements.io says it was named to the Inc. 5000 list of fastest-growing companies for 2025.
 
 ## Placements.io vs Alternatives
 
 ### Placements.io vs Mediaocean
-[Mediaocean](/mediaocean) is a comprehensive media management platform with broad channel coverage and a long history in enterprise media operations. Placements.io offers a more modern integration architecture and AI-native features like Copilot. Teams with heavy traditional media budgets may prefer Mediaocean; digital-first teams may find Placements.io's workflow model more aligned.
+[Mediaocean](/mediaocean) is a comprehensive media management platform with broad channel coverage and a long history in enterprise media operations. Teams with heavy traditional media budgets may prefer Mediaocean. Digital and retail media teams may find Placements.io's workflow a closer fit.
 
 ### Placements.io vs Bionic
-[Bionic](/bionic) is a media planning platform with flowchart, RFP, and trafficking tools. Placements.io offers deeper OMS capabilities and a broader integration layer. Bionic is better suited for planning-heavy workflows; Placements.io covers more of the activation and reconciliation side of the buy.
+[Bionic](/bionic) is a media planning platform with flowchart, RFP and trafficking tools. Placements.io offers deeper order management, billing and integrations. Bionic suits planning-heavy agency workflows.
 
 ### Placements.io vs Strata
-[Strata](/strata) is a media buying platform traditionally strong in broadcast (TV and radio) and digital buying. Placements.io is more focused on digital-first, omnichannel workflows. The two serve overlapping functions but from different starting points — Strata from traditional media, Placements.io from digital.
+[Strata](/strata) is a media buying platform that is traditionally strong in broadcast as well as digital buying. Placements.io starts from digital and retail media.
 
 ### Placements.io vs BriefBid
-[BriefBid](/briefbid) handles the vendor discovery and RFP stage of media buying — finding and evaluating media partners. Placements.io handles the downstream buying, activation, and management workflow. The two can be complementary: BriefBid for vendor sourcing, Placements.io for executing and managing the resulting buys.
+[BriefBid](/briefbid) handles vendor discovery and the RFP stage. Placements.io handles the downstream buying, activation and billing workflow. The two can complement each other.
 
 ### Placements.io vs Camphouse
-[Camphouse](/camphouse) offers media planning, campaign tracking, and reporting in a subscription platform. Placements.io provides deeper OMS and activation capabilities. Camphouse is better suited for planning and measurement; Placements.io for end-to-end buying workflow management.
+[Camphouse](/camphouse) offers media planning, campaign tracking and reporting. Placements.io offers deeper order management and activation. Camphouse is better suited to planning and measurement.
 
-## Recent Updates (2025–2026)
+## Recent Updates
 
-- **September 2025**: Launched Copilot, an AI assistant for natural language campaign management and ad operations, integrated directly into the platform workflow.
-- **May 2025**: Won the Hyer Breakthrough Culture Award, recognizing the company's internal culture and employee experience.
-- **2025–2026**: Continued expansion of pre-built integrations, maintaining 40+ connections to DSPs, SSPs, ad servers, and financial systems.
+- **April 21, 2026**: Topsort announced an integration with Placements AI for retail media operations (listed on the [Placements.io press page](https://www.placements.io/press)).
+- **September 9, 2025**: Launched Copilot, an AI assistant for ad buying and selling operations, available to all platform users ([Placements.io blog](https://www.placements.io/blog/placements-io-copilot-ai-that-actually-gets-ad-operations)).
+- **April 8, 2025**: Placements.io and ITV extended their strategic partnership (listed on the [Placements.io press page](https://www.placements.io/press)).
+- **April 4, 2025**: Partnered with Vistar Media to expand in-store retail media capabilities (listed on the [Placements.io press page](https://www.placements.io/press)).
+- **March 21, 2025**: Appointed Mark Donohue as GM of Retail Media (listed on the [Placements.io press page](https://www.placements.io/press)).
+
+## Sources
+
+- Placements.io home page: https://www.placements.io/ (accessed Nov 2026)
+- Placements.io media planning and activation: https://www.placements.io/media-planning-activation (accessed Nov 2026)
+- Placements.io Platform Intelligence: https://placements.io/platform-intelligence (accessed Nov 2026)
+- Placements.io blog, "Placements.io Copilot: AI that actually gets ad operations" (September 9, 2025): https://www.placements.io/blog/placements-io-copilot-ai-that-actually-gets-ad-operations (accessed Nov 2026)
+- Placements.io press page: https://www.placements.io/press (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

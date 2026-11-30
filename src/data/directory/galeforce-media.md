@@ -1,9 +1,9 @@
 ---
 id: galeforce-media
 title: GaleForce Media
-seoTitle: "GaleForce Media Pricing 2026: Affordable TV & Radio"
-h1: "GaleForce Media Pricing 2026: Affordable TV & Radio"
-description: "GaleForce Media is built for TV, radio, and digital buying — the most affordable traditional media planning platform. Custom quote required."
+seoTitle: "GaleForceMedia: TV, Radio and Digital Media Buying Software, Pricing and Features"
+h1: "GaleForceMedia: TV, Radio and Digital Media Buying Software"
+description: "GaleForceMedia is web-based planning, buying and invoice reconciliation software for TV, radio, digital, print and OOH. Quote-based annual pricing; two-week free trial."
 tags:
   - media-planning
   - media-buying
@@ -27,115 +27,127 @@ functionality:
   - Comprehensive Media Planning
   - Multi-Channel Media Buying
   - Automated Invoice Reconciliation
-  - Real-Time Campaign Reporting
+  - Ratings Integration (Nielsen, Comscore)
   - Attribution Insights
   - Workflow Automation
 pricing: Subscription
 category: Media Planning & Buying Platform
+atAGlance:
+  price: "Not published; tiered annual contracts based on agency needs, two-week free trial, no setup cost (GaleForce Digital website, Nov 2026)"
+  bestFor: "Small and mid-sized agencies buying local TV and radio alongside digital who want planning, ordering and invoice reconciliation in one tool."
+  strengths:
+    - "Broadcast, radio, digital, print and OOH on one plan"
+    - "Nielsen and Comscore ratings plus combined TV and radio reach and frequency"
+    - "Invoice import and matching against orders"
+    - "Attribution Insights links spots to web traffic via Google Analytics"
+  drawbacks:
+    - "No published prices; one-year contracts"
+    - "Ratings data requires your own Nielsen or Comscore arrangement"
+    - "Few independent reviews; most performance claims come from the vendor or its testimonials"
+  alternatives:
+    - "strata"
+    - "bluhorn"
+    - "bionic"
+    - "advantage"
+lastChecked: 2026-11-30
 ---
 
-**Web-based media planning and buying platform with attribution insights and fast invoice reconciliation**
+**GaleForceMedia is a web-based media planning, buying and invoice reconciliation platform from Gale Force Digital Technologies, aimed at agencies that buy traditional and digital media.**
 
-GaleForce Media (by GaleForce Digital) is a browser-based platform built for agencies managing traditional and digital media campaigns. It handles the full planning-to-reconciliation workflow in a single tool—covering TV, radio, digital, and print—with a focus on reducing the manual effort that slows down media teams. The platform's signature features include spot-level attribution connecting ad airings to web traffic, and invoice reconciliation that reportedly takes a 40-hour task down to about 3 hours.
+Gale Force Digital Technologies is based in West Palm Beach, Florida, and has sold media planning software and digital marketing tools since 2014; its products include GaleForceMedia, LocalForce, ClickForce, SocialForce, AdForce and ReForce ([2023 press release](https://markets.financialcontent.com/startribune/article/newsdirect-2023-10-16-galeforcemedia-introduces-ai-assisted-media-buying-and-planning)). GaleForceMedia covers planning through reconciliation for broadcast TV, radio, digital, print and OOH, and adds Attribution Insights, which relates spot airings to website traffic.
 
 ## Key Features
 
-### Unified Media Planning & Buying
-- Planning and buying across broadcast TV, radio, digital, print, and OOH in one system
-- Nielsen TV/Radio, Comscore TV, and Eastlan Radio ratings integration included
-- Combined reach and frequency calculations across TV and radio
-- Multi-market and multi-worksheet capabilities
-- Electronic ordering and vendor management
+### Planning and Buying
+- Broadcast, radio, digital, print and OOH in one plan
+- Unlimited advertisers, avails, campaigns, orders and storage
+- Import of avails, orders and buys from other platforms
+- Combined TV and radio reach and frequency calculations
+- Works with or without ratings
+
+### Ratings and Integrations
+- Nielsen and Comscore ratings: once you tell your data representative, GaleForce integrates the data into your account
+- WideOrbit integration
+- Google Analytics sync for Media Insights and Attribution Insights
 
 ### Attribution Insights
-- Spot-level attribution connecting individual TV and radio ad airings to web traffic
-- Google Analytics integration for campaign effectiveness measurement
-- Real-time impact analysis at the spot and campaign level
-- Data-driven optimization based on actual traffic response
-- Patent-pending technology unique to GaleForce Media
+- Tracks spot placements against website traffic, conversions and phone call trends
+- Helps buyers evaluate individual TV and radio spots
 
 ### Invoice Reconciliation
-- Automated invoice matching against planned buys
-- Reconciliation that reduces 40-hour manual processes to approximately 3 hours
-- Discrepancy flagging and resolution workflow
-- Streamlined billing preparation for client invoicing
+- Import vendor TV and radio invoices and match them to orders
+- Compare invoices against ads and budgets to flag discrepancies
 
-### AI Planning Assistant (GaiL)
-- AI-powered predictive recommendations for media planning
-- Launched November 2025; patent-pending
-- Automates routine planning suggestions based on campaign history
-- Designed to help planners move faster without sacrificing accuracy
+### AI Planning Assistant (GAiL)
+- In October 2023 the company announced a patent-pending AI technology that recommends media mixes, budget allocations, content types and durations, and target KPIs per channel, which users can accept or modify
+- GaleForce now calls this assistant GAiL and describes it as built into GaleForceMedia to forecast when a buy will perform best
 
 ## Business Impact
 
-- **Time savings**: Invoice reconciliation reduced from ~40 hours to ~3 hours on multi-market traditional TV buys
-- **Attribution**: Connects broadcast ad spend to measurable web traffic, addressing a long-standing gap in traditional media ROI
-- **Support**: Described by users as having industry-fast response times for customer service issues
-- **Cost**: Positioned as one of the more affordable options in the category without sacrificing features
+GaleForce's own materials and testimonials emphasise time saved on reconciliation. One media buyer quoted on its homepage, M. Bell, says invoice reconciliation took "a 40-hour task down to about 3 hours" for a multi-market traditional TV buy. That is a single customer testimonial, not an independent benchmark.
 
 ## Pricing
 
-GaleForce Media does not publish pricing publicly. Plans are customized annual subscriptions based on agency size and feature requirements. A two-week free trial is available with no setup fees. The platform markets itself as the most affordable media planning solution in its category. Contact GaleForce Digital directly for a quote.
+GaleForce does not publish prices. Its website says it offers tiered pricing based on agency needs, that you pay only for the features you need, and that contracts run for one year (signing for longer locks in current rates). It offers a free two-week trial with a training session and same-day activation with no setup cost. GaleForce describes the product as "the most affordable on the market"; that is a vendor claim we have not independently checked.
 
 ## Perfect For
 
-- **Media Agencies**: Full-service agencies managing traditional and digital buys
-- **Media Planners**: Specialists who need ratings data and multi-channel planning in one tool
-- **Media Buyers**: Teams focused on efficient buying, vendor management, and reconciliation
-- **Small to Medium Agencies**: Growing shops needing a capable platform at accessible pricing
+- **Media Agencies**: Agencies running local TV and radio with digital in the same campaigns
+- **Media Planners**: Planners who need ratings and combined reach and frequency in the plan
+- **Media Buyers**: Teams that place orders and reconcile station invoices
+- **Small to Medium Agencies**: Shops that want one tool instead of separate planning and reconciliation systems
 
 ## Frequently Asked Questions
 
-**Is GaleForce Media free?**
-GaleForce Media is not free, but it offers a two-week free trial with no setup fees. Paid plans are annual subscriptions priced based on agency size and features.
+**Is GaleForceMedia free?**
+No. It offers a free two-week trial with training and no setup cost. Paid use is on annual contracts.
 
-**How much does GaleForce Media cost?**
-Pricing is not publicly listed. GaleForce Digital offers customized annual subscriptions. Contact them directly for a quote. The platform is positioned as the most affordable option in its category.
+**How much does GaleForceMedia cost?**
+Prices are not published. GaleForce quotes tiered pricing based on the features an agency needs.
 
-**What ratings data is included?**
-Nielsen TV/Radio, Comscore TV, and Eastlan Radio ratings are included in the platform. This eliminates the need to manage separate ratings subscriptions for most traditional media planning workflows.
-
-**How does GaleForce Media compare to Strata?**
-[Strata](/strata) is a long-established broadcast buying platform with deep traffic and posting capabilities. GaleForce Media offers a more modern interface, includes attribution insights, and is often cited as more affordable. Users who switched from Strata frequently mention the reconciliation speed and support responsiveness as differentiators.
+**What ratings data does GaleForceMedia support?**
+Nielsen and Comscore. You arrange access through your ratings data representative and GaleForce integrates the data into your account. The software also works without ratings.
 
 **What is Attribution Insights?**
-Attribution Insights is GaleForce Media's proprietary feature that links individual TV and radio spot airings to corresponding web traffic spikes. It integrates with Google Analytics to show which spots are driving measurable site activity, giving media buyers direct ROI evidence for traditional media.
+A GaleForceMedia feature that tracks spot placements against website traffic, conversions and phone call trends, using a Google Analytics connection, so buyers can see which TV and radio spots coincide with response.
 
-**What is GaiL?**
-GaiL is GaleForce Media's AI-powered planning assistant, launched in November 2025. It provides predictive recommendations within the platform to help planners work more efficiently. The technology is patent-pending.
+**What is GAiL?**
+GaleForce's AI planning assistant inside GaleForceMedia. The underlying patent-pending AI technology was announced in October 2023 and suggests media mixes, budget splits and KPIs that planners can accept or change.
 
-**Does GaleForce Media handle digital buying as well as traditional?**
-Yes. The platform supports digital media planning and buying alongside traditional channels (TV, radio, print, OOH). This makes it practical for agencies running integrated campaigns without needing a separate digital-only tool.
+**Does GaleForceMedia handle digital as well as traditional media?**
+Yes. Broadcast, radio, digital, print and OOH can be planned in the same system.
 
 ## User Reviews & Social Proof
 
-GaleForce Media has approximately 11–19 reviews across G2 and Capterra. User feedback consistently highlights reconciliation efficiency, attribution capabilities, and customer support:
-
-> "The tools are built for real-world use... attribution insights, where I can see which spots drive actual web traffic and conversions." — G2 reviewer
-
-> "It cuts down the time and hassle... unique vs Bionic or Strata." — G2 reviewer
-
-> "I can't say enough good things about GaleForce Media. Their invoice reconciliation software has taken a 40-hour task down to about 3 hours for a multi-market traditional TV buy." — M. Bell, Media Buyer, Greensboro, N.C.
+GaleForceMedia has a small number of reviews on software review sites; we could not load the live review pages to confirm current ratings or counts. Testimonials on GaleForce's homepage praise reconciliation speed and pricing, for example Pat A. saying the product has features that "big name" competitors "charge 5x" for.
 
 ## GaleForce Media vs Alternatives
 
 ### GaleForce Media vs Bionic
-[Bionic](/bionic) is a modern media planning platform focused on plan building, collaboration, and flowcharts. GaleForce Media covers more of the buying and reconciliation workflow, including spot attribution and invoice matching. Agencies that need end-to-end traditional media workflow management tend to favor GaleForce; those prioritizing plan presentation and collaboration lean toward Bionic.
+[Bionic](/bionic) is a media planning platform focused on plan building, collaboration and flowcharts. GaleForceMedia covers more of the local broadcast buying and reconciliation workflow, including ratings, invoice matching and spot attribution. Agencies that mainly need plan presentation and collaboration may lean toward Bionic.
 
 ### GaleForce Media vs Strata
-[Strata](/strata) (now FreeWheel) is the long-standing broadcast buying standard. GaleForce Media is a newer alternative that users often describe as more modern, more affordable, and better-supported. Strata has deeper traffic and posting capabilities for broadcast-heavy shops; GaleForce Media offers broader digital integration and attribution features.
+[Strata](/strata) is a long-standing broadcast buying platform with deep ordering and posting capabilities. GaleForceMedia is a smaller alternative that pitches lower cost, a single web interface across channels, and attribution features. Compare both on your actual station and rep workflows.
 
 ### GaleForce Media vs Bluhorn
-[Bluhorn](/bluhorn) is another independent media planning and buying platform for traditional media. GaleForce Media differentiates with its Attribution Insights feature and GaiL AI assistant. Both serve similar agency types and are often compared on price and support quality.
+[Bluhorn](/bluhorn) is another independent media planning and buying platform for traditional media. GaleForce Media differentiates with Attribution Insights and its GAiL assistant. Both serve similar agency types, so compare them on price, support and the channels you buy most.
 
 ### GaleForce Media vs Advantage
-[Advantage](/advantage) is a full agency ERP covering project management, accounting, and media operations. GaleForce Media focuses specifically on media planning, buying, and reconciliation. Agencies that need finance and project management alongside media may prefer Advantage; those focused purely on media workflow often find GaleForce Media more streamlined.
+[Advantage](/advantage) is a full agency ERP covering project management, accounting, and media operations. GaleForce Media focuses specifically on media planning, buying, and reconciliation. Agencies that need finance and project management alongside media may prefer Advantage; those focused purely on media workflow may find GaleForce Media more streamlined.
 
-## Recent Updates (2025–2026)
+## Recent Updates
 
-- **November 2025**: GaiL AI planning assistant introduced—a patent-pending AI tool that delivers predictive planning recommendations within the GaleForce Media platform.
-- **2025**: Continued promotion of Attribution Insights as a differentiator, with expanded documentation and case studies published on the GaleForce Digital blog.
-- **2025–2026**: No funding or acquisition activity reported; platform continues as an independent product under GaleForce Digital.
+- **2026-04-27:** Blog post on 2026 media buying trends describes GAiL as built into GaleForceMedia; it does not announce new features. ([source](https://galeforcedigital.com/?p=26431))
+- **2023-10-16:** Announced a patent-pending AI technology for GaleForceMedia that recommends media mixes, budgets and KPIs. ([source](https://markets.financialcontent.com/startribune/article/newsdirect-2023-10-16-galeforcemedia-introduces-ai-assisted-media-buying-and-planning))
+
+No funding, acquisition or dated 2025–2026 product launches were found.
+
+## Sources
+
+- GaleForce Digital homepage: https://galeforcedigital.com/ (accessed Nov 2026)
+- GaleForceMedia product page: https://galeforcedigital.com/galeforcemedia/ (accessed Nov 2026)
+- GaleForce blog, "Media Buying Trends to Watch in 2026": https://galeforcedigital.com/?p=26431 (accessed Nov 2026)
+- News Direct release, GaleForceMedia AI-assisted buying and planning (Oct 2023): https://markets.financialcontent.com/startribune/article/newsdirect-2023-10-16-galeforcemedia-introduces-ai-assisted-media-buying-and-planning (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 

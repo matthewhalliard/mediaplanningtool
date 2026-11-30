@@ -1,9 +1,9 @@
 ---
 id: recast
 title: Recast
-seoTitle: "Recast MMM Pricing 2026: Bayesian Mix Modeling Costs"
-h1: "Recast MMM Pricing 2026: Bayesian Mix Modeling Costs"
-description: "Recast uses Bayesian MMM with custom enterprise pricing. GeoLift testing from $100/mo. Compare vs. Measured, Northbeam, and Mutinex for MMM."
+seoTitle: "Recast Review: Bayesian MMM Pricing and GeoLift Costs"
+h1: "Recast Review: Bayesian MMM Pricing and GeoLift Costs"
+description: "Recast MMM is custom-priced. GeoLift geo testing is free for six months, then $100/month or $1,000/year. Compare vs. Measured, Northbeam and Mutinex."
 tags:
   - mmm
   - audience-analytics
@@ -25,13 +25,31 @@ functionality:
   - Scenario planning
 pricing: Enterprise
 category: Marketing Mix Modeling Platform
+atAGlance:
+  price: "MMM by quote; GeoLift free for 6 months, then $100/month or $1,000/year (Recast GeoLift docs, Nov 2026)"
+  bestFor: "Brands with enough spend history to run an always-on Bayesian MMM and back it with geo experiments."
+  strengths:
+    - "Bayesian MMM with uncertainty ranges and weekly or on-demand refreshes"
+    - "Low-cost GeoLift geo testing that feeds results back into the MMM"
+    - "Multi-stage and upper-funnel modeling, such as video driving branded search"
+    - "Public APIs and an MCP server for querying the model from Claude"
+  drawbacks:
+    - "No published price for the MMM"
+    - "Needs clean, consistent historical data to be useful"
+    - "Outputs need statistical interpretation and stakeholder education"
+  alternatives:
+    - "measured"
+    - "google-meridian"
+    - "meta-robyn"
+    - "multinex"
+lastChecked: 2026-11-30
 ---
 
 **Recast is a Bayesian marketing mix modeling platform that helps brands measure incremental media impact, forecast performance, and optimize budget allocation across digital and offline channels.**
 
-Recast is built for marketers who have outgrown last-click attribution but still need a practical operating model for media decisions. Its core product is a proprietary Bayesian MMM platform with weekly model validation, uncertainty intervals, channel-level response curves, and scenario planning. Recast also offers GeoLift, a geo-based incrementality testing product that can calibrate model assumptions with real experiments.
+Recast is built for marketers who have outgrown last-click attribution but still need a practical operating model for media decisions. Its core product is a proprietary Bayesian MMM with weekly automated (or on-demand) refreshes, uncertainty intervals, channel-level response curves, forecasting and scenario planning. Recast also sells GeoLift by Recast, a standalone geo-based incrementality testing product whose results can feed back into the MMM.
 
-Unlike dashboard-only attribution tools, Recast is designed for teams making large budget decisions across paid search, paid social, TV, CTV, retail media, affiliates, promotions, email, and offline factors. The platform is especially relevant for DTC brands, consumer subscription companies, marketplaces, and omnichannel advertisers that need to understand total media contribution after privacy changes have weakened user-level tracking.
+Unlike dashboard-only attribution tools, Recast is designed for teams making large budget decisions across paid search, paid social, TV, CTV, retail media, affiliates, promotions, email, and offline factors. Recast says it serves Fortune 500, CPG, fintech, pharmaceutical and DTC brands; named clients include Block, Canva, PODS, Rocket Money, Harry's and the Los Angeles Times. The company is based in Brooklyn, New York.
 
 ## What is Recast?
 
@@ -76,7 +94,7 @@ This is especially useful for marketers defending brand or video budgets. Instea
 
 ### GeoLift Incrementality Testing
 
-GeoLift is Recast's geo-based incrementality testing product. It compares test and control geographies to measure the lift caused by a media change, channel launch, budget increase, or campaign pause. The results can then calibrate the MMM, improving confidence in the model's estimates.
+GeoLift by Recast is a standalone geo-based incrementality testing product. Recast prices it separately from the MMM: free for six months with no card required, then $100 per month or $1,000 per year. In March 2026 Recast added Precision Preview, which shows expected ROI or CPA confidence intervals at different test budgets before a test starts. It compares test and control geographies to measure the lift caused by a media change, channel launch, budget increase, or campaign pause. The results can then calibrate the MMM, improving confidence in the model's estimates.
 
 The reason this matters is simple: MMMs are models, and models need ground truth. Without experiments, an MMM may confuse correlation with causation, especially in channels where spend rises at the same time as demand. Geo testing gives marketers an empirical check. If the model predicts that a channel should drive a certain lift, a geo experiment can test whether that lift actually appears in exposed markets.
 
@@ -146,11 +164,14 @@ That matters for decisions such as cutting a channel, scaling spend, or defendin
 
 ## Pricing
 
-Recast does not publish standard pricing. It is an enterprise SaaS and service-supported MMM platform with custom quotes based on model complexity, number of markets, data scope, refresh cadence, experiment needs, and support requirements. Recast's GeoLift product has been positioned with lower entry pricing than full MMM, but full Recast deployments should be evaluated as a significant annual measurement investment.
+Recast does not publish pricing for its MMM; the site offers a demo request, and certified consulting partners ("Operators") may use different pricing models. GeoLift by Recast is priced publicly:
 
-For context, enterprise MMM platforms and managed MMM engagements often range from tens of thousands to several hundred thousand dollars per year, depending on scope. A single-market DTC model is very different from a global omnichannel brand model with multiple products, offline channels, retail media, and custom experiments.
+| Product | Price |
+|------|-------|
+| **Recast MMM** | Custom quote |
+| **GeoLift by Recast** | Free for six months (no card, no auto-renewal), then $100/month or $1,000/year |
 
-Factors that influence Recast pricing include:
+Factors likely to influence an MMM quote include:
 
 - Number of brands, regions, products, or business units modeled
 - Data granularity and refresh cadence
@@ -163,9 +184,7 @@ Teams evaluating Recast should budget not only for software but also for interna
 
 ## User Reviews
 
-Recast does not have the same public review footprint as broad SaaS tools on G2 or Capterra. That is common for enterprise MMM vendors because buying decisions are usually made through referrals, case studies, measurement teams, and executive evaluation rather than self-serve review marketplaces.
-
-Public discussion around Recast tends to emphasize its statistical rigor, Bayesian methodology, and willingness to explain the weaknesses of simplistic attribution. The company is also active in MMM education, including comparisons with open-source frameworks such as Meta Robyn and Google's LightweightMMM.
+Recast has little presence on public review sites, so we do not quote a rating. Its homepage carries testimonials from PODS, Harry's, GetYourGuide, Lume and Negative, and Recast says it is SOC 2 compliant and a badged Meta Measurement Partner. The company publishes a lot of MMM education, including comparisons with open-source frameworks such as [Meta Robyn](/meta-robyn) and [Google Meridian](/google-meridian).
 
 Common strengths associated with Recast:
 
@@ -198,7 +217,7 @@ Choose Keen when the organization wants a more accessible planning interface and
 
 ### Recast vs Nielsen MMM
 
-Nielsen offers marketing mix modeling and measurement services for large advertisers, often as a managed service built on its broader media measurement footprint. Recast is a more specialized, modern MMM company centered on Bayesian modeling, weekly validation, and interactive scenario planning. Nielsen may be more familiar to large CPG and TV-heavy advertisers; Recast may appeal more to growth-oriented brands looking for a nimble platform approach.
+Nielsen offers marketing mix modeling and measurement services for large advertisers, often as a managed service built on its broader media measurement footprint. Recast is a more specialized, modern MMM company centered on Bayesian modeling, forecast validation, and interactive scenario planning. Nielsen may be more familiar to large CPG and TV-heavy advertisers; Recast may appeal more to growth-oriented brands looking for a nimble platform approach.
 
 Choose Nielsen when legacy media measurement alignment, large-enterprise procurement, or existing Nielsen relationships matter. Choose Recast when the priority is Bayesian uncertainty, faster iteration, and a platform that marketing teams can use more actively for planning decisions.
 
@@ -208,11 +227,11 @@ Choose Nielsen when legacy media measurement alignment, large-enterprise procure
 
 Choose Northbeam when the primary need is day-to-day performance attribution across digital campaigns. Choose Recast when the question is incrementality and portfolio allocation: how much to spend by channel, which channels are saturated, and what total business impact marketing is driving.
 
-### Recast vs Optimine
+### Recast vs OptiMine
 
-[Optimine](/optimine) provides marketing mix modeling and budget optimization with an emphasis on actionable planning for brand teams. Recast overlaps strongly in MMM and scenario planning, but differentiates through its Bayesian methodology, uncertainty communication, and GeoLift calibration. Both are relevant alternatives for brands trying to replace last-click reporting with a more durable measurement system.
+[OptiMine](/optimine), acquired by Uptempo in August 2025, provides MMM down to ad and campaign level across digital and traditional media. Recast overlaps in MMM and scenario planning, and differentiates through its Bayesian methodology, uncertainty communication and GeoLift calibration.
 
-Choose Optimine if the organization wants an established MMM vendor with accessible planning workflows. Choose Recast if the team specifically wants Bayesian modeling, transparent uncertainty intervals, and experiment-calibrated MMM.
+Choose OptiMine if the organization already uses Uptempo for planning and budgeting or needs ad-level MMM across offline media. Choose Recast if the team specifically wants Bayesian modeling, transparent uncertainty intervals and experiment-calibrated MMM.
 
 ### Recast vs Marketing Mix Modeling Consultants
 
@@ -222,12 +241,8 @@ Choose consultants when the business problem is unusual, the organization needs 
 
 ## Recent Updates (2025–2026)
 
-- **Late 2025:** Recast released a multi-stage MMM framework for modeling complex customer journeys where upper-funnel media influences lower-funnel conversions over time.
-- **September 2025:** Recast launched GeoLift, a geo-based incrementality testing product for validating and calibrating MMM outputs with real experiments.
-- **2025:** Recast continued publishing educational content comparing Bayesian MMM with open-source alternatives such as Robyn and LightweightMMM.
-- **2025:** Recast emphasized weekly forecast validation and uncertainty reduction as core product differentiators.
-- **2026:** Recast appeared in industry lists of notable MMM platforms for brands evaluating privacy-resilient measurement.
-- **2025–2026:** The broader MMM category continued gaining attention as marketers dealt with signal loss, platform attribution limits, and CFO pressure for incrementality evidence.
+- **2026-07-21:** CTV platform Jamloop added Recast's GeoLift methodology to its campaigns for market-level incrementality measurement. ([source](https://ppc.land/jamloop-measures-3-224-incremental-subscriptions-at-365-roas-on-ctv/))
+- **2026-03-12:** Added Precision Preview to GeoLift by Recast, showing expected ROI or CPA confidence intervals at different test budgets before launch. ([source](https://getrecast.com/precision-preview/))
 
 ## Frequently Asked Questions
 
@@ -241,7 +256,7 @@ Nielsen MMM is often delivered as a large managed-service measurement engagement
 
 **How much does Recast cost?**
 
-Recast does not publish standard pricing. Full MMM deployments are custom enterprise engagements and should be expected to cost materially more than lightweight analytics tools. Pricing depends on model scope, markets, channels, data complexity, refresh cadence, and whether GeoLift testing is included.
+Recast does not publish pricing for its MMM, which is quoted on request. GeoLift by Recast is free for six months, then $100 per month or $1,000 per year.
 
 **Is Recast a SaaS or a service?**
 
@@ -261,18 +276,29 @@ Yes, Recast can work for B2B if the company has enough historical data, marketin
 
 **Who founded Recast?**
 
-Recast was co-founded by Michael Kaminsky and Tomás Hoz de Vila. The company is known for its technical focus on Bayesian marketing mix modeling and for publishing educational material on modern MMM methodology.
+Recast was founded by Michael Kaminsky and Tom Vladeck. The company is based in Brooklyn, New York, and is known for its technical focus on Bayesian marketing mix modeling and for publishing educational material on MMM methodology.
 
 **Is Recast better than Northbeam?**
 
 Recast and [Northbeam](/northbeam) solve different measurement problems. Northbeam is stronger for tactical digital attribution and e-commerce reporting. Recast is stronger for strategic incrementality and portfolio-level budget allocation across channels, including offline and privacy-constrained media. Many teams evaluate them based on whether they need day-to-day campaign attribution or quarterly budget optimization.
+
+## Sources
+
+- Recast homepage: https://getrecast.com/ (accessed Nov 2026)
+- Recast company and methodology information: https://getrecast.com/recast-llm-information/ (accessed Nov 2026)
+- GeoLift by Recast product page: https://getrecast.com/geolift-by-recast/ (accessed Nov 2026)
+- GeoLift by Recast docs, subscription management: https://geolift-docs.getrecast.com/docs/subscription-management (accessed Nov 2026)
+- Recast, "Introducing Precision Preview in GeoLift by Recast" (March 12, 2026): https://getrecast.com/precision-preview/ (accessed Nov 2026)
+- PPC Land, Jamloop and Recast CTV incrementality (July 21, 2026): https://ppc.land/jamloop-measures-3-224-incremental-subscriptions-at-365-roas-on-ctv/ (accessed Nov 2026)
 
 ## Explore More Media Planning Tools
 
 - **[Measured](/measured)** — Incrementality testing platform for direct experimental measurement of media effectiveness
 - **[Keen](/keen)** — Marketing investment intelligence for accessible budget optimization and scenario planning
 - **[Northbeam](/northbeam)** — Multi-touch attribution and spend optimization for DTC and e-commerce brands
-- **[Optimine](/optimine)** — Marketing mix modeling and budget optimization for brand teams
+- **[OptiMine](/optimine)** — Marketing mix modeling, now part of Uptempo
+- **[Google Meridian](/google-meridian)** — Google's open-source MMM framework
+- **[Meta Robyn](/meta-robyn)** — Meta's open-source MMM package
 - **[Akkio](/akkio)** — AI analytics platform for media agencies with predictive modeling and reporting automation
 - **[Nielsen Media Impact](/nielsen-media-impact)** — Nielsen's cross-media reach and frequency planning tool
 - **[Comscore](/comscore)** — Cross-platform measurement and audience intelligence
