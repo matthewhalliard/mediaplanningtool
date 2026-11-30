@@ -89,6 +89,12 @@
             <span v-for="w in WEEKS" :key="w" class="px text-[10px] text-center text-[var(--muted)]">W{{ w }}</span>
           </div>
           <p class="text-sm text-[var(--muted)] mt-3">Bar height is buying demand by week. Gold weeks are the ones that matter.</p>
+          <p class="px text-[11px] text-[var(--pink)] mt-4 mb-1.5">Competitor activity</p>
+          <div class="grid grid-cols-8 gap-1.5 items-end h-10" aria-hidden="true">
+            <span v-for="(c, w) in competition" :key="w" class="comp-bar" :style="{ height: `${Math.max(8, c * 100)}%` }"></span>
+          </div>
+          <p class="text-sm text-[var(--muted)] mt-2">When rivals are loud, your brand ads work less hard. Fight for the peak, or own the quiet weeks.</p>
+          <p class="sr-only">Competitor activity by week: {{ competition.map((c, i) => `week ${i + 1} ${Math.round(c * 100)}%`).join(', ') }}.</p>
           <p class="sr-only">Demand by week: {{ brief.demand.map((d, i) => `week ${i + 1} ${d.toFixed(1)}x`).join(', ') }}.</p>
         </article>
 
@@ -232,10 +238,11 @@
         <h2 class="px screen-title">Set the tactics</h2>
         <button type="button" class="btn btn-gold" @click="go('budget')">Budgets & flights ▶</button>
       </div>
-      <p class="text-[var(--muted)] mb-2">For each channel, choose where it runs, when it runs, and what it says.</p>
-      <p class="text-sm mb-5" :class="distinctMessages <= 2 ? 'text-[var(--green)]' : distinctMessages >= 4 ? 'text-[var(--orange)]' : 'text-[var(--muted)]'">
-        {{ distinctMessages }} creative message{{ distinctMessages === 1 ? '' : 's' }} across the plan.
-        {{ distinctMessages <= 2 ? 'Integrated campaign: +10% brand effect.' : distinctMessages >= 4 ? 'Fragmented: −10% brand effect. Fewer messages reinforce each other.' : 'Two or fewer messages would reinforce each other.' }}
+      <p class="text-[var(--muted)] mb-2">For each channel, choose where it runs, when it runs, and which creative idea it carries.</p>
+      <p class="text-sm mb-5" :class="distinctCreatives <= 2 ? 'text-[var(--green)]' : distinctCreatives >= 4 ? 'text-[var(--orange)]' : 'text-[var(--muted)]'">
+        {{ distinctCreatives }} creative idea{{ distinctCreatives === 1 ? '' : 's' }} across the plan.
+        {{ distinctCreatives <= 2 ? 'Integrated campaign: +10% brand effect.' : distinctCreatives >= 4 ? 'Fragmented: −10% brand effect. Fewer ideas reinforce each other.' : 'Running one or two ideas everywhere would reinforce them.' }}
+        <span class="text-[var(--muted)]">But the same idea everywhere also wears out faster.</span>
       </p>
 
       <div class="space-y-4">
@@ -265,14 +272,21 @@
             </div>
           </template>
 
-          <p class="px text-[11px] text-[var(--muted)] mb-1.5">Creative message</p>
-          <div class="opts opts-5" role="radiogroup" :aria-label="`${CHANNEL_BY_KEY[k].name} creative message`">
-            <button v-for="m in MESSAGES" :key="m.key" type="button" role="radio" :aria-checked="tactics[k]!.message === m.key" class="opt" :class="{ on: tactics[k]!.message === m.key }" @click="tactics[k]!.message = m.key">
-              <span class="font-semibold block text-sm">{{ m.name }}</span>
-              <span class="block text-xs text-[var(--muted)]">{{ m.blurb }}</span>
-              <span class="flex flex-wrap gap-1 mt-1.5">
-                <span v-if="m.bestChannels.includes(k)" class="eff up">Suits {{ CHANNEL_BY_KEY[k].name }}</span>
-                <span v-if="m.bestRole === tactics[k]!.role" class="eff up">Fits the role</span>
+          <p class="px text-[11px] text-[var(--muted)] mb-1.5">Creative · {{ FORMAT_LABEL[CHANNEL_FORMAT[k]] }}</p>
+          <div class="creatives" role="radiogroup" :aria-label="`${CHANNEL_BY_KEY[k].name} creative`">
+            <button v-for="c in conceptsFor(brief, k)" :key="c.id" type="button" role="radio" :aria-checked="tactics[k]!.creative === c.id" class="concept" :class="{ on: tactics[k]!.creative === c.id }" @click="tactics[k]!.creative = c.id">
+              <span class="concept-thumb" aria-hidden="true">{{ c.emoji }}</span>
+              <span class="min-w-0">
+                <span class="font-semibold block">{{ c.name }}</span>
+                <span class="block text-xs text-[var(--muted)] italic">{{ c.logline }}</span>
+                <span class="block text-xs mt-1.5"><span class="px text-[10px] text-[var(--cyan)]">On {{ CHANNEL_BY_KEY[k].name }} ▸</span> {{ c.executions[CHANNEL_FORMAT[k]] }}</span>
+                <span class="flex flex-wrap gap-1 mt-2 items-center">
+                  <span class="eff">{{ MESSAGE_BY_KEY[c.message].name }}</span>
+                  <span v-for="t in creativeTags(c, k)" :key="t.label" class="eff" :class="t.cls">{{ t.label }}</span>
+                </span>
+                <span class="flex items-center gap-1.5 mt-1.5 text-[11px] text-[var(--muted)]" :title="`Focus group with ${audience.label}. Small sample: treat it as a hint.`">
+                  Focus group <Pips :n="focusGroup(c)" :label="`Focus group ${focusGroup(c)} of 5`" />
+                </span>
               </span>
             </button>
           </div>
@@ -387,8 +401,53 @@
 
       <div class="flex items-center gap-2 mb-5">
         <div class="progress flex-1"><span :style="{ width: `${(run.week / WEEKS) * 100}%` }"></span></div>
-        <button type="button" class="tool" :class="{ on: fast }" :aria-pressed="fast" @click="fast = !fast">⏩ Fast</button>
+        <button type="button" class="tool" :class="{ on: auto }" :aria-pressed="auto" title="Play the weeks automatically" @click="auto = !auto">{{ auto ? '⏸ Auto' : '▶ Auto' }}</button>
       </div>
+
+      <!-- This week's report -->
+      <article v-if="run.week === 0" class="panel week-card mb-5">
+        <p class="px text-[11px] text-[var(--cyan)] mb-1">Campaign is live</p>
+        <p class="mb-3">Your plan is trafficked and the first impressions are about to serve. Each week you'll get a report on what happened and why. Take your time with it.</p>
+        <button type="button" class="btn btn-gold" @click="nextWeek()">▶ Run week 1</button>
+      </article>
+      <article v-else class="panel week-card mb-5" aria-live="polite">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+          <h4 class="px text-lg text-[var(--gold)]">Week {{ run.week }} report<span v-if="brief.weekLabels[run.week - 1]" class="text-[var(--muted)] text-sm"> · {{ brief.weekLabels[run.week - 1] }}</span></h4>
+          <span class="text-sm tabular-nums text-[var(--muted)]">
+            {{ int(runResult?.weeks[run.week - 1]?.trueConv ?? 0) }} incremental {{ brief.unit }} ·
+            {{ compact(runResult?.weeks[run.week - 1]?.mentions ?? 0) }} mentions
+          </span>
+        </div>
+        <ul class="space-y-2 mb-4">
+          <li v-for="(l, i) in story(run.week - 1)" :key="i" class="story" :class="`t-${l.tone}`"><span aria-hidden="true">{{ l.icon }}</span><span>{{ l.text }}</span></li>
+        </ul>
+        <div class="overflow-x-auto -mx-1 px-1 mb-4">
+          <table class="w-full text-xs min-w-[520px]">
+            <thead>
+              <tr class="px text-[10px] text-[var(--muted)] text-left">
+                <th class="py-1 pr-2 font-normal">Channel</th>
+                <th class="py-1 pr-2 font-normal">Spend</th>
+                <th class="py-1 pr-2 font-normal">Real {{ brief.unit.split(' ')[0] }}</th>
+                <th class="py-1 pr-2 font-normal">Platform says</th>
+                <th class="py-1 pr-2 font-normal">Creative</th>
+                <th class="py-1 font-normal">Freshness</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="c in runResult?.weeks[run.week - 1]?.diag.channels ?? []" :key="c.k" class="border-t border-[var(--line-soft)]">
+                <td class="py-1.5 pr-2 whitespace-nowrap"><span aria-hidden="true">{{ CHANNEL_BY_KEY[c.k].emoji }}</span> {{ CHANNEL_BY_KEY[c.k].name }}</td>
+                <td class="py-1.5 pr-2 tabular-nums" :class="c.belowMin ? 'text-[var(--orange)]' : ''">{{ usd(c.spend) }}</td>
+                <td class="py-1.5 pr-2 tabular-nums">{{ int(c.trueConv) }}</td>
+                <td class="py-1.5 pr-2 tabular-nums text-[var(--muted)]">{{ int(c.dashConv) }}</td>
+                <td class="py-1.5 pr-2">{{ getConcept(brief, c.creative).name }}</td>
+                <td class="py-1.5"><span class="fresh"><span :style="{ width: `${Math.min(c.channelWear, c.creativeWear) * 100}%` }" :class="Math.min(c.channelWear, c.creativeWear) < 0.75 ? 'worn' : ''"></span></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <button v-if="run.week < WEEKS" type="button" class="btn btn-gold" :disabled="!!pendingEvent || review" @click="nextWeek()">▶ Run week {{ run.week + 1 }}</button>
+        <button v-else type="button" class="btn btn-gold" @click="nextWeek()">▶ See the wrap report</button>
+      </article>
 
       <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <div>
@@ -422,16 +481,25 @@
       </div>
       <p class="text-xs text-[var(--muted)]">{{ capitalize(brief.unit) }} by week, from the client's own data.</p>
 
-      <ul v-if="run.log.length" class="mt-5 space-y-1.5 text-sm">
-        <li v-for="(l, i) in run.log" :key="i" class="flex gap-2"><span class="px text-[11px] text-[var(--muted)] pt-0.5">W{{ l.week + 1 }}</span><span>{{ l.text }}</span></li>
-      </ul>
+      <details v-if="run.week > 1" class="mt-5 panel">
+        <summary class="px text-[12px] text-[var(--cyan)] cursor-pointer">Earlier weeks</summary>
+        <div class="space-y-3 mt-3">
+          <div v-for="w in run.week - 1" :key="w">
+            <p class="px text-[11px] text-[var(--muted)] mb-1">Week {{ w }}</p>
+            <ul class="space-y-1 text-sm">
+              <li v-for="(l, i) in story(w - 1)" :key="i" class="story" :class="`t-${l.tone}`"><span aria-hidden="true">{{ l.icon }}</span><span>{{ l.text }}</span></li>
+              <li v-for="(l, i) in run.log.filter((x) => x.week === w - 1)" :key="`log${i}`" class="story t-info"><span aria-hidden="true">📌</span><span>{{ l.text }}</span></li>
+            </ul>
+          </div>
+        </div>
+      </details>
 
       <!-- Optimization review -->
       <div v-if="review" class="fixed inset-0 z-50 overflow-y-auto bg-black/70 flex items-start sm:items-center justify-center p-3 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="rv-title">
         <div class="dialog dialog-wide">
           <p class="px text-[11px] text-[var(--cyan)] mb-1">Optimization review · after week {{ run.week }}</p>
           <h4 id="rv-title" class="text-xl font-semibold mb-1">How's it going?</h4>
-          <p class="text-sm text-[var(--muted)] mb-4">Re-weight what's left of the budget, swap creative or properties, or pause a channel. Changes apply from week {{ run.week + 1 }}. Remember: the platform numbers are last-click.</p>
+          <p class="text-sm text-[var(--muted)] mb-4">Re-weight what's left of the budget, swap creative or properties, or pause a channel. Changes apply from week {{ run.week + 1 }}. Your research team now has in-market reads on every creative idea (shown in the creative menus). A new creative starts fresh. The platform numbers are still last-click.</p>
 
           <div class="space-y-3">
             <div v-for="k in reviewRows" :key="k" class="review-row" :style="{ '--c': color(k) }">
@@ -439,7 +507,7 @@
                 <span class="font-semibold"><span aria-hidden="true">{{ CHANNEL_BY_KEY[k].emoji }}</span> {{ CHANNEL_BY_KEY[k].name }}</span>
                 <span class="text-xs text-[var(--muted)] tabular-nums">
                   {{ usd(runSoFar(k).spend) }} spent · platform {{ int(runSoFar(k).dash) }} {{ brief.unit.split(' ')[0] }} ·
-                  <span :class="runSoFar(k).freq > 6 ? 'text-[var(--orange)]' : ''">freq {{ runSoFar(k).freq.toFixed(1) }}{{ runSoFar(k).freq > 6 ? ' ⚠ wearing out' : '' }}</span> ·
+                  <span :class="runSoFar(k).fresh < 0.75 ? 'text-[var(--orange)]' : ''">{{ Math.round(runSoFar(k).fresh * 100) }}% fresh{{ runSoFar(k).fresh < 0.75 ? ' ⚠' : '' }}</span> ·
                   {{ compact(runSoFar(k).mentions) }} mentions
                 </span>
               </div>
@@ -449,8 +517,8 @@
                   <input v-model.number="reviewWeights[k]" type="range" min="0" max="100" step="5" class="flex-1 accent-[var(--gold)]" :aria-label="`${CHANNEL_BY_KEY[k].name} share of remaining budget`" />
                   <span class="tabular-nums w-14 text-right">{{ reviewWeights[k] === 0 ? 'Paused' : usd(reviewDollars(k)) }}</span>
                 </label>
-                <select v-model="reviewTactics[k]!.message" class="sel" :aria-label="`${CHANNEL_BY_KEY[k].name} creative`">
-                  <option v-for="m in MESSAGES" :key="m.key" :value="m.key">{{ m.name }}</option>
+                <select v-model="reviewTactics[k]!.creative" class="sel" :aria-label="`${CHANNEL_BY_KEY[k].name} creative`">
+                  <option v-for="c in conceptsFor(brief, k)" :key="c.id" :value="c.id">{{ c.name }} · {{ inMarket(c) }}</option>
                 </select>
                 <select v-model="reviewTactics[k]!.property" class="sel" :aria-label="`${CHANNEL_BY_KEY[k].name} property`">
                   <option v-for="p in PROPERTIES[k]" :key="p.id" :value="p.id">{{ p.name }}</option>
@@ -516,6 +584,33 @@
         </div>
       </div>
 
+      <div v-if="report.drivers.length" class="panel">
+        <h3 class="px panel-title">🔬 What drove your score</h3>
+        <p class="text-sm text-[var(--muted)] mb-4">We re-ran your campaign with one thing changed at a time.</p>
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+          <div>
+            <p class="px text-[11px] text-[var(--green)] mb-2">What worked</p>
+            <ul class="space-y-2">
+              <li v-for="d in report.drivers.filter((x) => x.kind === 'helped').slice(0, 3)" :key="d.label" class="driver">
+                <span class="flex justify-between gap-2"><strong>{{ d.label }}</strong><span class="tabular-nums text-[var(--green)] whitespace-nowrap">+{{ d.delta.toLocaleString('en-US') }}</span></span>
+                <span class="text-xs text-[var(--muted)]">{{ d.detail }}</span>
+              </li>
+              <li v-if="!report.drivers.some((x) => x.kind === 'helped')" class="text-sm text-[var(--muted)]">Nothing stood out.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="px text-[11px] text-[var(--orange)] mb-2">Points you left on the table</p>
+            <ul class="space-y-2">
+              <li v-for="d in report.drivers.filter((x) => x.kind === 'missed').slice(0, 3)" :key="d.label" class="driver">
+                <span class="flex justify-between gap-2"><strong>{{ d.label }}</strong><span class="tabular-nums text-[var(--orange)] whitespace-nowrap">+{{ d.delta.toLocaleString('en-US') }}</span></span>
+                <span class="text-xs text-[var(--muted)]">{{ d.detail }}</span>
+              </li>
+              <li v-if="!report.drivers.some((x) => x.kind === 'missed')" class="text-sm text-[var(--muted)]">Hard to improve on. Nice.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
       <div class="panel">
         <h3 class="px panel-title">📣 Share your plan</h3>
         <pre class="share">{{ shareText }}</pre>
@@ -531,7 +626,7 @@
         <p class="mb-5 text-[var(--muted)]">
           Platforms claimed {{ int(report.result.dashConv) }} {{ brief.unit }} with last-click attribution.
           The incrementality read (what wouldn't have happened without the ads) says {{ int(report.result.trueConv) }}.
-          Search and retail take credit for sales other channels created.
+          {{ planKeys(report.finalPlan).some((k) => k === 'search' || k === 'retail') ? 'Search and retail take credit for sales other channels created, while brand channels do the work and get almost none.' : 'Last-click hands the credit to whatever was touched last, and brand channels get almost none of it.' }}
         </p>
         <div class="space-y-4">
           <div v-for="row in attributionRows" :key="row.key">
@@ -597,12 +692,12 @@
 <script setup lang="ts">
 import { computed, defineComponent, h, nextTick, onBeforeUnmount, reactive, ref, shallowRef, watch } from 'vue';
 import {
-  AUDIENCE_NOTES, BRIEFS, CHANNELS, CHANNEL_BY_KEY, DAYPARTS, DAYPART_BY_KEY, DAYPART_CHANNELS, MESSAGES, MESSAGE_BY_KEY,
+  AUDIENCE_NOTES, BRIEFS, CHANNELS, CHANNEL_BY_KEY, CHANNEL_FORMAT, DAYPARTS, DAYPART_BY_KEY, DAYPART_CHANNELS, FORMAT_LABEL, MESSAGE_BY_KEY,
   PROPERTIES, ROLES, ROLE_BY_KEY, WEEKS, WEIGHTS,
-  blendedCpm, calibrate, channelRatings, clonePlan, comparisonField, defaultTactic, drawEvents, emptyMods,
-  hashString, parResult, planKeys, planTotal, scoreRun, searchCapacity, simulate, sum,
+  COMPETITION, analyzeRun, blendedCpm, calibrate, channelRatings, clonePlan, comparisonField, conceptsFor, defaultTactic, drawEvents, emptyMods,
+  getConcept, hashString, parResult, planKeys, planTotal, resonanceOf, scoreRun, searchCapacity, simulate, sum,
 } from './mediaPlanModel';
-import type { ChannelKey, EventChoice, GameEvent, Modifiers, Plan, Property, Role, Setup, SimResult, Tactic, Tactics } from './mediaPlanModel';
+import type { ChannelKey, Concept, Driver, EventChoice, GameEvent, Modifiers, Plan, Property, Role, Setup, SimResult, Tactic, Tactics } from './mediaPlanModel';
 
 // ---------------------------------------------------------------- small pieces
 const Pips = defineComponent({
@@ -649,6 +744,7 @@ const briefIndex = ref(dailyIndex);
 const seed = ref(hashString(`events:${dateKey}`));
 const brief = computed(() => BRIEFS[briefIndex.value]);
 const maxDemand = computed(() => Math.max(...brief.value.demand));
+const competition = computed(() => COMPETITION[brief.value.id] ?? Array(WEEKS).fill(0.4));
 const cal = computed(() => calibrate(brief.value));
 const par = computed(() => parResult(brief.value));
 
@@ -732,7 +828,7 @@ function addChannel(k: ChannelKey, role?: Role) {
   if (rows.value.includes(k) || rows.value.length >= 6) return;
   const r = role ?? CHANNEL_BY_KEY[k].goodRoles[0];
   lanes[r].push(k);
-  tactics[k] = defaultTactic(k, r);
+  tactics[k] = defaultTactic(brief.value, k, r);
   blocks[k] = Array(WEEKS).fill(0);
 }
 function removeChannel(k: ChannelKey) {
@@ -747,9 +843,9 @@ function moveLane(k: ChannelKey, dir: -1 | 1) {
   lanes[ROLES[from].key] = lanes[ROLES[from].key].filter((x) => x !== k);
   lanes[ROLES[to].key].push(k);
   const t = tactics[k]!;
-  const wasDefault = t.message === defaultTactic(k, t.role).message;
+  const wasDefault = t.creative === defaultTactic(brief.value, k, t.role).creative;
   t.role = ROLES[to].key;
-  if (wasDefault) t.message = defaultTactic(k, t.role).message;
+  if (wasDefault) t.creative = defaultTactic(brief.value, k, t.role).creative;
 }
 const funnelHint = computed(() => {
   if (!rows.value.length) return '';
@@ -793,7 +889,29 @@ function cartCancel() {
 }
 
 // ---------------------------------------------------------------- 4. tactics
-const distinctMessages = computed(() => new Set(rows.value.map((k) => tactics[k]?.message)).size);
+const distinctCreatives = computed(() => new Set(rows.value.map((k) => tactics[k]?.creative)).size);
+function creativeTags(c: Concept, k: ChannelKey) {
+  const tags: { label: string; cls: string }[] = [];
+  const msg = MESSAGE_BY_KEY[c.message];
+  if (msg.bestChannels.includes(k)) tags.push({ label: `Suits ${CHANNEL_BY_KEY[k].name}`, cls: 'up' });
+  if (tactics[k] && msg.bestRole === tactics[k]!.role) tags.push({ label: 'Fits the role', cls: 'up' });
+  if (c.buzz >= 1.3) tags.push({ label: 'Shareable', cls: 'up' });
+  if (c.wear >= 1.3) tags.push({ label: 'Wears out fast', cls: 'down' });
+  else if (c.wear <= 0.8) tags.push({ label: 'Long-lasting', cls: 'up' });
+  if (c.message === 'launch') tags.push({ label: 'Strongest in weeks 1–3', cls: '' });
+  return tags;
+}
+/** A small, noisy focus group: usually right, sometimes a star off. */
+function focusGroup(c: Concept) {
+  const res = resonanceOf(c, audience.value.id);
+  const noise = [-1, 0, 0, 0, 1][hashString(`${brief.value.id}:${c.id}:${audience.value.id}`) % 5];
+  return Math.max(1, Math.min(5, Math.round((res - 0.75) / 0.15) + 1 + noise));
+}
+/** The in-market read, available from the first optimization review. */
+function inMarket(c: Concept) {
+  const res = resonanceOf(c, runSetup.value.audience.id);
+  return res >= 1.2 ? 'landing strong' : res >= 1.0 ? 'doing OK' : 'not landing';
+}
 function effectTags(p: Property, k: ChannelKey) {
   const tags: { label: string; cls: string }[] = [];
   const updown = (v: number, hi: number, lo: number, up: string, down: string, upGood = true) => {
@@ -914,7 +1032,7 @@ const resolved = new Set<string>();
 const reviewed = new Set<number>();
 const pendingEvent = shallowRef<GameEvent | null>(null);
 const runVersion = ref(0);
-const fast = ref(false);
+const auto = ref(false);
 
 const runResult = computed(() => {
   void runVersion.value;
@@ -926,6 +1044,53 @@ const runResult = computed(() => {
 const baseline = (w: number) => (par.value.trueConv / WEEKS) * brief.value.demand[w] * 1.5;
 const posWeek = (i: number) => baseline(i) + (runResult.value?.weeks[i]?.trueConv ?? 0);
 const posMax = computed(() => Math.max(1, ...Array.from({ length: WEEKS }, (_, i) => posWeek(i))));
+
+// ---------------------------------------------------------------- weekly report
+interface StoryLine { icon: string; text: string; tone: 'good' | 'bad' | 'info' }
+/** Turn one week's diagnostics into a few plain-language lines about what happened and why. */
+function story(w: number): StoryLine[] {
+  const r = runResult.value;
+  if (!r || w < 0 || !r.weeks[w]) return [];
+  const d = r.weeks[w].diag;
+  const prev = w > 0 ? r.weeks[w - 1].diag : null;
+  const aud = runSetup.value.audience.label.toLowerCase();
+  const unit = brief.value.unit;
+  const lines: StoryLine[] = [];
+  const label = brief.value.weekLabels[w];
+  if (!d.channels.length) lines.push({ icon: '💤', tone: 'bad', text: 'Nothing ran this week. Awareness is fading about 20% a week while you are dark.' });
+  if (d.demand >= 1.3) lines.push({ icon: '🛒', tone: 'info', text: `Demand peak${label ? ` (${label})` : ''}: shoppers are out in force, ${d.demand.toFixed(1)}× a normal week. Every exposure converts better.` });
+  else if (d.demand <= 0.8) lines.push({ icon: '🐢', tone: 'info', text: `A slow week for the category (${d.demand.toFixed(1)}× normal). Brand building still counts; sales will be soft.` });
+  if (d.competition >= 0.7) lines.push({ icon: '🥊', tone: 'bad', text: `Competitors are loud this week. Your brand-building works about ${Math.round((1 - 1 / (1 + 0.5 * d.competition)) * 100)}% less hard.` });
+  else if (d.competition <= 0.3 && d.channels.length) lines.push({ icon: '🤫', tone: 'good', text: 'Competitors are quiet. Your ads have room to stand out.' });
+  for (const c of d.channels) {
+    const ch = CHANNEL_BY_KEY[c.k];
+    const cn = getConcept(brief.value, c.creative).name;
+    if (c.belowMin) lines.push({ icon: '⚠️', tone: 'bad', text: `${ch.name} is underfunded: ${usd(c.spend)} against a ${usd(ch.minWeekly)} weekly minimum, so it bought half the impressions it should have.` });
+    if (c.cappedPct > 0.1) lines.push({ icon: '🔍', tone: 'bad', text: `Search ran out of searches: ${Math.round(c.cappedPct * 100)}% of its budget bought nothing. Brand channels grow the number of people searching.` });
+    const firstOutingOfCreative = !r.weeks.slice(0, w).some((x) => x.diag.channels.some((y) => y.creative === c.creative));
+    if (firstOutingOfCreative) {
+      if (c.resonance >= 1.2) lines.push({ icon: '💥', tone: 'good', text: `"${cn}" is landing with ${aud}. People are remembering it.` });
+      else if (c.resonance <= 0.9) lines.push({ icon: '😐', tone: 'bad', text: `"${cn}" isn't landing with ${aud}. You can swap it at the next review.` });
+    }
+    const before = prev?.channels.find((x) => x.k === c.k);
+    if (c.creativeWear < 0.75 && (!before || before.creativeWear >= 0.75 || before.creative !== c.creative)) {
+      lines.push({ icon: '😴', tone: 'bad', text: `"${cn}" is wearing out: it's ${Math.round(c.creativeWear * 100)}% as effective as when it launched. A fresh idea would reset it.` });
+    }
+    if (c.channelWear < 0.7 && (!before || before.channelWear >= 0.7)) {
+      lines.push({ icon: '🔁', tone: 'bad', text: `${ch.name} keeps reaching the same people. It's ${Math.round(c.channelWear * 100)}% as effective as week one.` });
+    }
+    if (w >= 1 && (c.k === 'search' || c.k === 'retail') && c.dashConv > 2.2 * Math.max(1, c.trueConv)) {
+      const shownBefore = r.weeks.slice(0, w).some((x) => x.diag.channels.some((y) => y.k === c.k && y.dashConv > 2.2 * Math.max(1, y.trueConv)));
+      if (!shownBefore) lines.push({ icon: '🤔', tone: 'info', text: `The platform credits ${ch.name} with ${int(c.dashConv)} ${unit} this week. Only about ${int(c.trueConv)} wouldn't have happened anyway.` });
+    }
+  }
+  const top = [...d.channels].sort((a, b) => b.trueConv - a.trueConv)[0];
+  if (top && top.trueConv > 0) lines.push({ icon: '🏆', tone: 'good', text: `Biggest real driver: ${CHANNEL_BY_KEY[top.k].name}, with ${int(top.trueConv)} incremental ${unit}.` });
+  const totalMentions = sum(d.channels.map((c) => c.mentions));
+  const loud = [...d.channels].sort((a, b) => b.mentions - a.mentions)[0];
+  if (loud && totalMentions > 0 && loud.mentions / totalMentions > 0.5) lines.push({ icon: '📣', tone: 'good', text: `Most talked about: ${CHANNEL_BY_KEY[loud.k].name} ("${getConcept(brief.value, loud.creative).name}").` });
+  return lines.slice(0, 7);
+}
 
 const live = computed(() => {
   const r = runResult.value;
@@ -964,22 +1129,43 @@ function launch() {
   review.value = false;
   run.week = 0;
   run.log = [];
-  fast.value = false;
   runVersion.value++;
   stage.value = 'run';
-  track('game_launched', { channels: planKeys(plan.value).join(','), audience: audience.value.id });
-  later(step, 400);
+  track('game_launched', {
+    channels: planKeys(plan.value).join(','),
+    audience: audience.value.id,
+    tactics: JSON.stringify(Object.fromEntries(rows.value.map((k) => [k, tactics[k]]))),
+    blocks: JSON.stringify(Object.fromEntries(rows.value.map((k) => [k, blocks[k]]))),
+  });
+  afterGate();
 }
 
-function step() {
-  if (stage.value !== 'run') return;
-  if (run.week >= WEEKS) { finish(); return; }
-  if ([2, 4, 6].includes(run.week) && !reviewed.has(run.week)) { openReview(); return; }
+// The flight is turn-based: the player runs each week. Reviews and events
+// interrupt before the week they affect. Auto mode just presses the button.
+function gate(): boolean {
+  if (run.week >= WEEKS) return false;
+  if ([2, 4, 6].includes(run.week) && !reviewed.has(run.week)) { openReview(); return true; }
   const ev = events.find((e) => e.week === run.week && !resolved.has(e.id));
-  if (ev) { pendingEvent.value = ev; return; }
-  run.week++;
-  later(step, fast.value ? 150 : 800);
+  if (ev) { pendingEvent.value = ev; return true; }
+  return false;
 }
+function afterGate() {
+  if (!gate() && auto.value) scheduleAuto();
+}
+function scheduleAuto() {
+  stopTimers();
+  later(() => { if (stage.value === 'run' && auto.value && !review.value && !pendingEvent.value) nextWeek(); }, 4000);
+}
+function nextWeek() {
+  if (stage.value !== 'run' || review.value || pendingEvent.value) return;
+  if (run.week >= WEEKS) { finish(); return; }
+  run.week++;
+  afterGate();
+}
+watch(auto, (on) => {
+  if (on && stage.value === 'run' && !review.value && !pendingEvent.value) scheduleAuto();
+  else if (!on) stopTimers();
+});
 
 function choose(c: EventChoice) {
   const ev = pendingEvent.value;
@@ -992,7 +1178,7 @@ function choose(c: EventChoice) {
   pendingEvent.value = null;
   runVersion.value++;
   track('game_event_choice', { event: ev.id, choice: c.label });
-  later(step, fast.value ? 150 : 400);
+  afterGate();
 }
 
 // Optimization reviews after weeks 2, 4 and 6.
@@ -1014,13 +1200,15 @@ function openReview() {
   for (const k of Object.keys(reviewTactics) as ChannelKey[]) delete reviewTactics[k];
   for (const k of reviewRows.value) {
     reviewWeights[k] = Math.round((remainingOf(k) / total) * 100 / 5) * 5;
-    reviewTactics[k] = { ...(runSetup.value.tactics[W]?.[k] ?? defaultTactic(k)) };
+    reviewTactics[k] = { ...(runSetup.value.tactics[W]?.[k] ?? defaultTactic(brief.value, k)) };
   }
   review.value = true;
 }
 function runSoFar(k: ChannelKey) {
   const c = reviewStats.value?.byChannel[k];
-  return { spend: c?.spend ?? 0, dash: c?.dashConv ?? 0, freq: c?.frequency ?? 0, mentions: c?.mentions ?? 0 };
+  const lastWeek = reviewStats.value?.weeks[run.week - 1]?.diag.channels.find((x) => x.k === k);
+  const fresh = lastWeek ? Math.min(lastWeek.channelWear, lastWeek.creativeWear) : 1;
+  return { spend: c?.spend ?? 0, dash: c?.dashConv ?? 0, freq: c?.frequency ?? 0, mentions: c?.mentions ?? 0, fresh };
 }
 const reviewWeightTotal = computed(() => reviewRows.value.reduce((s, k) => s + (reviewWeights[k] ?? 0), 0));
 const reviewDollars = (k: ChannelKey) => (reviewWeightTotal.value ? (remainingTotal.value * (reviewWeights[k] ?? 0)) / reviewWeightTotal.value : 0);
@@ -1046,15 +1234,15 @@ function applyReview() {
   }
   const t = runSetup.value.tactics.map((x) => ({ ...x }));
   for (const k of reviewRows.value) {
-    const before = t[W]?.[k] ?? defaultTactic(k);
+    const before = t[W]?.[k] ?? defaultTactic(brief.value, k);
     const after = reviewTactics[k]!;
-    if (after.message !== before.message) changes.push(`${CHANNEL_BY_KEY[k].name} creative → ${MESSAGE_BY_KEY[after.message].name}`);
+    if (after.creative !== before.creative) changes.push(`${CHANNEL_BY_KEY[k].name} creative → "${getConcept(brief.value, after.creative).name}"`);
     if (after.property !== before.property) changes.push(`${CHANNEL_BY_KEY[k].name} → ${PROPERTIES[k].find((p) => p.id === after.property)?.name}`);
     for (let w = W; w < WEEKS; w++) t[w] = { ...t[w], [k]: { ...after } };
   }
   runSetup.value = { ...runSetup.value, tactics: t };
   run.log.push({ week: W - 1, text: changes.length ? `🔧 Optimization: ${changes.join('; ')}.` : '🔧 Optimization review: no changes.' });
-  track('game_review', { week: W, changes: changes.length });
+  track('game_review', { week: W, changes: changes.length, detail: changes.join('; ') });
   closeReview();
 }
 function skipReview() {
@@ -1065,11 +1253,11 @@ function closeReview() {
   reviewed.add(run.week);
   review.value = false;
   runVersion.value++;
-  later(step, fast.value ? 150 : 400);
+  afterGate();
 }
 
 // ---------------------------------------------------------------- report
-interface Report { result: SimResult; finalPlan: Plan; score: ReturnType<typeof scoreRun> }
+interface Report { result: SimResult; finalPlan: Plan; score: ReturnType<typeof scoreRun>; drivers: Driver[] }
 const report = shallowRef<Report | null>(null);
 const newHigh = ref(false);
 
@@ -1080,7 +1268,8 @@ function finish() {
     const result = simulate(b, runPlan.value, runMods, cal.value, runSetup.value);
     const field = comparisonField(b, events);
     const score = scoreRun(b, runPlan.value, result, mood.value, field);
-    report.value = { result, finalPlan: runPlan.value, score };
+    const drivers = analyzeRun(b, runPlan.value, runSetup.value, runMods, mood.value);
+    report.value = { result, finalPlan: runPlan.value, score, drivers };
     newHigh.value = false;
     if (mode.value === 'daily') {
       try {
@@ -1141,10 +1330,10 @@ const flowMax = computed(() => Math.max(1, ...flowRows(report.value?.finalPlan ?
 const planSummary = computed(() => {
   const final = runSetup.value.tactics[WEEKS - 1] ?? {};
   return flowRows(report.value?.finalPlan ?? {}).map(({ key }) => {
-    const t: Tactic = final[key] ?? defaultTactic(key);
+    const t: Tactic = final[key] ?? defaultTactic(brief.value, key);
     const prop = PROPERTIES[key].find((p) => p.id === t.property)?.name ?? '';
     const dp = DAYPART_CHANNELS.includes(key) ? ` · ${DAYPART_BY_KEY[t.daypart].name}` : '';
-    return { key, text: `${ROLE_BY_KEY[t.role].name} · ${prop}${dp} · "${MESSAGE_BY_KEY[t.message].name}"` };
+    return { key, text: `${ROLE_BY_KEY[t.role].name} · ${prop}${dp} · "${getConcept(brief.value, t.creative).name}"` };
   });
 });
 
@@ -1392,7 +1581,7 @@ function retry() {
 .choice:hover::before, .choice:focus-visible::before { content: '▶'; position: absolute; left: 0.5rem; top: 0.65rem; color: var(--gold); font-size: 11px; }
 
 /* report */
-.score { font-size: clamp(64px, 18vw, 112px); line-height: 1; color: var(--gold); text-shadow: 5px 5px 0 var(--pink), 10px 10px 0 var(--line); }
+.score { font-size: clamp(40px, 13vw, 104px); overflow-wrap: anywhere; line-height: 1; color: var(--gold); text-shadow: 5px 5px 0 var(--pink), 10px 10px 0 var(--line); }
 .grade { font-size: 22px; padding: 0.25rem 0.8rem; background: var(--pink); color: var(--line); border: 3px solid var(--line); }
 .share { font-family: inherit; font-size: 13px; white-space: pre-wrap; background: #0e0c24; border: 2px solid var(--line); padding: 0.9rem; margin-bottom: 0.9rem; overflow-x: auto; }
 .attr { display: grid; grid-template-columns: 40px 1fr 56px; align-items: center; gap: 0.5rem; font-size: 12px; margin-top: 3px; }
@@ -1434,7 +1623,7 @@ function retry() {
 
 /* tactics */
 .tactic-card { border-left: 8px solid var(--c); }
-.opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.4rem; }
+.opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 0.4rem; }
 .opts-5 { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
 .opt { text-align: left; padding: 0.5rem 0.6rem; background: var(--panel2); border: 2px solid var(--line); min-width: 0; }
 .opt:hover { border-color: var(--muted); }
@@ -1456,4 +1645,25 @@ function retry() {
 .par-track { position: relative; height: 14px; background: var(--cell); border: 2px solid var(--line); }
 .par-bar { position: absolute; left: 0; top: 0; bottom: 0; }
 .par-line { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); }
+
+/* creatives */
+.creatives { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 0.5rem; }
+.concept { display: flex; gap: 0.7rem; text-align: left; padding: 0.65rem; background: var(--panel2); border: 2px solid var(--line); min-width: 0; }
+.concept:hover { border-color: var(--muted); }
+.concept.on { border-color: var(--gold); background: #3a3270; box-shadow: inset 0 0 0 1px var(--gold); }
+.concept-thumb { flex: 0 0 auto; display: grid; place-items: center; width: 3.2rem; height: 3.2rem; font-size: 1.7rem; background: #0e0c24; border: 2px solid var(--line-soft); box-shadow: inset 0 0 0 2px #1c1840; }
+.concept.on .concept-thumb { border-color: var(--gold); }
+
+/* week report */
+.week-card { border-left: 6px solid var(--gold); }
+.story { display: flex; gap: 0.6rem; line-height: 1.45; }
+.story.t-bad span:last-child { color: #ffc9a8; }
+.story.t-good span:last-child { color: #c9ffd4; }
+.fresh { display: block; width: 64px; height: 8px; background: var(--cell); border: 1px solid var(--line); }
+.fresh span { display: block; height: 100%; background: var(--green); }
+.fresh span.worn { background: var(--orange); }
+.driver { display: block; background: var(--panel2); border: 2px solid var(--line); padding: 0.5rem 0.65rem; }
+.driver > span { display: flex; }
+.driver > span + span { display: block; margin-top: 0.15rem; }
+.comp-bar { display: block; width: 100%; background: var(--pink); opacity: 0.75; }
 </style>

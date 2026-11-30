@@ -7,6 +7,11 @@
 // against the moments that matter, and last-click attribution over-crediting
 // the bottom of the funnel.
 
+import { COMPETITION, CREATIVES, FORMAT_LABEL } from './mediaPlanCreative';
+import type { Concept, Format } from './mediaPlanCreative';
+export { COMPETITION, CREATIVES, FORMAT_LABEL };
+export type { Concept, Format };
+
 export const WEEKS = 8;
 
 export type AudienceKey = 'genz' | 'parents' | 'b2b' | 'over55' | 'adults';
@@ -76,7 +81,7 @@ export const CHANNELS: Channel[] = [
   },
   {
     key: 'search', wear: 20, name: 'Paid search', emoji: '🔍', blurb: 'Captures demand. Cannot create it.',
-    cpm: 45, minWeekly: 1_000, aw: 0.15, cv: 9, incrementality: 0.35, ownCredit: 1, stealCredit: 0.35,
+    cpm: 45, minWeekly: 1_000, aw: 0.15, cv: 6, incrementality: 0.35, ownCredit: 1, stealCredit: 0.35,
     goodRoles: ['conversion'], buzz: 0,
     fit: { genz: 0.5, parents: 0.5, b2b: 0.5, over55: 0.5, adults: 0.5 },
     tools: [{ name: 'Adobe Advertising', href: '/adobe-advertising-cloud' }, { name: 'Pixis', href: '/pixis' }],
@@ -229,35 +234,66 @@ export const MESSAGES: Message[] = [
 ];
 export const MESSAGE_BY_KEY = Object.fromEntries(MESSAGES.map((m) => [m.key, m])) as Record<MessageKey, Message>;
 
-export interface Tactic { role: Role; property: string; daypart: DaypartKey; message: MessageKey }
+export interface Tactic { role: Role; property: string; daypart: DaypartKey; creative: string }
 export type Tactics = Partial<Record<ChannelKey, Tactic>>;
 
+/** The ad format each channel runs. */
+export const CHANNEL_FORMAT: Record<ChannelKey, Format> = {
+  tv: 'video', ctv: 'video', olv: 'video', social: 'social', search: 'text', audio: 'audio', ooh: 'static', retail: 'text', linkedin: 'social',
+};
+
+/** The fallback creative: always available, never great. */
+export const HOUSE_AD: Concept = {
+  id: 'house', name: 'House ad', emoji: '📄', message: 'product',
+  logline: 'A straightforward ad the in-house team made. Nobody hates it. Nobody remembers it.',
+  executions: { video: 'A product shot and a logo.', audio: 'A plain 30-second read.', static: 'Logo, product, tagline.', social: 'A product photo with a caption.', text: 'A standard search ad.' },
+  resonance: {}, wear: 1, buzz: 0.6,
+};
+const HOUSE_RESONANCE = 0.85;
+
+export function getConcept(brief: Brief, id: string): Concept {
+  return (CREATIVES[brief.id] ?? []).find((c) => c.id === id) ?? HOUSE_AD;
+}
+/** Creatives that have an execution for this channel's format, plus the house ad. */
+export function conceptsFor(brief: Brief, k: ChannelKey): Concept[] {
+  const f = CHANNEL_FORMAT[k];
+  return [...(CREATIVES[brief.id] ?? []).filter((c) => c.executions[f]), HOUSE_AD];
+}
+export const resonanceOf = (c: Concept, audienceId: string) => c.resonance[audienceId] ?? HOUSE_RESONANCE;
+
 const ROLE_DEFAULT_MESSAGE: Record<Role, MessageKey> = { awareness: 'story', consideration: 'product', conversion: 'offer' };
-export function defaultTactic(k: ChannelKey, role?: Role): Tactic {
+export function defaultTactic(brief: Brief, k: ChannelKey, role?: Role): Tactic {
   const r = role ?? CHANNEL_BY_KEY[k].goodRoles[0];
-  return { role: r, property: PROPERTIES[k][0].id, daypart: 'balanced', message: ROLE_DEFAULT_MESSAGE[r] };
+  const options = conceptsFor(brief, k);
+  const creative = (options.find((c) => c.message === ROLE_DEFAULT_MESSAGE[r]) ?? options[0]).id;
+  return { role: r, property: PROPERTIES[k][0].id, daypart: 'balanced', creative };
 }
 
 /** Multipliers a channel's tactic applies this week. */
-export function tacticEffect(k: ChannelKey, t: Tactic, aud: AudienceKey, week: number, distinctMessages: number) {
+export function tacticEffect(brief: Brief, k: ChannelKey, t: Tactic, aud: AudienceOption, week: number, distinctCreatives: number) {
   const ch = CHANNEL_BY_KEY[k];
   const role = ROLE_BY_KEY[t.role];
   const prop = PROPERTIES[k].find((p) => p.id === t.property) ?? PROPERTIES[k][0];
   const dp = DAYPART_CHANNELS.includes(k) ? DAYPART_BY_KEY[t.daypart] : null;
-  const msg = MESSAGE_BY_KEY[t.message];
+  let concept = getConcept(brief, t.creative);
+  if (!concept.executions[CHANNEL_FORMAT[k]]) concept = HOUSE_AD;
+  const msg = MESSAGE_BY_KEY[concept.message];
+  const res = resonanceOf(concept, aud.id);
   const roleFit = ch.goodRoles.includes(t.role) ? 1 : 0.8;
   const msgRole = msg.bestRole === t.role ? 1.1 : 1;
   const msgChan = msg.bestChannels.includes(k) ? 1.15 : 1;
-  const dpFit = dp && dp.bestFor.includes(aud) ? 1.25 : 1;
-  const launch = t.message === 'launch' ? (week < 3 ? 1.25 : 0.8) : 1;
-  // One or two messages across the plan reinforce each other; four or more fragment it.
-  const integration = distinctMessages <= 2 ? 1.1 : distinctMessages >= 4 ? 0.9 : 1;
+  const dpFit = dp && dp.bestFor.includes(aud.key) ? 1.25 : 1;
+  const launch = concept.message === 'launch' ? (week < 3 ? 1.25 : 0.8) : 1;
+  // One or two big ideas across the plan reinforce each other; four or more fragment it.
+  const integration = distinctCreatives <= 2 ? 1.1 : distinctCreatives >= 4 ? 0.9 : 1;
   return {
+    concept,
+    resonance: res,
     cpm: role.cpm * prop.cpm * (dp?.cpm ?? 1),
-    fit: prop.fit?.[aud] ?? 1,
-    aw: role.aw * prop.aw * (dp?.aw ?? 1) * dpFit * roleFit * msg.aw * msgRole * msgChan * launch * integration,
-    cv: role.cv * prop.cv * (dp?.cv ?? 1) * dpFit * roleFit * msg.cv * msgRole * msgChan,
-    buzz: role.buzz * prop.buzz * msg.buzz * msgChan * launch,
+    fit: prop.fit?.[aud.key] ?? 1,
+    aw: role.aw * prop.aw * (dp?.aw ?? 1) * dpFit * roleFit * msg.aw * msgRole * msgChan * launch * integration * res,
+    cv: role.cv * prop.cv * (dp?.cv ?? 1) * dpFit * roleFit * msg.cv * msgRole * msgChan * res,
+    buzz: role.buzz * prop.buzz * msg.buzz * msgChan * launch * res * concept.buzz,
     incr: prop.incr ?? 1,
   };
 }
@@ -285,7 +321,7 @@ export interface Setup {
 
 export function referenceSetup(brief: Brief, keys: ChannelKey[]): Setup {
   const t: Tactics = {};
-  for (const k of keys) t[k] = defaultTactic(k);
+  for (const k of keys) t[k] = defaultTactic(brief, k);
   return { audience: brief.audiences[0], tactics: Array.from({ length: WEEKS }, () => ({ ...t })) };
 }
 
@@ -617,7 +653,28 @@ export interface WeekResult {
   trueConv: number; // incremental conversions this week
   dashConv: number; // last-click dashboard conversions this week
   mentions: number; // social mentions and word of mouth this week
+  diag: WeekDiag;
 }
+
+/** What happened to one channel in one week: the raw material for the weekly report. */
+export interface ChannelWeek {
+  k: ChannelKey;
+  spend: number;
+  imps: number;
+  belowMin: boolean;
+  /** Share of effectiveness left after the audience has seen this channel a lot (1 = fresh). */
+  channelWear: number;
+  /** Share of effectiveness left after people have seen this creative a lot (1 = fresh). */
+  creativeWear: number;
+  resonance: number;
+  creative: string;
+  /** Share of search budget that bought nothing because searches ran out. */
+  cappedPct: number;
+  trueConv: number;
+  dashConv: number;
+  mentions: number;
+}
+export interface WeekDiag { competition: number; demand: number; channels: ChannelWeek[] }
 
 export interface ChannelResult {
   spend: number; impressions: number; reachPct: number; frequency: number;
@@ -649,6 +706,7 @@ const SYNERGY = 12; // every 12 points of awareness lift adds 100% to response
 const SAT = 2.5; // useful weekly exposures per person before returns flatten
 const SEARCH_BASE_RATE = 0.012; // weekly searches per person in the core audience, before any advertising
 const EARNED = 0.4; // how much buzz feeds awareness
+const CREATIVE_STAMINA = 8; // exposures per person before a normal creative is ~63% worn out
 
 /** Weekly search impressions available, given current awareness lift. Search demand comes from the core market. */
 export const searchCapacity = (brief: Brief, liftPts: number, week: number) =>
@@ -660,7 +718,9 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
   const aud = st.audience;
   const U = aud.universe;
   const c = cal ?? calibrate(brief);
-  const tacticOf = (k: ChannelKey, w: number) => st.tactics[w]?.[k] ?? defaultTactic(k);
+  const tacticOf = (k: ChannelKey, w: number) => st.tactics[w]?.[k] ?? defaultTactic(brief, k);
+  const competition = COMPETITION[brief.id] ?? Array(WEEKS).fill(0.4);
+  const creativeCum: Record<string, number> = {};
   const cumImps: Partial<Record<ChannelKey, number>> = {};
   const pools: Partial<Record<ChannelKey, number>> = {};
   const byChannel: SimResult['byChannel'] = {};
@@ -677,7 +737,13 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
   for (let w = 0; w < WEEKS; w++) {
     let spendW = 0, impsW = 0, awPoints = 0, buzzW = 0;
     const live = keys.filter((k) => (plan[k]![w] ?? 0) > 0);
-    const distinct = new Set(live.map((k) => tacticOf(k, w).message)).size;
+    const distinct = new Set(live.map((k) => tacticOf(k, w).creative)).size;
+    const comp = competition[w];
+    // Competitor clutter: your ads fight for attention. Hits brand-building hardest.
+    const clutterAw = 1 / (1 + 0.5 * comp);
+    const clutterCv = 1 / (1 + 0.15 * comp);
+    const chWeek: ChannelWeek[] = [];
+    const creativeAdds: Record<string, number> = {};
     const rawConv: Partial<Record<ChannelKey, number>> = {};
     const incr: Partial<Record<ChannelKey, number>> = {};
     const buzzBy: Partial<Record<ChannelKey, number>> = {};
@@ -687,14 +753,17 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       rawConv[k] = 0;
       incr[k] = ch.incrementality;
       if (s <= 0) continue;
-      const te = tacticEffect(k, tacticOf(k, w), aud.key, w, distinct);
+      const te = tacticEffect(brief, k, tacticOf(k, w), aud, w, distinct);
       const cpm = ch.cpm * te.cpm * aud.cpm * (mods.cpm[k]?.[w] ?? 1);
       let imps = (s / cpm) * 1000 * (mods.delivery[k]?.[w] ?? 1);
-      if (s < ch.minWeekly) imps *= 0.5;
+      const belowMin = s < ch.minWeekly;
+      if (belowMin) imps *= 0.5;
+      let cappedPct = 0;
       if (k === 'search') {
         const cap = searchCapacity(brief, lift, w);
         if (imps > cap) {
-          byChannel[k]!.wasted += s * (1 - cap / imps);
+          cappedPct = 1 - cap / imps;
+          byChannel[k]!.wasted += s * cappedPct;
           imps = cap;
           searchCapped = true;
         }
@@ -704,12 +773,17 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       // Diminishing returns twice over: within the week (beyond ~SAT exposures per
       // person extra impressions do little) and across the flight (wear-out).
       const wear = Math.exp(-(cumImps[k] ?? 0) / pool / ch.wear);
-      const eff = pool * SAT * (1 - Math.exp(-imps / (pool * SAT))) * wear;
+      // The same creative tires people out across every channel it runs on.
+      const cid = te.concept.id;
+      const creativeWear = Math.exp(-(creativeCum[cid] ?? 0) / (U * CREATIVE_STAMINA / te.concept.wear));
+      creativeAdds[cid] = (creativeAdds[cid] ?? 0) + imps;
+      const eff = pool * SAT * (1 - Math.exp(-imps / (pool * SAT))) * wear * creativeWear;
       const power = mods.power[k]?.[w] ?? 1;
-      awPoints += (eff * ch.aw * te.aw * power * mods.awAll[w]) / U;
+      awPoints += (eff * ch.aw * te.aw * power * mods.awAll[w] * clutterAw) / U;
       buzzBy[k] = (eff * ch.buzz * te.buzz * power) / U;
       buzzW += buzzBy[k]!;
-      rawConv[k] = (eff / 1000) * ch.cv * te.cv * power * aud.propensity;
+      rawConv[k] = (eff / 1000) * ch.cv * te.cv * power * aud.propensity * clutterCv;
+      chWeek.push({ k, spend: s, imps, belowMin, channelWear: wear, creativeWear, resonance: te.resonance, creative: cid, cappedPct, trueConv: 0, dashConv: 0, mentions: 0 });
       incr[k] = Math.min(1, ch.incrementality * te.incr);
       cumImps[k]! += imps;
       byChannel[k]!.spend += s;
@@ -717,6 +791,7 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       spendW += s;
       impsW += imps;
     }
+    for (const [cid, add] of Object.entries(creativeAdds)) creativeCum[cid] = (creativeCum[cid] ?? 0) + add;
     A = A * AW_DECAY + awPoints + buzzW * EARNED;
     lift = MAX_LIFT * (1 - Math.exp(-A / c.kappa));
     // Awareness makes every channel convert better, up to a point.
@@ -737,6 +812,8 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       byChannel[k]!.trueConv += trueBy[k]!;
       byChannel[k]!.dashConv += d;
       byChannel[k]!.mentions += (buzzBy[k] ?? 0) * U * c.buzzScale;
+      const cw = chWeek.find((x) => x.k === k);
+      if (cw) { cw.trueConv = trueBy[k]!; cw.dashConv = d; cw.mentions = (buzzBy[k] ?? 0) * U * c.buzzScale; }
       dashW += d;
     }
 
@@ -751,6 +828,7 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       trueConv: trueW,
       dashConv: dashW,
       mentions: buzzW * U * c.buzzScale,
+      diag: { competition: comp, demand: brief.demand[w], channels: chWeek },
     });
   }
 
@@ -1166,7 +1244,7 @@ export function randomSetup(brief: Brief, plan: Plan, rnd: () => number): Setup 
   for (const k of planKeys(plan)) {
     const ch = CHANNEL_BY_KEY[k];
     const role = rnd() < 0.75 ? pick(ch.goodRoles) : pick(ROLES).key;
-    t[k] = { role, property: pick(PROPERTIES[k]).id, daypart: pick(DAYPARTS).key, message: pick(MESSAGES).key };
+    t[k] = { role, property: pick(PROPERTIES[k]).id, daypart: pick(DAYPARTS).key, creative: pick(conceptsFor(brief, k)).id };
   }
   return { audience: pick(brief.audiences), tactics: Array.from({ length: WEEKS }, () => ({ ...t })) };
 }
@@ -1216,4 +1294,86 @@ export function scoreRun(brief: Brief, finalPlan: Plan, result: SimResult, mood:
     grade: grade(total),
     pct: field ? percentile(field, index) : undefined,
   };
+}
+
+// ---------------------------------------------------------------- post-campaign analysis
+
+export interface Driver {
+  /** Positive = this helped you (or would have); sign relative to what you did. */
+  delta: number;
+  kind: 'helped' | 'missed';
+  label: string;
+  detail: string;
+}
+
+/**
+ * What drove the score: re-run the final plan with one thing changed at a
+ * time and measure the difference in points.
+ */
+export function analyzeRun(brief: Brief, plan: Plan, setup: Setup, mods: Modifiers, mood: number): Driver[] {
+  const cal = calibrate(brief);
+  const mult = 1 + (brief.ask.check(plan) ? 0.1 : 0) + mood * 0.03;
+  const pts = (p: Plan, st: Setup) => Math.round(outcomeIndex(brief, simulate(brief, p, mods, cal, st)) * 10_000 * mult);
+  const base = pts(plan, setup);
+  const keys = planKeys(plan);
+  const name = (k: ChannelKey) => CHANNEL_BY_KEY[k].name;
+  const out: Driver[] = [];
+  const minGain = Math.max(250, base * 0.03);
+
+  // Audience: would another one have done better?
+  for (const a of brief.audiences) {
+    if (a.id === setup.audience.id) continue;
+    const d = pts(plan, { ...setup, audience: a }) - base;
+    if (d > minGain) out.push({ delta: d, kind: 'missed', label: `Target ${a.label.toLowerCase()}`, detail: `Same plan aimed at ${a.label.toLowerCase()} instead of ${setup.audience.label.toLowerCase()}.` });
+    else if (d < -minGain * 2) out.push({ delta: -d, kind: 'helped', label: `Picking ${setup.audience.label.toLowerCase()}`, detail: `${a.label} would have scored ${Math.abs(d).toLocaleString('en-US')} fewer points.` });
+  }
+
+  // Creative: best alternative idea per channel.
+  for (const k of keys) {
+    const current = setup.tactics[WEEKS - 1]?.[k]?.creative;
+    let best: { id: string; d: number } | null = null;
+    for (const c of conceptsFor(brief, k)) {
+      if (c.id === current) continue;
+      const tactics = setup.tactics.map((t) => ({ ...t, [k]: { ...(t[k] ?? defaultTactic(brief, k)), creative: c.id } }));
+      const d = pts(plan, { ...setup, tactics }) - base;
+      if (!best || d > best.d) best = { id: c.id, d };
+    }
+    if (best && best.d > minGain) {
+      const from = getConcept(brief, current ?? 'house').name;
+      out.push({ delta: best.d, kind: 'missed', label: `"${getConcept(brief, best.id).name}" on ${name(k)}`, detail: `Instead of "${from}". It lands better with this audience or suits ${name(k)} better.` });
+    }
+  }
+
+  // Underfunded weeks: concentrate the same money into fewer, fully funded weeks.
+  for (const k of keys) {
+    const row = plan[k]!;
+    const min = CHANNEL_BY_KEY[k].minWeekly;
+    if (!row.some((s) => s > 0 && s < min)) continue;
+    const total = sum(row);
+    const n = Math.max(1, Math.min(WEEKS, Math.floor(total / min)));
+    const weeks = [...Array(WEEKS).keys()].sort((a, b) => (row[b] > 0 ? 1 : 0) - (row[a] > 0 ? 1 : 0) || brief.demand[b] - brief.demand[a]).slice(0, n);
+    const p = clonePlan(plan);
+    p[k] = row.map((_, w) => (weeks.includes(w) ? total / n : 0));
+    const d = pts(p, setup) - base;
+    if (d > minGain) out.push({ delta: d, kind: 'missed', label: `Fund ${name(k)} properly`, detail: `It ran below its ${'$' + Math.round(min / 1000)}K/week minimum. The same money in ${n} full week${n === 1 ? '' : 's'} buys twice the impressions.` });
+  }
+
+  // Each channel's contribution: move its money to the others and see what you'd lose.
+  if (keys.length > 1) {
+    for (const k of keys) {
+      const p = clonePlan(plan);
+      const others = keys.filter((x) => x !== k);
+      const otherTotal = others.reduce((s2, x) => s2 + sum(p[x]!), 0) || 1;
+      const freed = sum(p[k]!);
+      for (const x of others) p[x] = p[x]!.map((v) => v * (1 + freed / otherTotal));
+      delete p[k];
+      const d = pts(p, setup) - base;
+      if (d < -minGain) out.push({ delta: -d, kind: 'helped', label: `${name(k)} pulled its weight`, detail: `Without it (money spread across the rest) you'd have scored ${Math.abs(d).toLocaleString('en-US')} fewer points.` });
+      else if (d > minGain) out.push({ delta: d, kind: 'missed', label: `Drop ${name(k)}`, detail: `Its money did more spread across your other channels.` });
+    }
+  }
+
+  // Keep the strongest entry for each label.
+  const seen = new Set<string>();
+  return out.sort((a, b) => b.delta - a.delta).filter((d) => (seen.has(d.label) ? false : (seen.add(d.label), true)));
 }
