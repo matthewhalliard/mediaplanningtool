@@ -8,8 +8,9 @@ logo = ""
 iconLogo = "tabler:chart-line"
 
 [general.seo]
-name = "Best Media Planning Tools 2026 — Compare 47+ Platforms"
-description = "Compare 47+ media planning tools side-by-side. See pricing, features, and real reviews for Adobe Advertising Cloud, Trade Desk, DV360, and more. Free in 2026."
+# "{count}" in name or description becomes the number of directory listings.
+name = "Best Media Planning Tools 2026 — Compare {count} Platforms"
+description = "Compare {count} media planning tools side by side: pricing, features and alternatives for Adobe Advertising Cloud, The Trade Desk, DV360 and more. No paid placements."
 url = "https://www.mediaplanningtool.com"
 
 [listings]

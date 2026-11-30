@@ -73,12 +73,12 @@
     },
     {
       "source": "/blog/2026-03-30-bionic-vs-halliard",
-      "destination": "https://www.halliardmedia.com/compare/bionic?utm_source=mediaplanningtool&utm_medium=referral&utm_campaign=directory&utm_content=bionic_article_redirect",
+      "destination": "/bionic",
       "permanent": true
     },
     {
       "source": "/blog/bionic-vs-halliard",
-      "destination": "https://www.halliardmedia.com/compare/bionic?utm_source=mediaplanningtool&utm_medium=referral&utm_campaign=directory&utm_content=bionic_article_redirect",
+      "destination": "/bionic",
       "permanent": true
     },
     {

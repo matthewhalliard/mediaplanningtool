@@ -8,12 +8,19 @@ import Snitcher from "@components/analytics/Snitcher.astro";
 import MetaPixel from "@components/analytics/MetaPixel.astro";
 import { ClientRouter } from "astro:transitions";
 import { getOGImage } from "@util/getOGImage";
+import { getCollection } from "astro:content";
 
 const { title, description, slug, faqSchema, noindex } = Astro.props;
 const siteTitle = themeConfig.general.title;
 
 const calculatedTitle = title || siteTitle;
-const calculatedDescription = description || themeConfig.general.seo.description;
+// The site-wide description may say "{count}"; fill it with the real number of listings
+// so the tool count never drifts from the directory.
+let calculatedDescription = description || themeConfig.general.seo.description;
+if (calculatedDescription.includes("{count}")) {
+  const listingCount = (await getCollection("directory")).length;
+  calculatedDescription = calculatedDescription.replaceAll("{count}", String(listingCount));
+}
 
 // Build canonical URL from the site base + the page slug.
 // When slug is undefined (e.g., homepage), canonical is just the root URL.
