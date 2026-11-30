@@ -1,0 +1,38 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import AppShell from "@components/app/AppShell.astro";
+
+export const prerender = true;
+
+const games = [
+  {
+    href: "/games/media-plan",
+    emoji: "🎯",
+    name: "Media Plan: The Game",
+    blurb: "Get a client brief, build the plan, survive the flight. A new brief every day.",
+  },
+];
+---
+
+<BaseLayout title="Media Planning Games" description="Free browser games for media planners. Build a plan, survive the flight, and share your score." slug="games">
+  <AppShell>
+    <div class="w-full max-w-[1200px] mx-auto px-4 sm:px-6 py-8">
+      <nav class="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400 mb-6">
+        <a href="/" class="hover:text-primary-600 transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-gray-700 dark:text-gray-300">Games</span>
+      </nav>
+      <h1 class="text-4xl md:text-5xl font-semibold tracking-[-0.04em] leading-[1.02] text-gray-900 dark:text-gray-50 mb-3">Media Planning Games</h1>
+      <p class="text-lg text-gray-600 dark:text-gray-300 max-w-3xl mb-10">Short, free games about the real trade-offs of media planning. Play in your browser and share your score.</p>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {games.map((g) => (
+          <a href={g.href} class="block rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-6 hover:border-primary-500 transition-colors">
+            <div class="text-4xl mb-3" aria-hidden="true">{g.emoji}</div>
+            <h2 class="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-1">{g.name}</h2>
+            <p class="text-gray-600 dark:text-gray-300">{g.blurb}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </AppShell>
+</BaseLayout>
