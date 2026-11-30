@@ -122,7 +122,7 @@ Triple Whale is a popular attribution platform for Shopify-native DTC brands, wi
 [Measured](/measured) uses incremental holdout testing as its core methodology—running media dark periods to measure true lift. Northbeam uses statistical modeling and deterministic attribution. Measured's approach is considered the gold standard for incrementality testing but requires budget flexibility; Northbeam provides continuous measurement without holding out media spend.
 
 ### Northbeam vs Rockerbox
-Rockerbox is a multi-touch attribution platform with a focus on DTC brands and clean-room measurement. Northbeam adds MMM+ and Apex optimization on top of MTA. Both serve similar audiences; Northbeam differentiates with its Clicks + Deterministic Views model and the investment backing that signals product roadmap depth.
+[Rockerbox](/rockerbox), now owned by DoubleVerify (acquired March 2025) and sold as DV Rockerbox, is a multi-touch attribution platform with a focus on DTC brands and clean-room measurement. Northbeam adds MMM+ and Apex optimization on top of MTA. Both serve similar audiences; Northbeam differentiates with its Clicks + Deterministic Views model and the investment backing that signals product roadmap depth.
 
 ### Northbeam vs Multinex
 [Multinex](/multinex) targets larger enterprise brands with complex cross-channel media mixes and offers a conversational AI consultant (MAITE). Northbeam starts at $1,500/month and is more accessible for mid-market DTC brands. The two tools serve different market segments, with Northbeam focused on e-commerce performance attribution and Multinex on enterprise MMM at scale.

@@ -9,7 +9,7 @@ tags:
   - audience-analytics
   - fast
   - featured
-link: https://mediabrain.com/
+link: https://www.mediabrain.io/
 heroImage: ./images/mediabrain.png
 featured: true
 targetUsers:
@@ -150,6 +150,7 @@ No public reviews are available on G2 or Capterra for Mediabrain. The platform d
 
 ## Recent Updates (2025–2026)
 
+- **Website**: MediaBrain's site is now mediabrain.io; the old mediabrain.com address redirects to an unrelated site (checked November 2026).
 - **January 2025**: Carol Hinnant joined the Mediabrain board of directors, strengthening the company's media measurement and analytics leadership.
 - **September 2025**: Partnership announced with Kinetiq for media intelligence, integrating Kinetiq's data capabilities into Mediabrain's planning and monitoring platform.
 - **2025–2026**: Continued development of AI forecasting and optimization features, with expanding API capabilities for agency and enterprise integrations.

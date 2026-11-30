@@ -9,7 +9,7 @@ tags:
   - multi-channel
   - audience-analytics
   - marketing-directors
-link: https://www.nielsen.com/solutions/media-planning/commspoint-influence/
+link: https://www.nielsen.com/solutions/media-planning/commspoint/
 heroImage: ./images/commspoint-influence.png
 featured: false
 targetUsers:
@@ -112,6 +112,7 @@ Given the enterprise and specialist nature of the tool, user feedback tends to s
 
 ## Recent Updates (2025–2026)
 
+- **Product page**: Nielsen now presents Commspoint Influence and [Commspoint Journey](/commspoint-journey) together on a single Commspoint page; the old Commspoint Influence page returns a 404 (checked November 2026).
 - **March 2025**: Nielsen published its 2025 Global Media Planning Report, providing benchmark data relevant to Commspoint Influence users planning cross-media campaigns.
 - **August 2025**: Nielsen released cross-media insights guidance ahead of the 2025–2026 Upfronts/NewFronts cycle, informing channel planning decisions for brands using its suite.
 - **Ongoing 2025–2026**: No product-specific feature launches or updates for Commspoint Influence have been publicly announced. Nielsen continues to integrate its planning tools within the broader Nielsen One measurement framework.
