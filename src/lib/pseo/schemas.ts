@@ -170,6 +170,8 @@ export const freeToolSchema = z.object({
         title: z.string(),
         intro: z.string().optional(),
         universe: z.number().positive(),
+        /** Label for total rating points; TRPs when the audience is a target audience. */
+        points_label: z.enum(["GRPs", "TRPs"]).optional(),
         channels: z
           .array(
             z.object({

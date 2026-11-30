@@ -146,7 +146,7 @@
         <p class="text-xs text-gray-500 dark:text-gray-400">per person reached</p>
       </div>
       <div class="rounded-xl border border-gray-200 dark:border-gray-700 p-4">
-        <p class="text-xs font-medium text-gray-600 dark:text-gray-400">GRPs</p>
+        <p class="text-xs font-medium text-gray-600 dark:text-gray-400">{{ pointsLabel || 'GRPs' }}</p>
         <p class="text-2xl font-semibold text-gray-900 dark:text-gray-100 tabular-nums">{{ Math.round(plan.grps).toLocaleString('en-US') }}</p>
         <p class="text-xs text-gray-500 dark:text-gray-400 tabular-nums">{{ short(plan.impressions) }} impressions · ${{ short(plan.budget) }}</p>
       </div>
@@ -241,6 +241,8 @@ const props = defineProps<{
   intro?: string;
   universe: number;
   channels: ChannelInput[];
+  /** What to call total rating points: "GRPs" (default) or "TRPs" against a target audience. */
+  pointsLabel?: string;
 }>();
 
 const MAX_CHANNELS = 6;
