@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: "Are the CPMs and results real?",
-    a: "They are illustrative, round-number benchmarks, not anyone's rate card. The model is built to show real trade-offs (reach vs. frequency, diminishing returns, flighting against demand, last-click over-crediting search) rather than to forecast a real campaign.",
+    a: "The prices are illustrative, round-number benchmarks, not anyone's rate card. How the simulation behaves follows the media planning literature: response that is strongest from the first exposure in the buying window (Ephron, Jones), carryover that differs by channel (Broadbent's adstock), small returns from extra weight on established brands (Lodish), growth from reaching light buyers across the category (Sharp), and brand effects that keep paying after the campaign (Binet & Field). It shows real trade-offs; it does not forecast a real campaign.",
   },
   {
     q: "Is there a new brief every day?",
@@ -91,6 +91,15 @@ const lessons = [
       </div>
 
       <section class="mt-16 max-w-3xl">
+        <h2 class="text-2xl font-semibold tracking-tight text-gray-900 dark:text-gray-50 mb-4">Built on the classics</h2>
+        <ul class="space-y-3 text-gray-700 dark:text-gray-300 list-disc pl-5 mb-12">
+          <li><strong>Erwin Ephron, recency planning.</strong> Most of an ad's sales effect comes from the first exposure close to purchase, so weekly reach and continuity beat piling on frequency. Go dark and you miss whoever was shopping that week.</li>
+          <li><strong>Simon Broadbent, adstock.</strong> Ad effects carry over and fade at different speeds: weeks for TV, days for search and retail media.</li>
+          <li><strong>Lodish et al., How TV Advertising Works.</strong> Extra weight on an established brand rarely moves sales on its own; creative and new news matter more.</li>
+          <li><strong>Byron Sharp, How Brands Grow.</strong> Brands grow by reaching more category buyers, most of them light buyers. Narrow targets cost more, miss, and their heavy buyers were buying anyway, unless the segment really is the category.</li>
+          <li><strong>Binet & Field, The Long and the Short of It.</strong> Activation pays fast and fades; brand building pays slowly and keeps paying. The wrap report credits sales that land after the eight weeks.</li>
+        </ul>
+
         <h2 class="text-2xl font-semibold tracking-tight text-gray-900 dark:text-gray-50 mb-4">FAQ</h2>
         <div class="space-y-5">
           {faqs.map((f) => (

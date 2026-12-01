@@ -160,7 +160,7 @@
       </div>
       <div class="mission mb-5">
         <p class="px text-[11px] text-[var(--gold)] mb-1">{{ brief.objective === 'awareness' ? 'Awareness brief' : 'Sales brief' }}</p>
-        <p v-if="brief.objective === 'sales'">You're scored on <strong>incremental sales</strong>. The research team pulled three segments. Find the one where your money reaches the most likely buyers, not just the most people.</p>
+        <p v-if="brief.objective === 'sales'">You're scored on <strong>incremental sales</strong>: sales that wouldn't have happened without your ads. A concentrated segment looks efficient, but targeting costs more, misses some of its target, and heavy buyers often buy anyway. Does this brand grow by reaching more of the category, or is the segment the category?</p>
         <p v-else>You're scored on <strong>awareness among {{ brief.audiences[0].label.toLowerCase() }}</strong>. Awareness built outside that market doesn't count. Find the segment that covers the market you're judged on.</p>
       </div>
 
@@ -177,6 +177,7 @@
           <span class="evidence"><span class="ev-label">Share of the client's buyers</span><span class="ev-track"><span class="ev-bar buy" :style="{ width: `${evidenceOf(a).buyerShare * 100}%` }"></span></span><span class="ev-val">{{ Math.round(evidenceOf(a).buyerShare * 100) }}%</span></span>
           <span class="evidence"><span class="ev-label">Size vs. the brief's audience</span><span class="ev-track"><span class="ev-bar pop" :style="{ width: `${Math.min(1, evidenceOf(a).popShare / 2.5) * 100}%` }"></span></span><span class="ev-val">{{ Math.round(evidenceOf(a).popShare * 100) }}%</span></span>
           <span class="evidence"><span class="ev-label">Covers the client's market</span><span class="ev-track"><span class="ev-bar cov" :style="{ width: `${evidenceOf(a).coverage * 100}%` }"></span></span><span class="ev-val">{{ Math.round(evidenceOf(a).coverage * 100) }}%</span></span>
+          <span class="evidence"><span class="ev-label">Targeting accuracy</span><span class="ev-track"><span class="ev-bar acc" :style="{ width: `${targetingAccuracy(brief, a) * 100}%` }"></span></span><span class="ev-val">{{ Math.round(targetingAccuracy(brief, a) * 100) }}%</span></span>
 
           <span class="block px text-[10px] text-[var(--muted)] mt-3 mb-1">Exhibit B · media buying</span>
           <span class="grid grid-cols-2 gap-1.5 text-left">
@@ -716,7 +717,7 @@ import {
   AUDIENCE_NOTES, BRIEFS, CHANNELS, CHANNEL_BY_KEY, CHANNEL_FORMAT, DAYPARTS, DAYPART_BY_KEY, DAYPART_CHANNELS, FORMAT_LABEL, MESSAGE_BY_KEY,
   PROPERTIES, ROLES, ROLE_BY_KEY, WEEKS, WEIGHTS,
   COMPETITION, blendedCpm, calibrate, channelRatings, clonePlan, comparisonField, conceptsFor, defaultTactic, drawEvents, emptyMods,
-  audienceEvidence, audienceVerdicts, audienceWhy, decisionScorecard, gradeFor, pointsFor,
+  audienceEvidence, audienceRightCall, audienceVerdicts, audienceWhy, targetingAccuracy, decisionScorecard, gradeFor, pointsFor,
   getConcept, hashString, parResult, planKeys, planTotal, resonanceOf, scoreRun, searchCapacity, simulate, sum,
 } from './mediaPlanModel';
 import type { AudienceOption, ChannelKey, Concept, Grade, Verdict, EventChoice, GameEvent, Modifiers, Plan, Property, Role, Setup, SimResult, Tactic, Tactics } from './mediaPlanModel';
@@ -854,14 +855,10 @@ function lockAudience() {
   const mine = verdicts.find((v) => v.id === audienceId.value)!;
   const bestV = verdicts.reduce((a, b) => (b.pts > a.pts ? b : a));
   const bestA = brief.value.audiences.find((a) => a.id === bestV.id)!;
-  const pct = (x: number) => `${Math.round(x * 100)}%`;
   let why: string;
   let points: string;
   if (mine.grade === 'best') {
-    const e = evidenceOf(audience.value);
-    why = brief.value.objective === 'awareness'
-      ? `Right call. It covers ${pct(e.coverage)} of the market you're judged on, at a price that buys real reach.`
-      : `Right call. ${audience.value.label} holds ${pct(e.buyerShare)} of the client's buyers in ${pct(e.popShare)} as many people as the brief's audience, so every dollar finds more of them.`;
+    why = audienceRightCall(brief.value, audience.value);
     const runnerUp = Math.min(...verdicts.filter((v) => v.id !== mine.id).map((v) => v.delta - mine.delta));
     points = runnerUp > 0 ? `≈ +${runnerUp.toLocaleString('en-US')} pts vs. the next best` : '';
   } else {
@@ -1117,7 +1114,10 @@ function story(w: number): StoryLine[] {
   const unit = brief.value.unit;
   const lines: StoryLine[] = [];
   const label = brief.value.weekLabels[w];
-  if (!d.channels.length) lines.push({ icon: '💤', tone: 'bad', text: 'Nothing ran this week. Awareness is fading about 20% a week while you are dark.' });
+  if (!d.channels.length) lines.push({ icon: '💤', tone: 'bad', text: "Nothing ran this week. Anyone who was ready to buy this week didn't hear from you, and short-term awareness is fading." });
+  else if (d.presence < 0.9) lines.push({ icon: '🫥', tone: 'bad', text: `Spread too thin: only ${Math.round(d.weeklyReach * 100)}% of the audience saw an ad this week. Below about 15%, a campaign barely registers.` });
+  else if (d.weeklyReach >= 0.75) lines.push({ icon: '🧱', tone: 'bad', text: `Saturated: ${Math.round(d.weeklyReach * 100)}% of the audience already saw you this week. Extra money now mostly buys repeat exposures to the same people, which add little. Spread it across more weeks or a wider audience.` });
+  else if (d.weeklyReach >= 0.35) lines.push({ icon: '📡', tone: 'good', text: `${Math.round(d.weeklyReach * 100)}% of the audience saw an ad this week. Reaching people while they're shopping is what sells.` });
   if (d.demand >= 1.3) lines.push({ icon: '🛒', tone: 'info', text: `Demand peak${label ? ` (${label})` : ''}: shoppers are out in force, ${d.demand.toFixed(1)}× a normal week. Every exposure converts better.` });
   else if (d.demand <= 0.8) lines.push({ icon: '🐢', tone: 'info', text: `A slow week for the category (${d.demand.toFixed(1)}× normal). Brand building still counts; sales will be soft.` });
   if (d.competition >= 0.7) lines.push({ icon: '🥊', tone: 'bad', text: `Competitors are loud this week. Your brand-building works about ${Math.round((1 - 1 / (1 + 0.5 * d.competition)) * 100)}% less hard.` });
@@ -1172,7 +1172,7 @@ const live = computed(() => {
     pos: sum(ws.map((x, i) => x.trueConv + baseline(i))),
     tracker: trackerWeek >= 0 ? r.weeks[trackerWeek].liftPts * rel : null,
     mentions: sum(ws.map((x) => x.mentions)),
-    index: w.sales * (sum(ws.map((x) => x.trueConv)) / p.trueConv) + w.aware * (awareSoFar / p.coreLiftPts) + w.buzz * (sum(ws.map((x) => x.mentions)) / p.mentions),
+    index: w.sales * (sum(ws.map((x) => x.trueConv)) / p.totalConv) + w.aware * (awareSoFar / p.coreLiftPts) + w.buzz * (sum(ws.map((x) => x.mentions)) / p.mentions),
   };
 });
 const livePoints = computed(() => Math.round(live.value.index * 10_000));
@@ -1446,7 +1446,7 @@ const outcomeRows = computed(() => {
   const w = WEIGHTS[brief.value.objective];
   const x = r.score.ratios;
   return [
-    { key: 'sales', label: `Incremental ${brief.value.unit}`, value: int(r.result.trueConv), ratio: x.sales, points: Math.round(w.sales * x.sales * 10_000), color: 'var(--green)' },
+    { key: 'sales', label: `Incremental ${brief.value.unit}`, value: `${int(r.result.trueConv)} in flight + ${int(r.result.legacyConv)} in the months after`, ratio: x.sales, points: Math.round(w.sales * x.sales * 10_000), color: 'var(--green)' },
     { key: 'aware', label: 'Awareness', value: `+${r.result.coreLiftPts.toFixed(1)} pts among ${brief.value.audiences[0].label.toLowerCase()}`, ratio: x.aware, points: Math.round(w.aware * x.aware * 10_000), color: 'var(--cyan)' },
     { key: 'buzz', label: 'Buzz', value: `${compact(r.result.mentions)} mentions`, ratio: x.buzz, points: Math.round(w.buzz * x.buzz * 10_000), color: 'var(--pink)' },
   ];
@@ -1867,4 +1867,5 @@ function retry() {
 .sc-row.g-good .sc-badge { color: var(--cyan); }
 .sc-row.g-missed .sc-badge { color: var(--orange); }
 .sc-row.g-costly .sc-badge { color: var(--pink); }
+.ev-bar.acc { background: var(--gold); }
 </style>
