@@ -44,6 +44,8 @@ export interface Channel {
   fit: Record<AudienceKey, number>;
   /** Funnel roles the channel is naturally good at. */
   goodRoles: Role[];
+  /** Weekly carryover of its effect (adstock retention). TV ~0.7, search ~0.1. */
+  retention: number;
   /** Word-of-mouth / social chatter generated per effective impression. */
   buzz: number;
   /** Directory listings that do this for real. */
@@ -54,6 +56,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'tv', wear: 10, name: 'Linear TV', emoji: '📺', blurb: 'Huge reach, big minimums, hard to track.',
     cpm: 30, minWeekly: 60_000, aw: 1.5, cv: 0.12, incrementality: 1, ownCredit: 0.05, stealCredit: 0,
+    retention: 0.7,
     goodRoles: ['awareness'], buzz: 0.5,
     fit: { genz: 0.25, parents: 0.6, b2b: 0.45, over55: 0.9, adults: 0.7 },
     tools: [{ name: 'Nielsen', href: '/nielsen-media-impact' }, { name: 'SQAD', href: '/sqad' }],
@@ -61,6 +64,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'ctv', wear: 9, name: 'Connected TV', emoji: '🛋️', blurb: 'TV-grade attention with digital targeting.',
     cpm: 35, minWeekly: 20_000, aw: 1.35, cv: 0.2, incrementality: 1, ownCredit: 0.1, stealCredit: 0,
+    retention: 0.6,
     goodRoles: ['awareness', 'consideration'], buzz: 0.3,
     fit: { genz: 0.65, parents: 0.75, b2b: 0.6, over55: 0.55, adults: 0.7 },
     tools: [{ name: 'Madhive', href: '/madhive' }, { name: 'The Trade Desk', href: '/the-trade-desk' }],
@@ -68,6 +72,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'olv', wear: 7, name: 'Online video', emoji: '▶️', blurb: 'Pre-roll at scale. Cheaper than TV, skippable.',
     cpm: 14, minWeekly: 5_000, aw: 0.7, cv: 0.18, incrementality: 1, ownCredit: 0.15, stealCredit: 0,
+    retention: 0.5,
     goodRoles: ['awareness', 'consideration'], buzz: 0.4,
     fit: { genz: 0.85, parents: 0.75, b2b: 0.6, over55: 0.6, adults: 0.75 },
     tools: [{ name: 'Google DV360', href: '/google-dv360' }, { name: 'StackAdapt', href: '/stackadapt' }],
@@ -75,6 +80,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'social', wear: 4, name: 'Paid social', emoji: '📱', blurb: 'Cheap reach, strong response, fatigues fast.',
     cpm: 9, minWeekly: 2_000, aw: 0.25, cv: 0.3, incrementality: 0.7, ownCredit: 0.85, stealCredit: 0.1,
+    retention: 0.3,
     goodRoles: ['consideration', 'conversion'], buzz: 0.9,
     fit: { genz: 0.9, parents: 0.8, b2b: 0.5, over55: 0.6, adults: 0.8 },
     tools: [{ name: 'Meta Business Manager', href: '/meta-business-manager' }, { name: 'TikTok Ads Manager', href: '/tiktok-ads-manager' }],
@@ -82,6 +88,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'search', wear: 20, name: 'Paid search', emoji: '🔍', blurb: 'Captures demand. Cannot create it.',
     cpm: 45, minWeekly: 1_000, aw: 0.15, cv: 6, incrementality: 0.35, ownCredit: 1, stealCredit: 0.35,
+    retention: 0.1,
     goodRoles: ['conversion'], buzz: 0,
     fit: { genz: 0.5, parents: 0.5, b2b: 0.5, over55: 0.5, adults: 0.5 },
     tools: [{ name: 'Adobe Advertising', href: '/adobe-advertising-cloud' }, { name: 'Pixis', href: '/pixis' }],
@@ -89,6 +96,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'audio', wear: 8, name: 'Podcast & audio', emoji: '🎧', blurb: 'Trusted voices, loyal listeners, modest scale.',
     cpm: 22, minWeekly: 8_000, aw: 0.95, cv: 0.2, incrementality: 1, ownCredit: 0.05, stealCredit: 0,
+    retention: 0.4,
     goodRoles: ['awareness', 'consideration'], buzz: 0.5,
     fit: { genz: 0.55, parents: 0.5, b2b: 0.6, over55: 0.35, adults: 0.5 },
     tools: [{ name: 'Nexxen', href: '/nexxen' }],
@@ -96,6 +104,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'ooh', wear: 10, name: 'Out-of-home', emoji: '🪧', blurb: 'Billboards and screens. Fame, not clicks.',
     cpm: 6, minWeekly: 15_000, aw: 0.3, cv: 0.06, incrementality: 1, ownCredit: 0, stealCredit: 0,
+    retention: 0.3,
     goodRoles: ['awareness'], buzz: 0.7,
     fit: { genz: 0.6, parents: 0.55, b2b: 0.55, over55: 0.5, adults: 0.6 },
     tools: [{ name: 'Vistar Media', href: '/vistar-media' }, { name: 'Hivestack', href: '/hivestack' }, { name: 'Geopath', href: '/geopath' }],
@@ -103,6 +112,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'retail', wear: 6, name: 'Retail media', emoji: '🛒', blurb: 'Ads at the shelf. Great ROAS, partly organic.',
     cpm: 15, minWeekly: 5_000, aw: 0.3, cv: 0.7, incrementality: 0.45, ownCredit: 0.95, stealCredit: 0.1,
+    retention: 0.1,
     goodRoles: ['conversion'], buzz: 0.05,
     fit: { genz: 0.4, parents: 0.75, b2b: 0.12, over55: 0.6, adults: 0.55 },
     tools: [{ name: 'Amazon DSP', href: '/amazon-dsp' }, { name: 'Criteo', href: '/criteo' }, { name: 'CommerceIQ', href: '/commerceiq' }],
@@ -110,6 +120,7 @@ export const CHANNELS: Channel[] = [
   {
     key: 'linkedin', wear: 5, name: 'LinkedIn', emoji: '💼', blurb: 'Job-title targeting at a job-title price.',
     cpm: 38, minWeekly: 3_000, aw: 0.7, cv: 0.9, incrementality: 0.8, ownCredit: 0.7, stealCredit: 0.05,
+    retention: 0.4,
     goodRoles: ['consideration', 'conversion'], buzz: 0.35,
     fit: { genz: 0.12, parents: 0.2, b2b: 0.75, over55: 0.12, adults: 0.22 },
     tools: [{ name: 'LinkedIn Campaign Manager', href: '/linkedin-campaign-manager' }],
@@ -312,6 +323,8 @@ export interface AudienceOption {
   buyers: number;
   /** Targeting premium on CPMs. */
   cpm: number;
+  /** Share of targeted impressions that reach the segment, when known better than the default. */
+  accuracy?: number;
   note: string;
 }
 
@@ -319,6 +332,23 @@ export interface AudienceOption {
 export interface Setup {
   audience: AudienceOption;
   tactics: Tactics[];
+}
+
+/** Share of targeted impressions that actually reach the segment (Neumann, Tucker & Whitfield: ~60-90%). */
+export function targetingAccuracy(brief: Brief, aud: AudienceOption) {
+  if (aud.id === brief.audiences[0].id) return 1;
+  if (aud.accuracy) return aud.accuracy;
+  return aud.cpm >= 1.3 ? 0.75 : 0.88;
+}
+/**
+ * Extra buying from a high-propensity segment is mostly buying that would have
+ * happened anyway: only ~45% of the propensity premium is winnable, and it
+ * erodes as heavy buyers regress toward normal (Ehrenberg-Bass).
+ */
+export function effectivePropensity(aud: AudienceOption, week: number) {
+  if (aud.propensity <= 1) return aud.propensity;
+  const premium = (aud.propensity - 1) * 0.45;
+  return 1 + premium * (1 - 0.3 * (week / (WEEKS - 1)));
 }
 
 export function referenceSetup(brief: Brief, keys: ChannelKey[]): Setup {
@@ -394,7 +424,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Big, young and hard to impress." },
-      { id: "latte", label: "Oat-latte regulars 18–34", key: "genz", universe: 6_000_000, propensity: 1.7, relevance: 0.33, buyers: 0.56, cpm: 1.4, note: "Already order oat milk at cafés. Smaller, primed to try." },
+      { id: "latte", label: "Oat-latte regulars 18–34", key: "genz", universe: 6_000_000, propensity: 1.7, relevance: 0.33, buyers: 0.56, cpm: 1.88, note: "Already order oat milk at cafés. Smaller, primed to try." },
       { id: "broad", label: "All adults 18–54", key: "adults", universe: 60_000_000, propensity: 0.45, relevance: 0.95, buyers: 0.97, cpm: 0.85, note: "Cheap and huge, but most will never buy oat milk." },
     ],
   },
@@ -418,7 +448,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Adults 25–54", key: "adults", universe: 30_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Everyone sleeps." },
-      { id: "movers", label: "Recent movers", key: "adults", universe: 5_000_000, propensity: 2.2, relevance: 0.17, buyers: 0.37, cpm: 1.5, note: "People who just moved. They buy mattresses at 3x the normal rate." },
+      { id: "movers", label: "Recent movers", key: "adults", universe: 5_000_000, propensity: 2.2, relevance: 0.17, buyers: 0.37, cpm: 2.1, note: "People who just moved. They buy mattresses at 3x the normal rate." },
       { id: "over55", label: "Adults 55+", key: "over55", universe: 22_000_000, propensity: 0.6, relevance: 0.25, buyers: 0.15, cpm: 0.9, note: "Big TV audience, but they replace mattresses rarely." },
     ],
   },
@@ -442,7 +472,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Finance decision-makers", key: "b2b", universe: 4_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Controllers, VPs of finance and their teams." },
-      { id: "cfos", label: "CFOs at 50–500 person firms", key: "b2b", universe: 600_000, propensity: 2.4, relevance: 0.15, buyers: 0.36, cpm: 1.6, note: "The people who sign. Tiny audience, expensive to target." },
+      { id: "cfos", label: "CFOs at 50–500 person firms", key: "b2b", universe: 600_000, propensity: 4.2, relevance: 0.15, buyers: 0.75, cpm: 1.8, accuracy: 0.9, note: "The people who sign. Tiny audience, expensive to target." },
       { id: "broad", label: "All business professionals", key: "b2b", universe: 25_000_000, propensity: 0.25, relevance: 0.95, buyers: 0.97, cpm: 0.8, note: "Cheap reach, but few will ever buy accounting software." },
     ],
   },
@@ -466,7 +496,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Adults 60+", key: "over55", universe: 22_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Most are already covered somewhere." },
-      { id: "turning65", label: "Turning 65 this year", key: "over55", universe: 4_000_000, propensity: 2.2, relevance: 0.18, buyers: 0.4, cpm: 1.5, note: "Leaving employer coverage. The people actually shopping for a plan." },
+      { id: "turning65", label: "Turning 65 this year", key: "over55", universe: 4_000_000, propensity: 2.2, relevance: 0.18, buyers: 0.4, cpm: 2.1, note: "Leaving employer coverage. The people actually shopping for a plan." },
       { id: "kids", label: "Adult children of seniors", key: "adults", universe: 30_000_000, propensity: 0.35, relevance: 0.1, buyers: 0.04, cpm: 0.9, note: "They influence the choice, but they don't buy the plan." },
     ],
   },
@@ -490,7 +520,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Adults 18–27", key: "genz", universe: 18_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Young, online, hype-driven." },
-      { id: "sneakerheads", label: "Runners & sneakerheads", key: "genz", universe: 3_500_000, propensity: 2.4, relevance: 0.19, buyers: 0.47, cpm: 1.5, note: "They track every drop. Small, loud and ready to buy." },
+      { id: "sneakerheads", label: "Runners & sneakerheads", key: "genz", universe: 3_500_000, propensity: 4.8, relevance: 0.19, buyers: 0.8, cpm: 2.1, accuracy: 0.85, note: "They track every drop. Small, loud and ready to buy." },
       { id: "broad", label: "All adults 18–44", key: "adults", universe: 60_000_000, propensity: 0.4, relevance: 0.95, buyers: 0.97, cpm: 0.85, note: "Massive reach, little interest in limited drops." },
     ],
   },
@@ -514,7 +544,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Adults 18–54 in-market", key: "adults", universe: 3_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Everyone who lives near a store." },
-      { id: "commuters", label: "Commuters near stores", key: "adults", universe: 900_000, propensity: 2.0, relevance: 0.3, buyers: 0.6, cpm: 1.4, note: "Pass a store every weekday. The likeliest app users." },
+      { id: "commuters", label: "Commuters near stores", key: "adults", universe: 900_000, propensity: 2.0, relevance: 0.3, buyers: 0.6, cpm: 1.88, note: "Pass a store every weekday. The likeliest app users." },
       { id: "students", label: "College students", key: "genz", universe: 600_000, propensity: 1.3, relevance: 0.2, buyers: 0.26, cpm: 1.1, note: "Caffeine-dependent and app-happy, but a small slice of the city." },
     ],
   },
@@ -538,7 +568,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Adults 30–64", key: "adults", universe: 40_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. Broad, mainstream car buyers." },
-      { id: "intenders", label: "EV intenders", key: "adults", universe: 6_000_000, propensity: 2.4, relevance: 0.15, buyers: 0.36, cpm: 1.5, note: "Already researching electric cars. Small and expensive to target." },
+      { id: "intenders", label: "EV intenders", key: "adults", universe: 6_000_000, propensity: 2.4, relevance: 0.15, buyers: 0.36, cpm: 2.1, note: "Already researching electric cars. Small and expensive to target." },
       { id: "families", label: "Affluent families", key: "parents", universe: 9_000_000, propensity: 1.5, relevance: 0.2, buyers: 0.3, cpm: 1.15, note: "Need an SUV, can afford a new one." },
     ],
   },
@@ -562,7 +592,7 @@ export const BRIEFS: Brief[] = [
     ],
     audiences: [
       { id: "core", label: "Parents of kids under 12", key: "parents", universe: 25_000_000, propensity: 1, relevance: 1, buyers: 1, cpm: 1, note: "The client's brief. They fill the lunchboxes." },
-      { id: "grocer", label: "Parents who shop the grocer", key: "parents", universe: 9_000_000, propensity: 1.8, relevance: 0.36, buyers: 0.65, cpm: 1.35, note: "Already in the stores carrying Crunchwell. Easy to convert." },
+      { id: "grocer", label: "Parents who shop the grocer", key: "parents", universe: 9_000_000, propensity: 1.8, relevance: 0.36, buyers: 0.65, cpm: 1.77, note: "Already in the stores carrying Crunchwell. Easy to convert." },
       { id: "healthy", label: "Health-conscious snackers", key: "adults", universe: 20_000_000, propensity: 1.1, relevance: 0.3, buyers: 0.33, cpm: 1.05, note: "Like better-for-you snacks, but not all shop for kids." },
     ],
   },
@@ -676,11 +706,13 @@ export interface ChannelWeek {
   dashConv: number;
   mentions: number;
 }
-export interface WeekDiag { competition: number; demand: number; channels: ChannelWeek[] }
+export interface WeekDiag { competition: number; demand: number; channels: ChannelWeek[]; weeklyReach: number; presence: number }
 
 export interface ChannelResult {
   spend: number; impressions: number; reachPct: number; frequency: number;
   trueConv: number; dashConv: number; wasted: number; mentions: number;
+  /** Incremental sales after the flight ends (pipeline + brand tail). */
+  legacyConv: number;
 }
 
 export interface SimResult {
@@ -694,7 +726,12 @@ export interface SimResult {
   avgLiftPts: number;
   /** avgLiftPts counted among the client's actual buyers. */
   coreLiftPts: number;
+  /** Incremental conversions during the 8 weeks. */
   trueConv: number;
+  /** Incremental conversions in the months after the flight. */
+  legacyConv: number;
+  /** In-flight plus legacy: what the sales score uses. */
+  totalConv: number;
   dashConv: number;
   mentions: number;
   spend: number;
@@ -703,12 +740,18 @@ export interface SimResult {
 }
 
 const MAX_LIFT = 35;
-const AW_DECAY = 0.8;
+// Evidence-based response settings (see "Media planning classics for game engine").
+const REACH_FLOOR = 0.15; // weekly reach below which returns per dollar fall (design choice from the Ephron critiques)
+const RESPONSE_K = 0.9; // per-person weekly response 1 - e^(-0.9n): concave from the first exposure (Jones, Ephron)
+const BRAND_RETENTION = 0.96; // slow brand stock, ~17-week half-life
+const BRAND_BUILD = 0.25; // share of each week's brand-building that lands in the slow stock
+const CHANNEL_STAMINA = 2; // channel fatigue is slow: real wear-out is rare (System1, Analytic Partners)
+/** Post-flight sales as a multiple of in-flight sales, by funnel role (Lodish: long-term ≈ short-term again). */
+const LEGACY_BY_ROLE: Record<Role, number> = { awareness: 0.8, consideration: 0.5, conversion: 0.15 };
 const SYNERGY = 12; // every 12 points of awareness lift adds 100% to response
-const SAT = 2.5; // useful weekly exposures per person before returns flatten
 const SEARCH_BASE_RATE = 0.012; // weekly searches per person in the core audience, before any advertising
 const EARNED = 0.4; // how much buzz feeds awareness
-const CREATIVE_STAMINA = 8; // exposures per person before a normal creative is ~63% worn out
+const CREATIVE_STAMINA = 20; // exposures per person before a normal creative is ~63% worn out
 
 /** Weekly search impressions available, given current awareness lift. Search demand comes from the core market. */
 export const searchCapacity = (brief: Brief, liftPts: number, week: number) =>
@@ -722,93 +765,137 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
   const c = cal ?? calibrate(brief);
   const tacticOf = (k: ChannelKey, w: number) => st.tactics[w]?.[k] ?? defaultTactic(brief, k);
   const competition = COMPETITION[brief.id] ?? Array(WEEKS).fill(0.4);
+  const accuracy = targetingAccuracy(brief, aud);
   const creativeCum: Record<string, number> = {};
   const cumImps: Partial<Record<ChannelKey, number>> = {};
   const pools: Partial<Record<ChannelKey, number>> = {};
+  // Per-channel carryover stocks (Broadbent adstock with channel-specific retention).
+  const actStock: Partial<Record<ChannelKey, number>> = {};
+  const awStock: Partial<Record<ChannelKey, number>> = {};
   const byChannel: SimResult['byChannel'] = {};
   for (const k of keys) {
     cumImps[k] = 0;
+    actStock[k] = 0;
+    awStock[k] = 0;
     pools[k] = U * Math.min(0.95, CHANNEL_BY_KEY[k].fit[aud.key]);
-    byChannel[k] = { spend: 0, impressions: 0, reachPct: 0, frequency: 0, trueConv: 0, dashConv: 0, wasted: 0, mentions: 0 };
+    byChannel[k] = { spend: 0, impressions: 0, reachPct: 0, frequency: 0, trueConv: 0, dashConv: 0, wasted: 0, mentions: 0, legacyConv: 0 };
   }
-  let A = 0;
+  let brandBase = 0;
   let lift = 0;
   let searchCapped = false;
   const weeks: WeekResult[] = [];
+  const lastIncr: Partial<Record<ChannelKey, number>> = {};
+  const lastRole: Partial<Record<ChannelKey, Role>> = {};
 
   for (let w = 0; w < WEEKS; w++) {
-    let spendW = 0, impsW = 0, awPoints = 0, buzzW = 0;
+    let spendW = 0, impsW = 0, buzzW = 0, awInput = 0;
     const live = keys.filter((k) => (plan[k]![w] ?? 0) > 0);
     const distinct = new Set(live.map((k) => tacticOf(k, w).creative)).size;
     const comp = competition[w];
     // Competitor clutter: your ads fight for attention. Hits brand-building hardest.
     const clutterAw = 1 / (1 + 0.5 * comp);
     const clutterCv = 1 / (1 + 0.15 * comp);
+    // Heavy buyers in a high-propensity audience were mostly buying anyway (limited
+    // headroom), and some lapse back toward normal during the flight.
+    const propensity = effectivePropensity(aud, w);
     const chWeek: ChannelWeek[] = [];
     const creativeAdds: Record<string, number> = {};
-    const rawConv: Partial<Record<ChannelKey, number>> = {};
-    const incr: Partial<Record<ChannelKey, number>> = {};
+    const emitted: Partial<Record<ChannelKey, number>> = {};
     const buzzBy: Partial<Record<ChannelKey, number>> = {};
+    // Presence threshold: below ~15% weekly reach of the audience, a campaign is
+    // too thin to register against the noise (Ephron's continuity needs budget).
+    let notReachedW = 1;
+    for (const k of live) {
+      const ch = CHANNEL_BY_KEY[k];
+      const te0 = tacticEffect(brief, k, tacticOf(k, w), aud, w, distinct);
+      const cpm0 = ch.cpm * te0.cpm * aud.cpm * (mods.cpm[k]?.[w] ?? 1);
+      let imps0 = (plan[k]![w] / cpm0) * 1000 * (mods.delivery[k]?.[w] ?? 1);
+      if (plan[k]![w] < ch.minWeekly) imps0 *= 0.5;
+      const pool0 = U * Math.min(0.95, ch.fit[aud.key] * te0.fit);
+      notReachedW *= 1 - (pool0 / U) * (1 - Math.exp(-(imps0 * accuracy) / pool0));
+    }
+    const weeklyReach = 1 - notReachedW;
+    const presence = live.length ? Math.min(1, 0.35 + 0.65 * (weeklyReach / REACH_FLOOR)) : 1;
     for (const k of keys) {
       const ch = CHANNEL_BY_KEY[k];
       const s = plan[k]![w] ?? 0;
-      rawConv[k] = 0;
-      incr[k] = ch.incrementality;
-      if (s <= 0) continue;
-      const te = tacticEffect(brief, k, tacticOf(k, w), aud, w, distinct);
-      const cpm = ch.cpm * te.cpm * aud.cpm * (mods.cpm[k]?.[w] ?? 1);
-      let imps = (s / cpm) * 1000 * (mods.delivery[k]?.[w] ?? 1);
-      const belowMin = s < ch.minWeekly;
-      if (belowMin) imps *= 0.5;
-      let cappedPct = 0;
-      if (k === 'search') {
-        const cap = searchCapacity(brief, lift, w);
-        if (imps > cap) {
-          cappedPct = 1 - cap / imps;
-          byChannel[k]!.wasted += s * cappedPct;
-          imps = cap;
-          searchCapped = true;
+      let input = 0;
+      if (s > 0) {
+        const t = tacticOf(k, w);
+        const te = tacticEffect(brief, k, t, aud, w, distinct);
+        const cpm = ch.cpm * te.cpm * aud.cpm * (mods.cpm[k]?.[w] ?? 1);
+        let imps = (s / cpm) * 1000 * (mods.delivery[k]?.[w] ?? 1);
+        const belowMin = s < ch.minWeekly;
+        if (belowMin) imps *= 0.5;
+        let cappedPct = 0;
+        if (k === 'search') {
+          const cap = searchCapacity(brief, lift, w);
+          if (imps > cap) {
+            cappedPct = 1 - cap / imps;
+            byChannel[k]!.wasted += s * cappedPct;
+            imps = cap;
+            searchCapped = true;
+          }
         }
+        const pool = U * Math.min(0.95, ch.fit[aud.key] * te.fit);
+        pools[k] = pool;
+        // Only the impressions that actually land on the audience count.
+        const onTarget = imps * accuracy;
+        // Concave response from the first exposure (recency): each person's weekly
+        // response saturates after one or two exposures.
+        const lambda = onTarget / pool;
+        const responsive = pool * (1 - Math.exp(-lambda * RESPONSE_K));
+        // Slow fatigue: audiences tire of a channel and an execution only gradually.
+        const wear = Math.exp(-(cumImps[k] ?? 0) / pool / (ch.wear * CHANNEL_STAMINA));
+        const cid = te.concept.id;
+        const creativeWear = Math.exp(-(creativeCum[cid] ?? 0) / (U * CREATIVE_STAMINA / te.concept.wear));
+        creativeAdds[cid] = (creativeAdds[cid] ?? 0) + onTarget;
+        const eff = responsive * wear * creativeWear * presence;
+        const power = mods.power[k]?.[w] ?? 1;
+        const aw = (eff * ch.aw * te.aw * power * mods.awAll[w] * clutterAw) / U;
+        awStock[k] = (awStock[k] ?? 0) + aw;
+        awInput += aw;
+        buzzBy[k] = (eff * ch.buzz * te.buzz * power) / U;
+        buzzW += buzzBy[k]!;
+        input = (eff / 1000) * ch.cv * te.cv * power * propensity * clutterCv;
+        lastIncr[k] = Math.min(1, ch.incrementality * te.incr);
+        lastRole[k] = t.role;
+        chWeek.push({ k, spend: s, imps, belowMin, channelWear: wear, creativeWear, resonance: te.resonance, creative: cid, cappedPct, trueConv: 0, dashConv: 0, mentions: 0 });
+        cumImps[k]! += onTarget;
+        byChannel[k]!.spend += s;
+        byChannel[k]!.impressions += imps;
+        spendW += s;
+        impsW += imps;
       }
-      const pool = U * Math.min(0.95, ch.fit[aud.key] * te.fit);
-      pools[k] = pool;
-      // Diminishing returns twice over: within the week (beyond ~SAT exposures per
-      // person extra impressions do little) and across the flight (wear-out).
-      const wear = Math.exp(-(cumImps[k] ?? 0) / pool / ch.wear);
-      // The same creative tires people out across every channel it runs on.
-      const cid = te.concept.id;
-      const creativeWear = Math.exp(-(creativeCum[cid] ?? 0) / (U * CREATIVE_STAMINA / te.concept.wear));
-      creativeAdds[cid] = (creativeAdds[cid] ?? 0) + imps;
-      const eff = pool * SAT * (1 - Math.exp(-imps / (pool * SAT))) * wear * creativeWear;
-      const power = mods.power[k]?.[w] ?? 1;
-      awPoints += (eff * ch.aw * te.aw * power * mods.awAll[w] * clutterAw) / U;
-      buzzBy[k] = (eff * ch.buzz * te.buzz * power) / U;
-      buzzW += buzzBy[k]!;
-      rawConv[k] = (eff / 1000) * ch.cv * te.cv * power * aud.propensity * clutterCv;
-      chWeek.push({ k, spend: s, imps, belowMin, channelWear: wear, creativeWear, resonance: te.resonance, creative: cid, cappedPct, trueConv: 0, dashConv: 0, mentions: 0 });
-      incr[k] = Math.min(1, ch.incrementality * te.incr);
-      cumImps[k]! += imps;
-      byChannel[k]!.spend += s;
-      byChannel[k]!.impressions += imps;
-      spendW += s;
-      impsW += imps;
+      // Activation carryover: a channel's response plays out over the following
+      // weeks at its own retention rate (search: days; TV: weeks).
+      const r = ch.retention;
+      actStock[k] = (actStock[k] ?? 0) + input;
+      emitted[k] = actStock[k]! * (1 - r);
+      actStock[k]! *= r;
     }
     for (const [cid, add] of Object.entries(creativeAdds)) creativeCum[cid] = (creativeCum[cid] ?? 0) + add;
-    A = A * AW_DECAY + awPoints + buzzW * EARNED;
+
+    // Awareness: fast channel salience (decays at each channel's retention) on top
+    // of a slow brand base that accumulates from all brand-building and buzz.
+    brandBase = brandBase * BRAND_RETENTION + (awInput + buzzW * EARNED) * BRAND_BUILD;
+    let fast = 0;
+    for (const k of keys) { fast += awStock[k] ?? 0; awStock[k] = (awStock[k] ?? 0) * CHANNEL_BY_KEY[k].retention; }
+    const A = fast + buzzW * EARNED + brandBase;
     lift = MAX_LIFT * (1 - Math.exp(-A / c.kappa));
-    // Awareness makes every channel convert better, up to a point.
+    // Awareness makes every channel convert better, up to a point; in-market share follows seasonality.
     const synergy = (1 + Math.min(lift, 20) / SYNERGY) * brief.demand[w];
 
     // True incremental conversions vs. what a last-click dashboard reports.
     let trueW = 0, dashW = 0;
     const trueBy: Partial<Record<ChannelKey, number>> = {};
     for (const k of keys) {
-      trueBy[k] = (rawConv[k] ?? 0) * synergy * c.convScale * (incr[k] ?? 1);
+      trueBy[k] = (emitted[k] ?? 0) * synergy * c.convScale * (lastIncr[k] ?? CHANNEL_BY_KEY[k].incrementality);
       trueW += trueBy[k]!;
     }
     for (const k of keys) {
       const ch = CHANNEL_BY_KEY[k];
-      const raw = (rawConv[k] ?? 0) * synergy * c.convScale;
+      const raw = (emitted[k] ?? 0) * synergy * c.convScale;
       const others = trueW - trueBy[k]!;
       const d = raw * ch.ownCredit + others * ch.stealCredit;
       byChannel[k]!.trueConv += trueBy[k]!;
@@ -819,19 +906,29 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
       dashW += d;
     }
 
-    const r = combinedReach(U, keys, pools, cumImps);
+    const rr = combinedReach(U, keys, pools, cumImps);
     const cumImpsTotal = Object.values(cumImps).reduce((s, x) => s + (x ?? 0), 0);
     weeks.push({
       spend: spendW,
       impressions: impsW,
-      reachPct: (r.reach / U) * 100,
-      frequency: r.reach ? cumImpsTotal / r.reach : 0,
+      reachPct: (rr.reach / U) * 100,
+      frequency: rr.reach ? cumImpsTotal / rr.reach : 0,
       liftPts: lift,
       trueConv: trueW,
       dashConv: dashW,
       mentions: buzzW * U * c.buzzScale,
-      diag: { competition: comp, demand: brief.demand[w], channels: chWeek },
+      diag: { competition: comp, demand: brief.demand[w], channels: chWeek, weeklyReach, presence },
     });
+  }
+
+  // Legacy: sales after the flight. The activation still in the pipeline plays out,
+  // and brand-building keeps selling for months (long-term ≈ short-term again for
+  // brand channels, much less for performance channels). Only positive effects carry.
+  const futureSynergy = 1 + Math.min(lift, 20) / SYNERGY / 2;
+  for (const k of keys) {
+    const pipeline = (actStock[k] ?? 0) * futureSynergy * c.convScale * (lastIncr[k] ?? CHANNEL_BY_KEY[k].incrementality);
+    const brandTail = Math.max(0, byChannel[k]!.trueConv) * LEGACY_BY_ROLE[lastRole[k] ?? CHANNEL_BY_KEY[k].goodRoles[0]];
+    byChannel[k]!.legacyConv = pipeline + brandTail;
   }
 
   for (const k of keys) {
@@ -843,6 +940,8 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
 
   const last = weeks[WEEKS - 1];
   const avgLiftPts = sum(weeks.map((x, i) => x.liftPts * brief.demand[i])) / sum(brief.demand);
+  const trueConv = sum(weeks.map((x) => x.trueConv));
+  const legacyConv = keys.reduce((s, k) => s + byChannel[k]!.legacyConv, 0);
   return {
     weeks,
     byChannel,
@@ -852,7 +951,9 @@ export function simulate(brief: Brief, plan: Plan, mods: Modifiers = emptyMods()
     liftPts: last.liftPts,
     avgLiftPts,
     coreLiftPts: avgLiftPts * aud.relevance,
-    trueConv: sum(weeks.map((x) => x.trueConv)),
+    trueConv,
+    legacyConv,
+    totalConv: trueConv + legacyConv,
     dashConv: sum(weeks.map((x) => x.dashConv)),
     mentions: sum(weeks.map((x) => x.mentions)),
     spend: sum(weeks.map((x) => x.spend)),
@@ -907,7 +1008,7 @@ export function calibrate(brief: Brief): Calibration {
   }
   const kappa = Math.exp((lo + hi) / 2);
   const base = simulate(brief, ref, emptyMods(), { convScale: 1, kappa, buzzScale: 1 }, setup);
-  const convScale = brief.budget / brief.refCpa / Math.max(1e-9, base.trueConv);
+  const convScale = brief.budget / brief.refCpa / Math.max(1e-9, base.totalConv);
   const buzzScale = (20_000 * Math.sqrt(brief.budget / 1e6)) / Math.max(1e-9, base.mentions);
   const cal = { convScale, kappa, buzzScale };
   calCache.set(brief.id, cal);
@@ -1207,7 +1308,7 @@ export function parResult(brief: Brief): SimResult {
 export function outcomeRatios(brief: Brief, r: SimResult) {
   const par = parResult(brief);
   return {
-    sales: r.trueConv / Math.max(1e-9, par.trueConv),
+    sales: r.totalConv / Math.max(1e-9, par.totalConv),
     aware: r.coreLiftPts / Math.max(1e-9, par.coreLiftPts),
     buzz: r.mentions / Math.max(1e-9, par.mentions),
   };
@@ -1421,14 +1522,29 @@ export function audienceVerdicts(brief: Brief) {
   return scores.map(({ a, pts }) => ({ id: a.id, pts, delta: best - pts, grade: gradeFor(best - pts, best) }));
 }
 
+/** Why one audience beats another, in the terms of the evidence the player saw. */
 export function audienceWhy(brief: Brief, better: AudienceOption, yours: AudienceOption) {
   const e = audienceEvidence(brief, better);
   const y = audienceEvidence(brief, yours);
   const pct = (x: number) => `${Math.round(x * 100)}%`;
+  const core = brief.audiences[0];
   if (brief.objective === 'awareness') {
-    return `Awareness only counts among ${brief.audiences[0].label.toLowerCase()}. ${better.label} covers ${pct(e.coverage)} of them; ${yours.label} covers ${pct(y.coverage)}.`;
+    return `Awareness only counts among ${core.label.toLowerCase()}. ${better.label} covers ${pct(e.coverage)} of them; ${yours.label} covers ${pct(y.coverage)}.`;
   }
-  return `${better.label} holds ${pct(e.buyerShare)} of the client's buyers in ${pct(e.popShare)} as many people as the brief's audience (vs. ${pct(y.buyerShare)} in ${pct(y.popShare)} for ${yours.label.toLowerCase()}). Concentrated buyers mean every dollar finds more of them.`;
+  if (better.id === core.id) {
+    const premium = yours.cpm > 1 ? `costs ${pct(yours.cpm - 1)} more to target, ` : '';
+    return `Growth comes from the many light buyers across the category. ${yours.label} ${premium}lands only about ${pct(targetingAccuracy(brief, yours))} of its targeted impressions, and the heavy buyers it concentrates were mostly buying anyway.`;
+  }
+  return `Here ${better.label.toLowerCase()} is essentially the category: ${pct(e.buyerShare)} of the buyers in ${pct(e.popShare)} as many people, reachable with ${pct(targetingAccuracy(brief, better))} accuracy. That pays for the targeting premium.`;
+}
+
+/** The "right call" explanation for the best audience. */
+export function audienceRightCall(brief: Brief, aud: AudienceOption) {
+  const e = audienceEvidence(brief, aud);
+  const pct = (x: number) => `${Math.round(x * 100)}%`;
+  if (brief.objective === 'awareness') return `Right call. It covers ${pct(e.coverage)} of the market you're judged on, at a price that buys real reach.`;
+  if (aud.id === brief.audiences[0].id) return 'Right call. For a brand like this, growth comes from reaching all category buyers, light buyers included. The narrower segments cost more, miss some of their targets, and their heavy buyers were buying anyway.';
+  return `Right call. Here the segment is the category: ${pct(e.buyerShare)} of the buyers in ${pct(e.popShare)} as many people, and targeting is accurate enough (${pct(targetingAccuracy(brief, aud))}) to pay for its premium.`;
 }
 
 /**
@@ -1450,9 +1566,7 @@ export function decisionScorecard(brief: Brief, plan: Plan, setup: Setup, mods: 
     out.push({
       area: 'audience', yours: aud.label, delta: mine.delta, grade: mine.grade,
       better: mine.grade === 'best' ? undefined : bestA.label,
-      why: mine.grade === 'best'
-        ? (brief.objective === 'awareness' ? 'Right call: it covers the market whose awareness counts.' : 'Right call: it concentrates the buyers, so every dollar finds more of them.')
-        : audienceWhy(brief, bestA, aud),
+      why: mine.grade === 'best' ? audienceRightCall(brief, aud) : audienceWhy(brief, bestA, aud),
     });
   }
 
